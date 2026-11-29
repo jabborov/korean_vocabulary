@@ -65,15 +65,15 @@
   "소년": ["Bola kulyapti.", "O'sha o'smir bolaning bo'yi baland.", "Bog'da bir bola kuchukchasi bilan to'p o'ynayapti.", "O'sha o'smir og'ir sharoitda ham orzularini yo'qotmay, astoydil o'qidi.", "Bolalik davridagi tajribalar insonning qadriyatlar tizimi shakllanishiga ulkan ta'sir ko'rsatishi ma'lum.", "Peshonasida ter tomchilari bilan olis dala bo'ylab yugurib borayotgan o'sha o'smir bolaning qiyofasi endi faqat rangi o'chgan suratda xira saqlanib qolgan."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0099"] = {
-  "성실": {"syn": [{"w": "근면", "uz": "mehnatsevarlik"}], "ant": [{"w": "불성실", "uz": "vijdonsizlik"}]},
-  "성인": {"syn": [{"w": "어른", "uz": "katta odam"}], "ant": [{"w": "미성년자", "uz": "voyaga yetmagan"}, {"w": "어린이", "uz": "bola"}]},
-  "세금": {"syn": [{"w": "조세", "uz": "soliq"}]},
-  "세다": {"syn": [{"w": "헤아리다", "uz": "sanamoq"}, {"w": "계산하다", "uz": "hisoblamoq"}]},
+  "성실": {"syn": [{"w": "근면", "uz": "mehnatsevarlik", "p": "noun", "def": "diligence, industriousness", "ex": ["근면은 좋은 습관이에요.", "그는 근면 덕분에 성공했어요.", "근면과 절약은 예로부터 우리 조상들이 가장 중요하게 여긴 덕목이었습니다."], "exUz": ["Mehnatsevarlik yaxshi odat.", "U mehnatsevarligi tufayli muvaffaqiyatga erishdi.", "Mehnatsevarlik va tejamkorlik qadimdan ajdodlarimiz eng muhim deb bilgan fazilatlar edi."]}], "ant": [{"w": "불성실", "uz": "vijdonsizlik", "p": "noun", "def": "insincerity, unfaithfulness", "ex": ["불성실은 나쁜 태도예요.", "그의 불성실 때문에 일이 늦어졌어요.", "업무에 대한 불성실한 태도가 반복되자 회사는 그에게 징계를 내렸습니다."], "exUz": ["Vijdonsizlik yomon munosabat.", "Uning vijdonsizligi tufayli ish kechikdi.", "Ishga vijdonsizlik bilan qarash takrorlangach, kompaniya unga intizomiy jazo berdi."]}]},
+  "성인": {"syn": [{"w": "어른", "uz": "katta odam"}], "ant": [{"w": "미성년자", "uz": "voyaga yetmagan", "p": "noun", "def": "minor, underage person", "ex": ["미성년자는 술을 살 수 없어요.", "이 영화는 미성년자가 볼 수 없어요.", "미성년자에게 담배를 판매한 가게 주인은 법에 따라 벌금을 내야 합니다."], "exUz": ["Voyaga yetmaganlar ichimlik sotib ololmaydi.", "Bu filmni voyaga yetmaganlar ko'ra olmaydi.", "Voyaga yetmaganlarga sigaret sotgan do'kon egasi qonunga ko'ra jarima to'lashi kerak."]}, {"w": "어린이", "uz": "bola"}]},
+  "세금": {"syn": [{"w": "조세", "uz": "soliq", "p": "noun", "def": "taxation, taxes", "ex": ["조세는 국민의 의무예요.", "정부가 조세 제도를 바꿨어요.", "공정한 조세 정책은 소득 불평등을 줄이고 사회 복지를 확대하는 데 중요한 역할을 합니다."], "exUz": ["Soliq to'lash fuqaroning burchi.", "Hukumat soliq tizimini o'zgartirdi.", "Adolatli soliq siyosati daromadlar tengsizligini kamaytirish va ijtimoiy ta'minotni kengaytirishda muhim rol o'ynaydi."]}]},
+  "세다": {"syn": [{"w": "헤아리다", "uz": "sanamoq", "p": "verb", "def": "to count", "ex": ["별을 헤아려요.", "손가락으로 날짜를 헤아려 봤어요.", "그 행사에 모인 사람들은 헤아릴 수 없을 만큼 많아서 광장이 발 디딜 틈도 없었습니다."], "exUz": ["Yulduzlarni sanayman.", "Barmoqlarim bilan kunlarni sanab ko'rdim.", "O'sha tadbirga yig'ilgan odamlar sanab bo'lmaydigan darajada ko'p bo'lib, maydonda oyoq qo'yishga joy yo'q edi."]}, {"w": "계산하다", "uz": "hisoblamoq"}]},
   "세상": {"syn": [{"w": "세계", "uz": "dunyo"}]},
   "세월": {"syn": [{"w": "시간", "uz": "vaqt"}]},
   "세탁물": {"syn": [{"w": "빨래", "uz": "kir"}]},
   "소감": {"syn": [{"w": "감상", "uz": "taassurot"}]},
-  "소규모": {"ant": [{"w": "대규모", "uz": "katta miqyos"}]},
+  "소규모": {"ant": [{"w": "대규모", "uz": "katta miqyos", "p": "noun", "def": "large scale", "ex": ["대규모 공연이 열려요.", "대규모 공사 때문에 길이 막혀요.", "정부는 대규모 투자를 통해 친환경 에너지 산업을 육성할 계획이라고 발표했습니다."], "exUz": ["Katta miqyosdagi konsert o'tkaziladi.", "Katta miqyosdagi qurilish tufayli yo'l tiqilib qolgan.", "Hukumat katta miqyosdagi investitsiyalar orqali ekologik toza energetika sanoatini rivojlantirish rejasini e'lon qildi."]}]},
   "소극적": {"ant": [{"w": "적극적", "uz": "faol"}]},
-  "소년": {"ant": [{"w": "소녀", "uz": "qizcha"}]}
+  "소년": {"ant": [{"w": "소녀", "uz": "qizcha", "p": "noun", "def": "young girl", "ex": ["소녀가 웃어요.", "그 소녀는 피아노를 잘 쳐요.", "작은 마을에 사는 한 소녀가 꿈을 이루기 위해 도시로 떠나는 이야기가 많은 사람들을 감동시켰습니다."], "exUz": ["Qizcha kulyapti.", "U qizcha pianinoni yaxshi chaladi.", "Kichik qishloqda yashovchi bir qizchaning orzusini amalga oshirish uchun shaharga ketishi haqidagi hikoya ko'pchilikni ta'sirlantirdi."]}]}
 };

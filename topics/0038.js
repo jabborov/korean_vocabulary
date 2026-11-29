@@ -65,21 +65,21 @@
   "원피스": ["Ko'ylak kiyaman.", "Men chiroyli ko'ylak sotib oldim.", "Yozda ko'pincha salqin ko'ylak kiyaman.", "To'yga kiyib boriladigan ko'ylakni tanlash uchun univermagda bir soatdan ko'proq aylanib chiqdim.", "Yolg'iz o'zi kiyilganda ham ko'rkam ko'rinadigan ayollar ko'ylagi shoshqaloq tongda nima kiyish haqidagi bosh qotirishni kamaytiradigan amaliy tanlovdir.", "Onamning yoshlik chog'larida kiygan eski ko'ylagida o'sha davrning modasi va olis xotiralar to'laligicha saqlanib qolgan edi."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0038"] = {
-  "외출하다": {"syn": [{"w": "나가다", "uz": "chiqmoq"}], "ant": [{"w": "귀가하다", "uz": "uyga qaytmoq"}]},
+  "외출하다": {"syn": [{"w": "나가다", "uz": "chiqmoq"}], "ant": [{"w": "귀가하다", "uz": "uyga qaytmoq", "p": "verb", "def": "to return home", "ex": ["저녁 일곱 시에 귀가했어요.", "늦게 귀가할 때는 가족에게 미리 연락하세요.", "야근이 잦은 직장인들은 밤늦게 귀가하는 일이 많아 가족과 보내는 시간이 부족하다고 호소합니다."], "exUz": ["Kechki soat yettida uyga qaytdim.", "Kech uyga qaytganingizda oilangizga oldindan xabar bering.", "Tez-tez kechgacha ishlaydigan xodimlar tunda kech uyga qaytishi ko'p bo'lgani uchun oilasi bilan o'tkazadigan vaqt yetishmasligidan shikoyat qiladi."]}]},
   "외할머니": {"ant": [{"w": "외할아버지", "uz": "bobo"}]},
   "외할아버지": {"ant": [{"w": "외할머니", "uz": "buvi"}]},
-  "왼쪽": {"syn": [{"w": "좌측", "uz": "chap tomon"}], "ant": [{"w": "오른쪽", "uz": "o'ng tomon"}]},
+  "왼쪽": {"syn": [{"w": "좌측", "uz": "chap tomon", "p": "noun", "def": "left side", "ex": ["화장실은 좌측에 있어요.", "엘리베이터에서 내려서 좌측으로 가세요.", "한국에서는 자동차가 도로의 우측으로 다니기 때문에 운전석이 차의 좌측에 있습니다."], "exUz": ["Hojatxona chap tomonda.", "Liftdan tushib, chap tomonga yuring.", "Koreyada mashinalar yo'lning o'ng tomonidan yurgani uchun haydovchi o'rindig'i mashinaning chap tomonida joylashgan."]}], "ant": [{"w": "오른쪽", "uz": "o'ng tomon"}]},
   "요금": {"syn": [{"w": "비용", "uz": "xarajat"}]},
   "요리": {"syn": [{"w": "음식", "uz": "taom"}]},
   "요즘": {"syn": [{"w": "요새", "uz": "shu kunlarda"}, {"w": "최근", "uz": "yaqinda"}], "ant": [{"w": "옛날", "uz": "qadimda"}]},
-  "우선": {"syn": [{"w": "먼저", "uz": "avval"}, {"w": "일단", "uz": "avvalo"}], "ant": [{"w": "나중에", "uz": "keyinroq"}]},
+  "우선": {"syn": [{"w": "먼저", "uz": "avval"}, {"w": "일단", "uz": "avvalo"}], "ant": [{"w": "나중에", "uz": "keyinroq", "p": "adverb", "def": "later", "ex": ["나중에 전화할게요.", "지금은 바쁘니까 나중에 다시 이야기합시다.", "당장은 힘들더라도 나중에 돌아보면 지금의 경험이 큰 도움이 되었다는 것을 알게 될 것입니다."], "exUz": ["Keyinroq qo'ng'iroq qilaman.", "Hozir bandman, keyinroq yana gaplashaylik.", "Hozir qiyin bo'lsa ham, keyinroq ortga qarasangiz, hozirgi tajriba katta yordam berganini tushunasiz."]}]},
   "운동": {"syn": [{"w": "스포츠", "uz": "sport"}, {"w": "체육", "uz": "jismoniy tarbiya"}]},
-  "운동복": {"syn": [{"w": "체육복", "uz": "sport kiyimi"}]},
+  "운동복": {"syn": [{"w": "체육복", "uz": "sport kiyimi", "p": "noun", "def": "gym clothes, tracksuit", "ex": ["체육복을 입었어요.", "내일 체육 시간이 있으니까 체육복을 꼭 가져오세요.", "학생들이 편하게 운동할 수 있도록 학교에서는 땀을 잘 흡수하는 소재로 만든 새 체육복을 나누어 주었습니다."], "exUz": ["Sport kiyimini kiydim.", "Ertaga jismoniy tarbiya darsi bor, sport kiyimini albatta olib keling.", "O'quvchilar qulay mashq qilishlari uchun maktab terni yaxshi shimadigan materialdan tikilgan yangi sport kiyimlarini tarqatdi."]}]},
   "운동선수": {"syn": [{"w": "선수", "uz": "sportchi"}]},
-  "운전하다": {"syn": [{"w": "몰다", "uz": "haydamoq"}]},
+  "운전하다": {"syn": [{"w": "몰다", "uz": "haydamoq", "p": "verb", "def": "to drive (a vehicle)", "ex": ["아버지가 차를 몰아요.", "형은 오토바이를 몰고 학교에 가요.", "그는 밤새도록 트럭을 몰고 달려 새벽이 되어서야 겨우 목적지에 도착할 수 있었습니다."], "exUz": ["Otam mashina haydaydi.", "Akam mototsikl haydab maktabga boradi.", "U tun bo'yi yuk mashinasini haydab, faqat tongga yaqin manzilga zo'rg'a yetib bordi."]}]},
   "울다": {"ant": [{"w": "웃다", "uz": "kulmoq"}]},
   "울리다": {"ant": [{"w": "웃기다", "uz": "kuldirmoq"}]},
-  "움직이다": {"syn": [{"w": "이동하다", "uz": "ko'chmoq"}, {"w": "흔들리다", "uz": "tebranmoq"}], "ant": [{"w": "멈추다", "uz": "to'xtamoq"}]},
+  "움직이다": {"syn": [{"w": "이동하다", "uz": "ko'chmoq", "p": "verb", "def": "to move, to relocate", "ex": ["우리는 다른 교실로 이동했어요.", "회의가 끝나면 다 같이 식당으로 이동합시다.", "태풍이 북쪽으로 이동하고 있어서 내일부터 중부 지방에도 많은 비가 내릴 것으로 예상됩니다."], "exUz": ["Biz boshqa sinfxonaga ko'chdik.", "Majlis tugagach, hammamiz birga oshxonaga o'taylik.", "To'fon shimolga qarab harakatlanayotgani sababli ertadan boshlab markaziy hududlarda ham kuchli yomg'ir yog'ishi kutilmoqda."]}, {"w": "흔들리다", "uz": "tebranmoq"}], "ant": [{"w": "멈추다", "uz": "to'xtamoq"}]},
   "웃기다": {"syn": [{"w": "재미있다", "uz": "qiziqarli"}]},
   "웃다": {"ant": [{"w": "울다", "uz": "yig'lamoq"}]}
 };

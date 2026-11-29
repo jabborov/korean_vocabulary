@@ -65,20 +65,20 @@
   "개강": ["Ertaga darslar boshlanadi.", "Darslar boshlangan birinchi kuni do'stim bilan uchrashdim.", "Semestr boshlanishi yaqinlashgani uchun darslar rejasini tuzyapman.", "Bu semestrda darslar ikkinchi martda boshlanadi, shuning uchun undan oldin fanlarga yozilishni yakunlash kerak.", "Semestr boshlanishi arafasida universitet atrofidagi mahallalar ijaraga uy va bir xonali kvartira izlayotgan talabalar bilan ertadan gavjum bo'la boshladi.", "Darslar boshlanganini bildiruvchi qo'ng'iroq ovozi bilan ta'til davomida sokin bo'lgan kampusga yana yoshlik shijoati to'lqindek bostirib kirdi."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0058"] = {
-  "간절히": {"syn": [{"w": "애타게", "uz": "intiqlik bilan"}, {"w": "절실히", "uz": "qattiq"}]},
+  "간절히": {"syn": [{"w": "애타게", "uz": "intiqlik bilan", "p": "adverb", "def": "anxiously, longingly", "ex": ["엄마를 애타게 불렀어요.", "그는 연락을 애타게 기다렸어요.", "실종된 아이의 부모는 아이가 무사히 돌아오기를 애타게 기다리며 밤을 지새웠습니다."], "exUz": ["Onasini intiqlik bilan chaqirdi.", "U xabarni intiqlik bilan kutdi.", "Bedarak yo'qolgan bolaning ota-onasi farzandi sog'-salomat qaytishini intiqlik bilan kutib, tunni bedor o'tkazdi."]}, {"w": "절실히", "uz": "qattiq", "p": "adverb", "def": "keenly, acutely", "ex": ["돈이 절실히 필요해요.", "외국에 살면서 가족의 소중함을 절실히 느꼈어요.", "이번 재난을 겪으며 체계적인 안전 관리의 필요성을 절실히 깨닫게 되었습니다."], "exUz": ["Pul qattiq kerak.", "Chet elda yashab, oilaning qadrini qattiq his qildim.", "Bu falokatni boshdan kechirib, tizimli xavfsizlik boshqaruvining zarurligini qattiq angladik."]}]},
   "간접적": {"ant": [{"w": "직접적", "uz": "bevosita"}]},
-  "갈다": {"syn": [{"w": "바꾸다", "uz": "almashtirmoq"}, {"w": "교체하다", "uz": "almashtirmoq"}]},
+  "갈다": {"syn": [{"w": "바꾸다", "uz": "almashtirmoq"}, {"w": "교체하다", "uz": "almashtirmoq", "p": "verb", "def": "to replace, to swap", "ex": ["전구를 교체했어요.", "오래된 컴퓨터를 새것으로 교체했어요.", "회사는 노후된 장비를 최신 설비로 교체하여 생산 효율을 크게 높였습니다."], "exUz": ["Lampochkani almashtirdim.", "Eski kompyuterni yangisiga almashtirdim.", "Kompaniya eskirgan uskunalarni zamonaviy jihozlarga almashtirib, ishlab chiqarish samaradorligini ancha oshirdi."]}]},
   "갈등": {"syn": [{"w": "충돌", "uz": "to'qnashuv"}]},
   "갈수록": {"syn": [{"w": "점점", "uz": "tobora"}, {"w": "점차", "uz": "asta-sekin"}]},
   "감기다": {"syn": [{"w": "감다", "uz": "o'ramoq"}], "ant": [{"w": "풀리다", "uz": "yechilmoq"}]},
   "감소": {"ant": [{"w": "증가", "uz": "ko'payish"}]},
-  "감정": {"syn": [{"w": "정서", "uz": "his-tuyg'u"}], "ant": [{"w": "이성", "uz": "aql"}]},
+  "감정": {"syn": [{"w": "정서", "uz": "his-tuyg'u", "p": "noun", "def": "emotion, sentiment", "ex": ["음악은 정서에 좋아요.", "책을 읽으면 아이들의 정서 발달에 도움이 돼요.", "그 영화는 한국인 특유의 정서를 섬세하게 표현하여 많은 관객들의 공감을 얻었습니다."], "exUz": ["Musiqa his-tuyg'ularga foydali.", "Kitob o'qish bolalarning his-tuyg'ulari rivojlanishiga yordam beradi.", "O'sha film koreyslarga xos his-tuyg'ularni nozik ifodalab, ko'plab tomoshabinlarning hamdardligiga sazovor bo'ldi."]}], "ant": [{"w": "이성", "uz": "aql"}]},
   "강수량": {"syn": [{"w": "강우량", "uz": "yog'in miqdori"}]},
   "강연": {"syn": [{"w": "강의", "uz": "ma'ruza"}]},
   "강우량": {"syn": [{"w": "강수량", "uz": "yog'in miqdori"}]},
   "강의": {"syn": [{"w": "강연", "uz": "ma'ruza"}]},
   "강하다": {"syn": [{"w": "세다", "uz": "kuchli"}], "ant": [{"w": "약하다", "uz": "kuchsiz"}]},
   "갖추다": {"syn": [{"w": "마련하다", "uz": "tayyorlamoq"}, {"w": "준비하다", "uz": "tayyorlamoq"}]},
-  "갚다": {"syn": [{"w": "돌려주다", "uz": "qaytarib bermoq"}, {"w": "보답하다", "uz": "javob qaytarmoq"}], "ant": [{"w": "빌리다", "uz": "qarz olmoq"}]},
-  "개강": {"ant": [{"w": "종강", "uz": "semestr tugashi"}]}
+  "갚다": {"syn": [{"w": "돌려주다", "uz": "qaytarib bermoq"}, {"w": "보답하다", "uz": "javob qaytarmoq", "p": "verb", "def": "to repay, to reward", "ex": ["은혜에 보답하고 싶어요.", "부모님의 사랑에 보답하기 위해 열심히 공부해요.", "그는 자신을 믿어 준 팬들의 성원에 보답하고자 매 경기 최선을 다하고 있습니다."], "exUz": ["Yaxshilikka javob qaytarmoqchiman.", "Ota-onamning mehriga javob qaytarish uchun astoydil o'qiyman.", "U o'ziga ishongan muxlislarning qo'llab-quvvatlashiga javob qaytarish uchun har bir o'yinda bor kuchini sarflamoqda."]}], "ant": [{"w": "빌리다", "uz": "qarz olmoq"}]},
+  "개강": {"ant": [{"w": "종강", "uz": "semestr tugashi", "p": "noun", "def": "end of semester", "ex": ["다음 주가 종강이에요.", "종강 후에 친구들과 여행을 갈 거예요.", "종강을 앞두고 학생들은 기말 과제와 시험 준비로 정신없이 바쁜 나날을 보내고 있습니다."], "exUz": ["Keyingi hafta semestr tugaydi.", "Semestr tugagach, do'stlarim bilan sayohatga boraman.", "Semestr tugashi arafasida talabalar yakuniy topshiriqlar va imtihonlarga tayyorgarlik bilan juda band kunlarni o'tkazishmoqda."]}]}
 };

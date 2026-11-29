@@ -68,14 +68,14 @@
   "엘리베이터": {"syn": [{"w": "승강기", "uz": "lift"}]},
   "여기": {"syn": [{"w": "이곳", "uz": "bu yer"}], "ant": [{"w": "저기", "uz": "u yer"}, {"w": "거기", "uz": "o'sha yer"}]},
   "여동생": {"ant": [{"w": "남동생", "uz": "uka"}]},
-  "여러가지": {"syn": [{"w": "각종", "uz": "turli"}, {"w": "갖가지", "uz": "har xil"}]},
+  "여러가지": {"syn": [{"w": "각종", "uz": "turli"}, {"w": "갖가지", "uz": "har xil", "p": "noun", "def": "all kinds, various", "ex": ["시장에 갖가지 과일이 있어요.", "축제에서 갖가지 음식을 맛봤어요.", "그는 사업을 시작하면서 예상치 못한 갖가지 어려움에 부딪혔지만 끝까지 포기하지 않았습니다."], "exUz": ["Bozorda har xil mevalar bor.", "Festivalda har xil taomlarni tatib ko'rdim.", "U biznesni boshlaganida kutilmagan har xil qiyinchiliklarga duch keldi, ammo oxirigacha taslim bo'lmadi."]}]},
   "여름": {"ant": [{"w": "겨울", "uz": "qish"}]},
   "여자": {"syn": [{"w": "여성", "uz": "ayol"}], "ant": [{"w": "남자", "uz": "erkak"}]},
   "여학생": {"ant": [{"w": "남학생", "uz": "o'g'il talaba"}]},
   "역": {"syn": [{"w": "정거장", "uz": "bekat"}]},
-  "연세": {"syn": [{"w": "나이", "uz": "yosh"}, {"w": "춘추", "uz": "yosh"}]},
+  "연세": {"syn": [{"w": "나이", "uz": "yosh"}, {"w": "춘추", "uz": "yosh", "p": "noun", "def": "age (honorific)", "ex": ["할아버지 춘추가 어떻게 되세요?", "그분은 춘추가 많으신데도 아주 건강하세요.", "그 노학자는 여든이 넘는 춘추에도 불구하고 매일 연구실에 나와 집필 활동을 계속하고 계십니다."], "exUz": ["Bobongizning yoshlari nechada?", "U kishi yoshlari katta bo'lsa ham juda sog'lom.", "O'sha keksa olim saksondan oshgan yoshiga qaramay har kuni ish xonasiga kelib, yozish faoliyatini davom ettirmoqdalar."]}]},
   "연습": {"syn": [{"w": "훈련", "uz": "mashg'ulot"}]},
-  "연습하다": {"syn": [{"w": "훈련하다", "uz": "mashq qilmoq"}, {"w": "익히다", "uz": "o'rganmoq"}]},
+  "연습하다": {"syn": [{"w": "훈련하다", "uz": "mashq qilmoq", "p": "verb", "def": "to train, to drill", "ex": ["선수들이 훈련해요.", "그는 매일 아침 체육관에서 훈련해요.", "국가대표 선수들은 올림픽에서 좋은 성적을 거두기 위해 하루 여덟 시간씩 강도 높게 훈련하고 있습니다."], "exUz": ["Sportchilar mashq qilmoqda.", "U har kuni ertalab sport zalida mashq qiladi.", "Terma jamoa sportchilari Olimpiadada yaxshi natija ko'rsatish uchun kuniga sakkiz soatdan jadal mashq qilmoqdalar."]}, {"w": "익히다", "uz": "o'rganmoq"}]},
   "연예인": {"syn": [{"w": "스타", "uz": "yulduz"}]},
   "열다": {"ant": [{"w": "닫다", "uz": "yopmoq"}, {"w": "잠그다", "uz": "qulflamoq"}]}
 };

@@ -66,13 +66,13 @@
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0032"] = {
   "아까": {"syn": [{"w": "방금", "uz": "hozirgina"}], "ant": [{"w": "이따가", "uz": "keyinroq"}]},
-  "아내": {"syn": [{"w": "부인", "uz": "xotin"}, {"w": "처", "uz": "xotin"}, {"w": "집사람", "uz": "xotin"}], "ant": [{"w": "남편", "uz": "er"}]},
+  "아내": {"syn": [{"w": "부인", "uz": "xotin"}, {"w": "처", "uz": "xotin", "p": "noun", "def": "wife", "ex": ["제 처는 선생님이에요.", "그는 처와 두 아이와 함께 서울에 살아요.", "그는 사업에 실패했을 때 묵묵히 곁을 지켜 준 처에게 늘 고마운 마음을 가지고 있습니다."], "exUz": ["Mening xotinim o'qituvchi.", "U xotini va ikki farzandi bilan Seulda yashaydi.", "U biznesda muvaffaqiyatsizlikka uchraganida jimgina yonida bo'lgan xotiniga doim minnatdor."]}, {"w": "집사람", "uz": "xotin", "p": "noun", "def": "my wife", "ex": ["집사람이 요리를 해요.", "집사람과 함께 주말에 영화를 봤어요.", "그는 회식 자리에서 집사람이 기다리고 있어서 일찍 들어가 봐야 한다며 먼저 자리를 떴습니다."], "exUz": ["Xotinim ovqat pishiradi.", "Dam olish kuni xotinim bilan birga kino ko'rdik.", "U korporativ ziyofatda xotini kutayotgani uchun erta qaytishi kerakligini aytib, birinchi bo'lib ketdi."]}], "ant": [{"w": "남편", "uz": "er"}]},
   "아들": {"ant": [{"w": "딸", "uz": "qiz"}]},
   "아래": {"syn": [{"w": "밑", "uz": "ost"}], "ant": [{"w": "위", "uz": "ust"}]},
-  "아름답다": {"syn": [{"w": "예쁘다", "uz": "chiroyli"}, {"w": "곱다", "uz": "nafis"}], "ant": [{"w": "추하다", "uz": "xunuk"}]},
+  "아름답다": {"syn": [{"w": "예쁘다", "uz": "chiroyli"}, {"w": "곱다", "uz": "nafis"}], "ant": [{"w": "추하다", "uz": "xunuk", "p": "adjective", "def": "ugly, unsightly", "ex": ["그 그림은 추해요.", "욕심을 부리는 모습은 정말 추해 보여요.", "아무리 외모가 아름다워도 거짓말과 이기심으로 가득한 마음은 추하게 느껴질 뿐입니다."], "exUz": ["U rasm xunuk.", "Ochko'zlik qilish juda xunuk ko'rinadi.", "Tashqi ko'rinishi qanchalik chiroyli bo'lmasin, yolg'on va xudbinlikka to'la qalb faqat xunuk tuyuladi."]}]},
   "아마": {"syn": [{"w": "어쩌면", "uz": "balki"}]},
   "아버님": {"syn": [{"w": "아버지", "uz": "ota"}], "ant": [{"w": "어머님", "uz": "ona"}]},
-  "아버지": {"syn": [{"w": "부친", "uz": "ota"}, {"w": "아빠", "uz": "dada"}], "ant": [{"w": "어머니", "uz": "ona"}]},
+  "아버지": {"syn": [{"w": "부친", "uz": "ota", "p": "noun", "def": "father (formal)", "ex": ["부친께서 오셨어요.", "그의 부친은 유명한 의사셨어요.", "그는 돌아가신 부친의 뜻을 이어받아 고향에 작은 도서관을 세웠습니다."], "exUz": ["Otalari keldilar.", "Uning otasi mashhur shifokor bo'lgan.", "U vafot etgan otasining orzusini davom ettirib, ona yurtida kichik kutubxona qurdi."]}, {"w": "아빠", "uz": "dada"}], "ant": [{"w": "어머니", "uz": "ona"}]},
   "아빠": {"syn": [{"w": "아버지", "uz": "ota"}], "ant": [{"w": "엄마", "uz": "oyi"}]},
   "아이": {"syn": [{"w": "어린이", "uz": "bola"}, {"w": "애", "uz": "bola"}], "ant": [{"w": "어른", "uz": "katta odam"}]},
   "아저씨": {"ant": [{"w": "아주머니", "uz": "xola"}]},
@@ -81,7 +81,7 @@
   "아줌마": {"syn": [{"w": "아주머니", "uz": "xola"}], "ant": [{"w": "아저씨", "uz": "amaki"}]},
   "아직": {"syn": [{"w": "여전히", "uz": "hali ham"}], "ant": [{"w": "벌써", "uz": "allaqachon"}, {"w": "이미", "uz": "allaqachon"}]},
   "아침": {"ant": [{"w": "저녁", "uz": "kechqurun"}]},
-  "아침밥": {"syn": [{"w": "아침식사", "uz": "nonushta"}, {"w": "조식", "uz": "nonushta"}], "ant": [{"w": "저녁밥", "uz": "kechki ovqat"}]},
-  "아침식사": {"syn": [{"w": "아침밥", "uz": "nonushta"}, {"w": "조식", "uz": "nonushta"}], "ant": [{"w": "저녁식사", "uz": "kechki ovqat"}]},
+  "아침밥": {"syn": [{"w": "아침식사", "uz": "nonushta"}, {"w": "조식", "uz": "nonushta", "p": "noun", "def": "breakfast (formal)", "ex": ["호텔 조식이 맛있어요.", "숙박 요금에 조식이 포함되어 있어요.", "이 호텔의 조식 뷔페는 한식과 양식을 모두 제공하여 투숙객들에게 좋은 평가를 받고 있습니다."], "exUz": ["Mehmonxona nonushtasi mazali.", "Yashash narxiga nonushta kiritilgan.", "Bu mehmonxonaning nonushta bufeti koreys va g'arb taomlarini taqdim etgani uchun mehmonlar tomonidan yuqori baholanmoqda."]}], "ant": [{"w": "저녁밥", "uz": "kechki ovqat", "p": "noun", "def": "dinner, supper", "ex": ["저녁밥을 먹었어요.", "어머니가 맛있는 저녁밥을 해 주셨어요.", "온 가족이 하루 일과를 마치고 한자리에 모여 저녁밥을 먹는 시간은 무엇보다 소중합니다."], "exUz": ["Kechki ovqatni yedim.", "Onam mazali kechki ovqat tayyorlab berdilar.", "Butun oila kunlik ishlarini tugatib, bir joyga yig'ilib kechki ovqat yeydigan vaqt hamma narsadan qadrliroqdir."]}]},
+  "아침식사": {"syn": [{"w": "아침밥", "uz": "nonushta"}, {"w": "조식", "uz": "nonushta", "p": "noun", "def": "breakfast (formal)", "ex": ["호텔 조식이 맛있어요.", "숙박 요금에 조식이 포함되어 있어요.", "이 호텔의 조식 뷔페는 한식과 양식을 모두 제공하여 투숙객들에게 좋은 평가를 받고 있습니다."], "exUz": ["Mehmonxona nonushtasi mazali.", "Yashash narxiga nonushta kiritilgan.", "Bu mehmonxonaning nonushta bufeti koreys va g'arb taomlarini taqdim etgani uchun mehmonlar tomonidan yuqori baholanmoqda."]}], "ant": [{"w": "저녁식사", "uz": "kechki ovqat"}]},
   "아프다": {"ant": [{"w": "건강하다", "uz": "sog'lom"}]}
 };

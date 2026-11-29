@@ -300,7 +300,42 @@ async function load(url){
     assert.strictEqual(rows[0].querySelector('.rel-label').textContent, 'Synonyms');
     assert.strictEqual(rows[1].querySelector('.rel-label').textContent, 'Opposites');
     const far = [...rows[1].querySelectorAll('.rel-word')].find(a => a.textContent === '멀다');
-    assert.ok(far && far.tagName === 'A' && /topic=\d{4}&q=/.test(far.getAttribute('href')), '멀다 links to its topic');
+    assert.ok(far && far.tagName === 'BUTTON' && !far.classList.contains('rel-extra'), '멀다 is a clickable vocabulary word');
+    // clicking a vocabulary word opens its details: meaning, translation, A1–C2 examples with Uzbek, link to its topic
+    far.click();
+    await t.VocabWordPopup.pending;
+    const wp = t.document.getElementById('wp'), farIt = Object.values(D).flatMap(x => x.words).find(x => x.w === '멀다');
+    assert.ok(wp.classList.contains('open') && !wp.classList.contains('wp-extra'));
+    assert.strictEqual(t.document.getElementById('wp-word').textContent, '멀다');
+    assert.match(t.document.getElementById('wp-origin').textContent, /^Opposite of 가깝다$/);
+    assert.strictEqual(t.document.getElementById('wp-def').textContent, farIt.def);
+    assert.strictEqual(t.document.getElementById('wp-tr').textContent, farIt.tr);
+    assert.deepStrictEqual([...wp.querySelectorAll('.wp-ex-lv')].map(x => x.textContent), ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+    assert.strictEqual(wp.querySelectorAll('.wp-ex-uz').length, 6);
+    assert.match(t.document.getElementById('wp-link').getAttribute('href'), /topic=\d{4}&q=/);
+    t.document.dispatchEvent(new t.KeyboardEvent('keydown', { key: 'Escape' }));
+    assert.ok(!wp.classList.contains('open'), 'Escape closes the popup');
+    // every related word not in the vocabulary is green and has details: p, def, A/B/C examples + Uzbek
+    const vocab = new Set(Object.values(D).flatMap(x => x.words.map(y => y.w)));
+    for (const k of Object.keys(R)) for (const w of Object.keys(R[k])) for (const kind of ['syn', 'ant'])
+      for (const x of R[k][w][kind] || []) if (!vocab.has(x.w)) {
+        assert.ok(x.p && x.def && x.ex.length === 3 && x.exUz.length === 3 && x.ex.every(Boolean) && x.exUz.every(Boolean), 'details for ' + x.w);
+      }
+    const extraBtn = t.document.querySelector('button.rel-word.rel-extra');
+    assert.ok(extraBtn, 'a green word on topic 0001');
+    const head = extraBtn.dataset.head, ex = R['0001'][head][extraBtn.dataset.kind][+extraBtn.dataset.i];
+    extraBtn.click();
+    assert.ok(wp.classList.contains('open') && wp.classList.contains('wp-extra'));
+    assert.strictEqual(t.document.getElementById('wp-word').textContent, ex.w);
+    assert.match(t.document.getElementById('wp-origin').textContent, new RegExp('of ' + head + '$'));
+    assert.strictEqual(t.document.getElementById('wp-def').textContent, ex.def);
+    assert.strictEqual(t.document.getElementById('wp-tr').textContent, ex.uz);
+    assert.deepStrictEqual([...wp.querySelectorAll('.wp-ex')].map(x => x.textContent), ex.ex);
+    assert.deepStrictEqual([...wp.querySelectorAll('.wp-ex-uz')].map(x => x.textContent), ex.exUz);
+    assert.deepStrictEqual([...wp.querySelectorAll('.wp-ex-lv')].map(x => x.textContent), ['A', 'B', 'C']);
+    assert.strictEqual(t.document.getElementById('wp-link').style.display, 'none');
+    t.document.getElementById('wp-close').click();
+    assert.ok(!wp.classList.contains('open'));
     // only opposites -> one row; a noun -> no block
     assert.strictEqual(entryOf('가볍다').querySelectorAll('.rel-row').length, 1);
     // a word without relations has no block
@@ -313,7 +348,7 @@ async function load(url){
     assert.ok([...shop[0].querySelectorAll('.rel-word')].some(x => x.textContent === '상점'), 'noun 가게 shows synonym 상점');
     // verbs too: 가르치다 -> opposite 배우다 (linked)
     const learn = [...entryOf('가르치다').querySelectorAll('.rel-word')].find(x => x.textContent === '배우다');
-    assert.ok(learn && learn.tagName === 'A', 'verb 가르치다 shows opposite 배우다');
+    assert.ok(learn && learn.tagName === 'BUTTON', 'verb 가르치다 shows opposite 배우다');
     // adverbs too: 가끔 -> synonym 때때로, opposite 자주
     const sometimes = entryOf('가끔').querySelectorAll('.rel-row');
     assert.strictEqual(sometimes.length, 2);
@@ -336,7 +371,38 @@ async function load(url){
       h.document.getElementById('rw-next').click();
       await h.VocabRandom.pending;
     }
-    assert.ok(sawRel && sawNone, 'random card showed words with and without relations'); }
+    assert.ok(sawRel && sawNone, 'random card showed words with and without relations');
+    // random card: synonyms / opposites are buttons (green if not in the word list) that open the details popup
+    let clickedVocab = false, clickedExtra = false;
+    for (let n = 0; n < 2000 && !(clickedVocab && clickedExtra); n++) {
+      h.document.getElementById('rw-next').click();
+      await h.VocabRandom.pending;
+      const k = h.document.getElementById('rw-topic').getAttribute('href').split('topic=')[1];
+      const head = h.document.getElementById('rw-word').textContent, rel = (R[k] || {})[head];
+      if (!rel) continue;
+      for (const kind of ['syn', 'ant']) (rel[kind] || []).forEach((x, i) => {
+        const b = h.document.querySelectorAll(`#rw-${kind} .rw-rel-word`)[i];
+        assert.ok(b && b.tagName === 'BUTTON' && b.textContent === x.w);
+        assert.strictEqual(b.classList.contains('rw-rel-extra'), !!x.ex, 'green only if not in the word list: ' + x.w);
+      });
+      const b = h.document.querySelector(clickedExtra ? '.rw-rel-word:not(.rw-rel-extra)' : '.rw-rel-word.rw-rel-extra');
+      if (!b) continue;
+      const kind = b.closest('#rw-syn') ? 'syn' : 'ant', x = rel[kind].find(y => y.w === b.textContent);
+      b.click();
+      await h.VocabWordPopup.pending;
+      const wp = h.document.getElementById('wp');
+      assert.ok(wp.classList.contains('open'));
+      assert.strictEqual(h.document.getElementById('wp-word').textContent, x.w);
+      assert.strictEqual(h.document.getElementById('wp-origin').textContent, (kind === 'syn' ? 'Synonym' : 'Opposite') + ' of ' + head);
+      assert.strictEqual(wp.querySelectorAll('.wp-ex').length, x.ex ? 3 : 6);
+      assert.strictEqual(wp.classList.contains('wp-extra'), !!x.ex);
+      // Escape closes the popup only; the random card stays open underneath
+      h.document.dispatchEvent(new h.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+      assert.ok(!wp.classList.contains('open'));
+      assert.ok(h.document.querySelector('.rw-backdrop').classList.contains('open'), 'random card still open');
+      if (x.ex) clickedExtra = true; else clickedVocab = true;
+    }
+    assert.ok(clickedVocab && clickedExtra, 'clicked both kinds of related word in the random card'); }
 
   // ---- Per-topic data files (topics/NNNN.js, loader.js) ----
   { const h = await load('index.html'), D = h.VOCAB_DATA;

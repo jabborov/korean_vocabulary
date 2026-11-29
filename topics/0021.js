@@ -66,19 +66,19 @@
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0021"] = {
   "바뀌다": {"syn": [{"w": "변하다", "uz": "o'zgarmoq"}, {"w": "달라지다", "uz": "o'zgarmoq"}]},
-  "바닷가": {"syn": [{"w": "해변", "uz": "sohil"}]},
-  "바라다": {"syn": [{"w": "원하다", "uz": "xohlamoq"}, {"w": "희망하다", "uz": "umid qilmoq"}]},
-  "바로": {"syn": [{"w": "즉시", "uz": "darhol"}, {"w": "당장", "uz": "shu zahoti"}, {"w": "곧", "uz": "tez orada"}]},
-  "바르다": {"syn": [{"w": "칠하다", "uz": "bo'yamoq"}]},
+  "바닷가": {"syn": [{"w": "해변", "uz": "sohil", "p": "noun", "def": "beach, seashore", "ex": ["해변에서 놀았어요.", "여름에는 해변에 사람이 정말 많아요.", "우리는 해가 지는 해변을 천천히 걸으며 지난 추억에 대해 이야기를 나누었습니다."], "exUz": ["Sohilda o'ynadik.", "Yozda sohilda odamlar juda ko'p bo'ladi.", "Biz quyosh botayotgan sohil bo'ylab sekin yurib, o'tgan xotiralar haqida suhbatlashdik."]}]},
+  "바라다": {"syn": [{"w": "원하다", "uz": "xohlamoq"}, {"w": "희망하다", "uz": "umid qilmoq", "p": "verb", "def": "to hope, to wish", "ex": ["저는 의사가 되기를 희망해요.", "그는 한국 회사에 취직하기를 희망하고 있어요.", "본 행사에 참가를 희망하시는 분은 이번 주 금요일까지 신청서를 제출해 주시기 바랍니다."], "exUz": ["Men shifokor bo'lishni umid qilaman.", "U Koreya kompaniyasiga ishga kirishni umid qilmoqda.", "Ushbu tadbirda qatnashishni umid qilganlar arizani shu haftaning jumasigacha topshirishlari so'raladi."]}]},
+  "바로": {"syn": [{"w": "즉시", "uz": "darhol", "p": "adverb", "def": "immediately, at once", "ex": ["즉시 오세요.", "문제가 생기면 즉시 저에게 연락하세요.", "화재 경보가 울리자 건물 안의 모든 사람은 즉시 비상구를 통해 밖으로 대피하였습니다."], "exUz": ["Darhol keling.", "Muammo bo'lsa, darhol menga xabar bering.", "Yong'in signali chalinishi bilan binodagi hamma darhol favqulodda chiqish orqali tashqariga chiqdi."]}, {"w": "당장", "uz": "shu zahoti"}, {"w": "곧", "uz": "tez orada"}]},
+  "바르다": {"syn": [{"w": "칠하다", "uz": "bo'yamoq", "p": "verb", "def": "to paint, to coat", "ex": ["벽을 칠했어요.", "주말에 아버지와 함께 대문을 파란색으로 칠했어요.", "오래된 건물을 새롭게 꾸미기 위해 인부들은 외벽을 밝은 색으로 칠하는 작업을 진행하였습니다."], "exUz": ["Devorni bo'yadim.", "Dam olish kuni otam bilan darvozani ko'k rangga bo'yadik.", "Eski binoni yangilash uchun ishchilar tashqi devorni och rangga bo'yash ishlarini olib bordilar."]}]},
   "바쁘다": {"ant": [{"w": "한가하다", "uz": "bo'sh"}]},
   "밖": {"syn": [{"w": "바깥", "uz": "tashqari"}], "ant": [{"w": "안", "uz": "ich"}]},
   "반갑다": {"syn": [{"w": "기쁘다", "uz": "xursand"}]},
   "반달": {"ant": [{"w": "보름달", "uz": "to'lin oy"}]},
-  "반바지": {"ant": [{"w": "긴바지", "uz": "uzun shim"}]},
+  "반바지": {"ant": [{"w": "긴바지", "uz": "uzun shim", "p": "noun", "def": "long pants, trousers", "ex": ["오늘은 긴바지를 입었어요.", "산에 갈 때는 반바지보다 긴바지가 좋아요.", "날씨가 갑자기 쌀쌀해져서 옷장 깊숙이 넣어 두었던 긴바지를 다시 꺼내 입었습니다."], "exUz": ["Bugun uzun shim kiydim.", "Tog'ga borganda kalta shimdan ko'ra uzun shim yaxshi.", "Havo birdan salqinlashgani uchun shkafning ichkarisiga qo'yib qo'ygan uzun shimimni yana olib kiydim."]}]},
   "받다": {"ant": [{"w": "주다", "uz": "bermoq"}, {"w": "보내다", "uz": "yubormoq"}]},
   "발": {"ant": [{"w": "손", "uz": "qo'l"}]},
   "발가락": {"ant": [{"w": "손가락", "uz": "qo'l barmog'i"}]},
-  "발전": {"syn": [{"w": "발달", "uz": "rivojlanish"}], "ant": [{"w": "퇴보", "uz": "orqaga ketish"}]},
-  "밝다": {"syn": [{"w": "환하다", "uz": "yorug'"}], "ant": [{"w": "어둡다", "uz": "qorong'i"}]},
+  "발전": {"syn": [{"w": "발달", "uz": "rivojlanish"}], "ant": [{"w": "퇴보", "uz": "orqaga ketish", "p": "noun", "def": "regression, decline", "ex": ["이것은 퇴보예요.", "변화를 거부하면 퇴보할 수밖에 없어요.", "일부 학자들은 무분별한 개발이 오히려 사회의 퇴보를 가져올 수 있다고 경고하였습니다."], "exUz": ["Bu orqaga ketish.", "O'zgarishni rad etsangiz, orqaga ketishdan boshqa yo'l yo'q.", "Ba'zi olimlar o'ylamasdan qilingan rivojlanish aksincha jamiyatning orqaga ketishiga olib kelishi mumkinligini ogohlantirdilar."]}]},
+  "밝다": {"syn": [{"w": "환하다", "uz": "yorug'", "p": "adjective", "def": "bright, light", "ex": ["방이 환해요.", "창문을 여니까 방 안이 환해졌어요.", "도시의 밤거리는 화려한 네온사인으로 대낮처럼 환하게 빛나고 있었습니다."], "exUz": ["Xona yorug'.", "Derazani ochganimda xona ichi yorug' bo'ldi.", "Shaharning tungi ko'chalari yorqin neon chiroqlar bilan kunduzgidek yorug' porlab turardi."]}], "ant": [{"w": "어둡다", "uz": "qorong'i"}]},
   "밤": {"ant": [{"w": "낮", "uz": "kunduz"}]}
 };

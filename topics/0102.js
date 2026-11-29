@@ -65,18 +65,18 @@
   "스피커": ["Karnay katta.", "Karnayni yoqaman.", "Men bluetooth karnay orqali musiqa tinglab, uy yig'ishtiraman.", "Ma'ruza zalidagi karnaylar yaxshi ishlamagani uchun orqada o'tirganlar gaplarni yaxshi eshitolmadi.", "Sun'iy intellektli karnaylar keng tarqalgani sari maishiy texnikani faqat ovoz orqali boshqarish turmush tarzi odatiy holga aylanib bormoqda.", "Eski karnaydan taralayotgan shitirlagan qadimiy qo'shiq unutilgan yoshlik yillarini xira tovush to'lqinlarida qayta tiriltirdi."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0102"] = {
-  "수선하다": {"syn": [{"w": "고치다", "uz": "tuzatmoq"}, {"w": "수리하다", "uz": "ta'mirlamoq"}]},
+  "수선하다": {"syn": [{"w": "고치다", "uz": "tuzatmoq"}, {"w": "수리하다", "uz": "ta'mirlamoq", "p": "verb", "def": "to repair, to fix", "ex": ["자동차를 수리했어요.", "고장 난 냉장고를 수리하는 데 이틀이 걸렸습니다.", "오래된 건물을 수리하는 비용이 새로 짓는 비용보다 더 많이 들 수도 있다는 의견이 나왔습니다."], "exUz": ["Mashinani ta'mirladim.", "Buzilgan muzlatgichni ta'mirlashga ikki kun ketdi.", "Eski binoni ta'mirlash xarajati yangisini qurish xarajatidan ham ko'proq bo'lishi mumkinligi haqida fikr bildirildi."]}]},
   "수입": {"ant": [{"w": "수출", "uz": "eksport"}, {"w": "지출", "uz": "xarajat"}]},
-  "수정": {"syn": [{"w": "정정", "uz": "tuzatish"}]},
-  "수준": {"syn": [{"w": "레벨", "uz": "daraja"}]},
+  "수정": {"syn": [{"w": "정정", "uz": "tuzatish", "p": "noun", "def": "correction, revision", "ex": ["틀린 글자를 정정했어요.", "신문에 정정 기사가 실렸어요.", "방송국은 잘못된 보도에 대해 공식적으로 사과하고 정정 보도를 내보냈습니다."], "exUz": ["Xato harfni tuzatdim.", "Gazetada tuzatish maqolasi chop etildi.", "Telekanal noto'g'ri xabar uchun rasman uzr so'rab, tuzatish xabarini efirga uzatdi."]}]},
+  "수준": {"syn": [{"w": "레벨", "uz": "daraja", "p": "noun", "def": "level", "ex": ["게임 레벨이 올랐어요.", "제 한국어 레벨은 중급이에요.", "학생들의 레벨에 맞는 교재를 선택하는 것이 효과적인 수업의 첫걸음입니다."], "exUz": ["O'yindagi darajam ko'tarildi.", "Mening koreys tili darajam o'rta.", "O'quvchilarning darajasiga mos darslik tanlash samarali darsning birinchi qadamidir."]}]},
   "수출": {"ant": [{"w": "수입", "uz": "import"}]},
-  "숙녀복": {"syn": [{"w": "여성복", "uz": "ayollar kiyimi"}], "ant": [{"w": "신사복", "uz": "erkaklar kiyimi"}]},
-  "숙이다": {"syn": [{"w": "굽히다", "uz": "egmoq"}], "ant": [{"w": "들다", "uz": "ko'tarmoq"}]},
-  "순간": {"syn": [{"w": "찰나", "uz": "lahza"}]},
-  "술집": {"syn": [{"w": "주점", "uz": "mayxona"}]},
-  "숨기다": {"syn": [{"w": "감추다", "uz": "yashirmoq"}], "ant": [{"w": "드러내다", "uz": "oshkor qilmoq"}, {"w": "밝히다", "uz": "oshkor qilmoq"}]},
+  "숙녀복": {"syn": [{"w": "여성복", "uz": "ayollar kiyimi"}], "ant": [{"w": "신사복", "uz": "erkaklar kiyimi", "p": "noun", "def": "men's suit, menswear", "ex": ["신사복을 샀어요.", "신사복 매장은 3층에 있어요.", "그는 면접을 앞두고 백화점에 가서 몸에 잘 맞는 신사복 한 벌을 맞추었습니다."], "exUz": ["Erkaklar kiyimi sotib oldim.", "Erkaklar kiyimi do'koni uchinchi qavatda.", "U suhbat oldidan univermagga borib, egniga yaxshi tushadigan bir juft erkaklar kostyumini buyurtma qildi."]}]},
+  "숙이다": {"syn": [{"w": "굽히다", "uz": "egmoq", "p": "verb", "def": "to bend, to bow", "ex": ["허리를 굽혔어요.", "무릎을 굽혀서 아이와 눈을 맞췄어요.", "그는 끝까지 자신의 뜻을 굽히지 않고 옳다고 믿는 길을 걸어갔습니다."], "exUz": ["Belimni egdim.", "Tizzamni egib, bola bilan ko'zlarimizni bir tekislikka keltirdim.", "U oxirigacha o'z fikridan qaytmay, to'g'ri deb bilgan yo'lidan bordi."]}], "ant": [{"w": "들다", "uz": "ko'tarmoq"}]},
+  "순간": {"syn": [{"w": "찰나", "uz": "lahza", "p": "noun", "def": "instant, split second", "ex": ["찰나의 순간이었어요.", "공이 날아오는 찰나에 몸을 피했어요.", "사진작가는 새가 날아오르는 찰나를 포착하기 위해 몇 시간 동안 기다렸습니다."], "exUz": ["Bu bir lahzalik hodisa edi.", "To'p uchib kelayotgan lahzada o'zimni chetga oldim.", "Fotograf qush uchib ketayotgan lahzani suratga olish uchun bir necha soat kutdi."]}]},
+  "술집": {"syn": [{"w": "주점", "uz": "mayxona", "p": "noun", "def": "pub, tavern", "ex": ["주점에 갔어요.", "회사 근처 주점에서 동료들과 한잔했어요.", "대학가 주변에는 학생들을 대상으로 하는 저렴한 주점들이 많이 모여 있습니다."], "exUz": ["Mayxonaga bordim.", "Ishxona yaqinidagi mayxonada hamkasblar bilan bir piyola ichdik.", "Universitetlar atrofida talabalarga mo'ljallangan arzon mayxonalar ko'p to'plangan."]}]},
+  "숨기다": {"syn": [{"w": "감추다", "uz": "yashirmoq", "p": "verb", "def": "to hide, to conceal", "ex": ["선물을 침대 밑에 감췄어요.", "그는 슬픔을 감추려고 웃었어요.", "회사는 제품의 결함을 감추려다가 결국 소비자들의 신뢰를 잃고 말았습니다."], "exUz": ["Sovg'ani karavot tagiga yashirdim.", "U qayg'usini yashirish uchun kuldi.", "Kompaniya mahsulotdagi nuqsonni yashirmoqchi bo'lib, oxir-oqibat iste'molchilar ishonchini yo'qotdi."]}], "ant": [{"w": "드러내다", "uz": "oshkor qilmoq", "p": "verb", "def": "to reveal, to expose", "ex": ["감정을 드러내요.", "그는 자신의 실력을 드러냈어요.", "그 기사는 정부 기관의 부정부패를 세상에 드러내어 큰 파장을 일으켰습니다."], "exUz": ["His-tuyg'ularini oshkor qiladi.", "U o'z mahoratini oshkor qildi.", "O'sha maqola davlat idorasidagi korrupsiyani dunyoga oshkor qilib, katta shov-shuvga sabab bo'ldi."]}, {"w": "밝히다", "uz": "oshkor qilmoq"}]},
   "숨다": {"ant": [{"w": "나타나다", "uz": "paydo bo'lmoq"}]},
-  "숲": {"syn": [{"w": "수풀", "uz": "o'rmon"}]},
-  "스님": {"syn": [{"w": "승려", "uz": "rohib"}]},
+  "숲": {"syn": [{"w": "수풀", "uz": "o'rmon", "p": "noun", "def": "thicket, woods", "ex": ["수풀 속에 토끼가 있어요.", "아이들이 수풀 사이로 숨었어요.", "깊은 수풀 속을 헤치고 나아가자 맑은 시냇물이 흐르는 작은 골짜기가 나타났습니다."], "exUz": ["O'rmon ichida quyon bor.", "Bolalar o'rmon orasiga yashirinishdi.", "Qalin o'rmon ichidan yo'l ochib borganimizda, tiniq soy oqayotgan kichik vodiy paydo bo'ldi."]}]},
+  "스님": {"syn": [{"w": "승려", "uz": "rohib", "p": "noun", "def": "Buddhist monk", "ex": ["절에 승려가 있어요.", "승려들이 아침마다 기도를 해요.", "그 승려는 평생 산속 절에서 수행하며 가난한 사람들을 돕는 데 힘썼습니다."], "exUz": ["Ibodatxonada rohib bor.", "Rohiblar har kuni ertalab ibodat qiladi.", "U rohib butun umr tog'dagi ibodatxonada riyozat chekib, kambag'allarga yordam berishga harakat qildi."]}]},
   "스스로": {"syn": [{"w": "혼자", "uz": "yolg'iz"}, {"w": "직접", "uz": "o'zi"}]}
 };

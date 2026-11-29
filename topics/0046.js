@@ -65,22 +65,22 @@
   "중국": ["Xitoyga boraman.", "Xitoy juda katta.", "Xitoylik do'stim bo'lgani uchun xitoy taomlarini tez-tez yeyman.", "Xitoyning aholisi ko'p va hududi keng bo'lgani uchun har bir mintaqada taomlar va shevalar xilma-xil rivojlangan.", "Xitoyning jadal iqtisodiy o'sishi jahon iqtisodiyoti va savdo tizimiga katta ta'sir ko'rsatmoqda.", "Xitoy va Koreya uzoq tarix davomida bir-biriga ta'sir o'tkazib, ieroglif madaniyati doirasi degan umumiy ildizga ega bo'lib kelgan."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0046"] = {
-  "종일": {"syn": [{"w": "온종일", "uz": "kun bo'yi"}]},
+  "종일": {"syn": [{"w": "온종일", "uz": "kun bo'yi", "p": "adverb", "def": "all day long", "ex": ["온종일 비가 왔어요.", "어제는 온종일 집에서 쉬었어요.", "그는 중요한 발표를 앞두고 온종일 자료를 정리하느라 식사도 제대로 하지 못했습니다."], "exUz": ["Kun bo'yi yomg'ir yog'di.", "Kecha kun bo'yi uyda dam oldim.", "U muhim taqdimot oldidan kun bo'yi materiallarni tayyorlash bilan band bo'lib, ovqatni ham to'g'ri yeya olmadi."]}]},
   "좋다": {"syn": [{"w": "훌륭하다", "uz": "ajoyib"}], "ant": [{"w": "나쁘다", "uz": "yomon"}, {"w": "싫다", "uz": "yoqmaydigan"}]},
   "좋아하다": {"syn": [{"w": "사랑하다", "uz": "sevmoq"}, {"w": "즐기다", "uz": "zavqlanmoq"}], "ant": [{"w": "싫어하다", "uz": "yoqtirmaslik"}]},
   "죄송하다": {"syn": [{"w": "미안하다", "uz": "uzr"}]},
-  "주": {"syn": [{"w": "주일", "uz": "hafta"}]},
+  "주": {"syn": [{"w": "주일", "uz": "hafta", "p": "noun", "def": "week", "ex": ["두 주일 동안 여행했어요.", "한 주일에 한 번 부모님께 전화해요.", "공사는 예정보다 한 주일 정도 늦어졌지만 큰 문제 없이 마무리될 것으로 보입니다."], "exUz": ["Ikki hafta davomida sayohat qildim.", "Haftada bir marta ota-onamga qo'ng'iroq qilaman.", "Qurilish rejadagidan bir haftacha kechikdi, ammo katta muammosiz yakunlanadiganga o'xshaydi."]}]},
   "주다": {"syn": [{"w": "건네다", "uz": "uzatmoq"}], "ant": [{"w": "받다", "uz": "olmoq"}, {"w": "빼앗다", "uz": "tortib olmoq"}]},
   "주로": {"syn": [{"w": "대개", "uz": "asosan"}]},
-  "주말": {"ant": [{"w": "주중", "uz": "hafta ichi"}]},
+  "주말": {"ant": [{"w": "주중", "uz": "hafta ichi", "p": "noun", "def": "weekdays", "ex": ["주중에는 바빠요.", "주중에는 일하고 주말에는 쉬어요.", "주중에는 업무에 집중하고 주말에는 가족과 시간을 보내는 생활 방식이 정신 건강에 도움이 된다고 합니다."], "exUz": ["Hafta ichida bandman.", "Hafta ichida ishlayman, dam olish kunlari dam olaman.", "Hafta ichida ishga diqqat qilib, dam olish kunlari oila bilan vaqt o'tkazish turmush tarzi ruhiy salomatlik uchun foydali deyishadi."]}]},
   "주문하다": {"syn": [{"w": "시키다", "uz": "buyurtma bermoq"}], "ant": [{"w": "취소하다", "uz": "bekor qilmoq"}]},
   "주변": {"syn": [{"w": "주위", "uz": "atrof"}, {"w": "근처", "uz": "yaqin atrof"}]},
   "주위": {"syn": [{"w": "주변", "uz": "atrof"}, {"w": "근처", "uz": "yaqin atrof"}]},
-  "주인": {"syn": [{"w": "소유자", "uz": "egasi"}], "ant": [{"w": "손님", "uz": "mehmon"}]},
+  "주인": {"syn": [{"w": "소유자", "uz": "egasi", "p": "noun", "def": "owner, possessor", "ex": ["이 차의 소유자는 누구예요?", "건물 소유자가 월세를 올렸어요.", "토지 소유자의 동의 없이는 그 땅에 어떠한 건물도 지을 수 없다는 것이 법원의 판단이었습니다."], "exUz": ["Bu mashinaning egasi kim?", "Bino egasi ijara haqini oshirdi.", "Sudning qaroriga ko'ra, yer egasining roziligisiz o'sha yerda hech qanday bino qurish mumkin emas."]}], "ant": [{"w": "손님", "uz": "mehmon"}]},
   "주차하다": {"syn": [{"w": "세우다", "uz": "to'xtatmoq"}]},
-  "주황색": {"syn": [{"w": "오렌지색", "uz": "to'q sariq rang"}]},
+  "주황색": {"syn": [{"w": "오렌지색", "uz": "to'q sariq rang", "p": "noun", "def": "orange (color)", "ex": ["오렌지색 가방을 샀어요.", "가을이 되면 나뭇잎이 오렌지색으로 변해요.", "오렌지색은 밝고 따뜻한 느낌을 주기 때문에 식당이나 카페의 인테리어에 자주 사용됩니다."], "exUz": ["To'q sariq rangli sumka sotib oldim.", "Kuz kelganda barglar to'q sariq rangga kiradi.", "To'q sariq rang yorqin va iliq taassurot uyg'otgani uchun oshxona va kafelarning ichki bezagida ko'p ishlatiladi."]}]},
   "죽다": {"ant": [{"w": "살다", "uz": "yashamoq"}, {"w": "태어나다", "uz": "tug'ilmoq"}]},
-  "준비": {"syn": [{"w": "대비", "uz": "tayyorgarlik"}]},
+  "준비": {"syn": [{"w": "대비", "uz": "tayyorgarlik", "p": "noun", "def": "preparation, readiness", "ex": ["추위에 대비를 해요.", "시험에 대비해서 매일 공부하고 있어요.", "전문가들은 지진과 같은 자연재해에 대비하기 위해 평소에 비상용품을 준비해 두라고 조언합니다."], "exUz": ["Sovuqqa tayyorgarlik ko'raman.", "Imtihonga tayyorgarlik sifatida har kuni o'qiyapman.", "Mutaxassislar zilzila kabi tabiiy ofatlarga tayyorgarlik ko'rish uchun oddiy kunlarda favqulodda zarur buyumlarni tayyorlab qo'yishni maslahat beradi."]}]},
   "준비하다": {"syn": [{"w": "마련하다", "uz": "tayyorlamoq"}, {"w": "차리다", "uz": "tayyorlamoq"}, {"w": "갖추다", "uz": "jihozlamoq"}]},
-  "줄다": {"syn": [{"w": "줄어들다", "uz": "kamaymoq"}, {"w": "감소하다", "uz": "kamaymoq"}], "ant": [{"w": "늘다", "uz": "ko'paymoq"}, {"w": "늘어나다", "uz": "ko'paymoq"}]}
+  "줄다": {"syn": [{"w": "줄어들다", "uz": "kamaymoq"}, {"w": "감소하다", "uz": "kamaymoq", "p": "verb", "def": "to decrease, decline", "ex": ["학생 수가 감소했어요.", "요즘 아이를 낳는 사람이 감소하고 있어요.", "출생률이 계속 감소하면서 일부 지방에서는 학생이 없어 문을 닫는 학교가 늘어나고 있습니다."], "exUz": ["O'quvchilar soni kamaydi.", "Hozirgi kunda farzand ko'radigan odamlar kamaymoqda.", "Tug'ilish darajasi to'xtovsiz kamayishi bilan ba'zi viloyatlarda o'quvchi yo'qligi sababli yopilayotgan maktablar ko'paymoqda."]}], "ant": [{"w": "늘다", "uz": "ko'paymoq"}, {"w": "늘어나다", "uz": "ko'paymoq"}]}
 };

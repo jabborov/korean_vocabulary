@@ -68,11 +68,11 @@
   "커피숍": {"syn": [{"w": "카페", "uz": "kafe"}, {"w": "찻집", "uz": "choyxona"}]},
   "켜다": {"syn": [{"w": "틀다", "uz": "yoqmoq"}], "ant": [{"w": "끄다", "uz": "o'chirmoq"}]},
   "크다": {"ant": [{"w": "작다", "uz": "kichik"}]},
-  "크리스마스": {"syn": [{"w": "성탄절", "uz": "Rojdestvo"}]},
-  "큰아버지": {"syn": [{"w": "백부", "uz": "amaki"}], "ant": [{"w": "큰어머니", "uz": "amakining xotini"}]},
-  "큰어머니": {"syn": [{"w": "백모", "uz": "amakining xotini"}], "ant": [{"w": "큰아버지", "uz": "amaki"}]},
-  "키": {"syn": [{"w": "신장", "uz": "bo'y"}]},
+  "크리스마스": {"syn": [{"w": "성탄절", "uz": "Rojdestvo", "p": "noun", "def": "Christmas", "ex": ["성탄절에 선물을 받았어요.", "성탄절이 되면 거리에 예쁜 장식이 많아요.", "성탄절을 앞두고 많은 사람들이 어려운 이웃을 돕기 위해 자선 단체에 기부하는 등 나눔을 실천하고 있습니다."], "exUz": ["Rojdestvoda sovg'a oldim.", "Rojdestvo kelganda ko'chalarda chiroyli bezaklar ko'p bo'ladi.", "Rojdestvo arafasida ko'p odamlar muhtoj qo'shnilarga yordam berish uchun xayriya tashkilotlariga xayr-ehson qilish kabi ezgu ishlarni amalga oshirmoqda."]}]},
+  "큰아버지": {"syn": [{"w": "백부", "uz": "amaki", "p": "noun", "def": "uncle (father's elder brother)", "ex": ["백부께서 오셨어요.", "백부께서는 저에게 많은 조언을 해 주셨어요.", "백부께서는 집안의 장남으로서 할아버지가 돌아가신 후 가족의 대소사를 도맡아 처리하셨습니다."], "exUz": ["Amakim keldilar.", "Amakim menga ko'p maslahatlar berdilar.", "Amakim oilaning to'ng'ich o'g'li sifatida bobom vafot etgach, oilaning katta-kichik ishlarini o'z zimmasiga olib bajardilar."]}], "ant": [{"w": "큰어머니", "uz": "amakining xotini"}]},
+  "큰어머니": {"syn": [{"w": "백모", "uz": "amakining xotini", "p": "noun", "def": "aunt (wife of father's elder brother)", "ex": ["백모께서 전화하셨어요.", "백모께서 직접 만든 떡을 보내 주셨어요.", "백모께서는 제사 때마다 음식 준비를 도맡으시며 집안의 전통을 지켜 오셨습니다."], "exUz": ["Amakimning xotini qo'ng'iroq qildilar.", "Amakimning xotini o'zlari tayyorlagan tok yuborib berdilar.", "Amakimning xotini har bir xotira marosimida taom tayyorlashni o'z zimmalariga olib, oila an'analarini saqlab kelganlar."]}], "ant": [{"w": "큰아버지", "uz": "amaki"}]},
+  "키": {"syn": [{"w": "신장", "uz": "bo'y", "p": "noun", "def": "height, stature", "ex": ["제 신장은 170센티미터예요.", "농구 선수들은 대부분 신장이 커요.", "건강 검진에서는 신장과 체중을 측정하여 비만 여부를 판단하는 기초 자료로 활용합니다."], "exUz": ["Mening bo'yim 170 santimetr.", "Basketbolchilarning ko'pchiligi bo'yi baland.", "Tibbiy ko'rikda bo'y va vazn o'lchanib, semizlik bor-yo'qligini aniqlash uchun asosiy ma'lumot sifatida foydalaniladi."]}]},
   "타다": {"ant": [{"w": "내리다", "uz": "tushmoq"}]},
   "타월": {"syn": [{"w": "수건", "uz": "sochiq"}]},
-  "태어나다": {"syn": [{"w": "출생하다", "uz": "tug'ilmoq"}], "ant": [{"w": "죽다", "uz": "o'lmoq"}]}
+  "태어나다": {"syn": [{"w": "출생하다", "uz": "tug'ilmoq", "p": "verb", "def": "to be born", "ex": ["저는 서울에서 출생했어요.", "그는 1990년에 부산에서 출생했어요.", "이 서류에는 출생한 날짜와 장소, 부모의 이름 등을 정확하게 기재해야 합니다."], "exUz": ["Men Seulda tug'ilganman.", "U 1990-yilda Pusanda tug'ilgan.", "Bu hujjatga tug'ilgan sana va joy, ota-onaning ismi kabi ma'lumotlarni aniq yozish kerak."]}], "ant": [{"w": "죽다", "uz": "o'lmoq"}]}
 };

@@ -66,19 +66,19 @@
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0123"] = {
   "장래": {"syn": [{"w": "미래", "uz": "kelajak"}, {"w": "앞날", "uz": "kelajak"}], "ant": [{"w": "과거", "uz": "o'tmish"}]},
-  "장례식": {"syn": [{"w": "장례", "uz": "dafn marosimi"}]},
+  "장례식": {"syn": [{"w": "장례", "uz": "dafn marosimi", "p": "noun", "def": "funeral", "ex": ["할아버지 장례에 갔어요.", "장례는 삼 일 동안 치러졌어요.", "고인의 뜻에 따라 장례는 가족과 가까운 지인들만 참석한 가운데 조용히 진행되었습니다."], "exUz": ["Bobomning dafn marosimiga bordim.", "Dafn marosimi uch kun davomida o'tkazildi.", "Marhumning vasiyatiga ko'ra dafn marosimi faqat oila va yaqin tanishlar ishtirokida jimgina o'tkazildi."]}]},
   "장사": {"syn": [{"w": "상업", "uz": "savdo"}, {"w": "영업", "uz": "tijorat"}]},
-  "장애인": {"ant": [{"w": "비장애인", "uz": "sog'lom odam"}]},
-  "재산": {"syn": [{"w": "재물", "uz": "boylik"}]},
-  "재주": {"syn": [{"w": "재능", "uz": "iste'dod"}, {"w": "솜씨", "uz": "mahorat"}]},
+  "장애인": {"ant": [{"w": "비장애인", "uz": "sog'lom odam", "p": "noun", "def": "non-disabled person", "ex": ["비장애인도 함께 참여해요.", "장애인과 비장애인이 함께 운동하는 행사가 열렸어요.", "장애인과 비장애인이 차별 없이 어울려 살아가는 사회를 만들기 위해서는 제도적 지원이 뒷받침되어야 합니다."], "exUz": ["Sog'lom odamlar ham birga qatnashadi.", "Nogironlar va sog'lom odamlar birga sport bilan shug'ullanadigan tadbir o'tkazildi.", "Nogironlar va sog'lom odamlar kamsitishsiz birga yashaydigan jamiyat qurish uchun tizimli qo'llab-quvvatlash zarur."]}]},
+  "재산": {"syn": [{"w": "재물", "uz": "boylik", "p": "noun", "def": "riches, wealth", "ex": ["그는 재물이 많아요.", "재물보다 건강이 더 중요해요.", "옛 선비들은 재물을 탐하지 않고 청렴한 삶을 사는 것을 최고의 덕목으로 여겼습니다."], "exUz": ["Uning boyligi ko'p.", "Boylikdan ko'ra sog'liq muhimroq.", "Qadimgi olimlar boylikka hirs qo'ymay, halol hayot kechirishni eng oliy fazilat deb bilganlar."]}]},
+  "재주": {"syn": [{"w": "재능", "uz": "iste'dod", "p": "noun", "def": "talent, gift", "ex": ["그는 음악에 재능이 있어요.", "어릴 때 재능을 발견하는 것이 중요해요.", "타고난 재능도 중요하지만 꾸준한 노력 없이는 그 재능을 꽃피우기 어렵습니다."], "exUz": ["Uning musiqaga iste'dodi bor.", "Yoshlikda iste'dodni kashf etish muhim.", "Tug'ma iste'dod ham muhim, ammo muntazam mehnatsiz o'sha iste'dodni ro'yobga chiqarish qiyin."]}, {"w": "솜씨", "uz": "mahorat"}]},
   "재학": {"ant": [{"w": "졸업", "uz": "bitirish"}]},
-  "재해": {"syn": [{"w": "재난", "uz": "ofat"}]},
-  "재혼": {"ant": [{"w": "초혼", "uz": "birinchi nikoh"}]},
+  "재해": {"syn": [{"w": "재난", "uz": "ofat", "p": "noun", "def": "disaster, calamity", "ex": ["재난이 일어났어요.", "재난이 발생하면 침착하게 대피해야 해요.", "정부는 지진과 같은 대형 재난에 대비하기 위해 신속한 대응 체계를 구축하고 있습니다."], "exUz": ["Ofat yuz berdi.", "Ofat yuz bersa, xotirjam holda evakuatsiya qilish kerak.", "Hukumat zilzila kabi yirik ofatlarga tayyor turish uchun tezkor javob choralari tizimini yaratmoqda."]}]},
+  "재혼": {"ant": [{"w": "초혼", "uz": "birinchi nikoh", "p": "noun", "def": "first marriage", "ex": ["그것은 그의 초혼이에요.", "요즘은 초혼 나이가 점점 늦어지고 있어요.", "통계에 따르면 경제적 부담과 가치관의 변화로 인해 평균 초혼 연령이 꾸준히 높아지고 있습니다."], "exUz": ["Bu uning birinchi nikohi.", "Hozirda birinchi nikoh yoshi tobora kechikmoqda.", "Statistikaga ko'ra, iqtisodiy yuk va qadriyatlar o'zgarishi tufayli birinchi nikohning o'rtacha yoshi muntazam oshib bormoqda."]}]},
   "쟤": {"ant": [{"w": "얘", "uz": "bu bola"}]},
   "저금": {"syn": [{"w": "저축", "uz": "jamg'arma"}, {"w": "예금", "uz": "omonat"}]},
   "저렴하다": {"syn": [{"w": "싸다", "uz": "arzon"}], "ant": [{"w": "비싸다", "uz": "qimmat"}]},
   "저장": {"syn": [{"w": "보관", "uz": "saqlash"}]},
-  "저절로": {"syn": [{"w": "스스로", "uz": "o'z-o'zidan"}, {"w": "자연히", "uz": "tabiiy"}]},
+  "저절로": {"syn": [{"w": "스스로", "uz": "o'z-o'zidan"}, {"w": "자연히", "uz": "tabiiy", "p": "adverb", "def": "naturally, of itself", "ex": ["시간이 지나면 자연히 알게 돼요.", "매일 연습하니까 자연히 실력이 늘었어요.", "서로 자주 대화를 나누다 보면 오해는 자연히 풀리고 신뢰가 쌓이게 됩니다."], "exUz": ["Vaqt o'tsa, tabiiy ravishda bilib olasiz.", "Har kuni mashq qilganim uchun mahoratim tabiiy ravishda oshdi.", "Bir-biringiz bilan tez-tez suhbatlashsangiz, tushunmovchiliklar tabiiy ravishda hal bo'lib, ishonch shakllanadi."]}]},
   "저축": {"syn": [{"w": "저금", "uz": "jamg'arma"}], "ant": [{"w": "소비", "uz": "iste'mol"}]},
   "적극적": {"ant": [{"w": "소극적", "uz": "sust"}]}
 };

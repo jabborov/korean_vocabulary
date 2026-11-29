@@ -65,16 +65,16 @@
   "높다": ["Tog' baland.", "Bu bino baland.", "Seulda binolar baland va ko'p bo'lgani uchun birinchi marta kelgan odamga yo'l topish oson emas.", "Narx-navo oshgani sababli oila byudjetiga yuk ortib, ko'plab xonadonlar iste'molni qisqartirish tomon turmush tarzini o'zgartirdi.", "Uning ideallari baland bo'lgani uchun voqelik bilan bo'lgan tafovutdan kelib chiqqan iztiroblari ham katta edi, biroq aynan o'sha ishtiyoq oxir-oqibat uni kamolga yetkazdi.", "Baland cho'qqiga ko'tarilgan odamga pastga mensimay qaraydigan nigoh emas, balki uzoqroqqa boqadigan ko'z va yanada pastroq egiladigan qalb kerak bo'ladi."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0011"] = {
-  "내용": {"ant": [{"w": "형식", "uz": "shakl"}]},
+  "내용": {"ant": [{"w": "형식", "uz": "shakl", "p": "noun", "def": "form, format", "ex": ["형식보다 내용이 중요해요.", "보고서는 정해진 형식에 맞춰 작성해야 합니다.", "이 시는 전통적인 형식을 벗어나 자유로운 표현을 시도했다는 점에서 높이 평가받고 있습니다."], "exUz": ["Shakldan ko'ra mazmun muhim.", "Hisobot belgilangan shaklga mos ravishda yozilishi kerak.", "Bu she'r an'anaviy shakldan chiqib, erkin ifodaga intilgani bilan yuqori baholanmoqda."]}]},
   "내일": {"ant": [{"w": "어제", "uz": "kecha"}]},
   "너": {"ant": [{"w": "나", "uz": "men"}]},
-  "너무": {"syn": [{"w": "지나치게", "uz": "haddan tashqari"}, {"w": "아주", "uz": "juda"}, {"w": "매우", "uz": "juda"}]},
+  "너무": {"syn": [{"w": "지나치게", "uz": "haddan tashqari", "p": "adverb", "def": "excessively, too much", "ex": ["지나치게 많이 먹었어요.", "그는 남의 말에 지나치게 신경을 씁니다.", "운동도 지나치게 하면 오히려 몸에 무리가 가서 건강을 해칠 수 있으므로 주의해야 합니다."], "exUz": ["Haddan tashqari ko'p yeb qo'ydim.", "U boshqalarning gapiga haddan tashqari e'tibor beradi.", "Jismoniy mashqni ham haddan tashqari qilsangiz, aksincha tanaga zo'r kelib sog'liqqa zarar yetishi mumkin, shuning uchun ehtiyot bo'lish kerak."]}, {"w": "아주", "uz": "juda"}, {"w": "매우", "uz": "juda"}]},
   "넓다": {"ant": [{"w": "좁다", "uz": "tor"}]},
-  "넘다": {"syn": [{"w": "초과하다", "uz": "oshmoq"}, {"w": "지나다", "uz": "o'tmoq"}], "ant": [{"w": "모자라다", "uz": "kam bo'lmoq"}]},
-  "넘어지다": {"syn": [{"w": "쓰러지다", "uz": "yiqilmoq"}, {"w": "자빠지다", "uz": "yiqilmoq"}], "ant": [{"w": "일어나다", "uz": "turmoq"}]},
+  "넘다": {"syn": [{"w": "초과하다", "uz": "oshmoq", "p": "verb", "def": "to exceed, to surpass", "ex": ["가방 무게가 초과했어요.", "제한 속도를 초과하면 벌금을 내야 합니다.", "올해 수출액이 목표치를 크게 초과하면서 회사는 직원들에게 특별 상여금을 지급하기로 했습니다."], "exUz": ["Sumka og'irligi me'yordan oshdi.", "Tezlik chegarasidan oshsangiz, jarima to'lashingiz kerak.", "Bu yilgi eksport hajmi rejadagi ko'rsatkichdan ancha oshgani sababli kompaniya xodimlarga maxsus mukofot berishga qaror qildi."]}, {"w": "지나다", "uz": "o'tmoq"}], "ant": [{"w": "모자라다", "uz": "kam bo'lmoq"}]},
+  "넘어지다": {"syn": [{"w": "쓰러지다", "uz": "yiqilmoq"}, {"w": "자빠지다", "uz": "yiqilmoq", "p": "verb", "def": "to fall over, to tumble", "ex": ["아이가 길에서 자빠졌어요.", "눈길에서 미끄러져 뒤로 자빠졌습니다.", "급하게 뛰어가다가 돌부리에 걸려 자빠지는 바람에 무릎에 큰 상처가 났습니다."], "exUz": ["Bola yo'lda yiqildi.", "Qorli yo'lda sirpanib, chalqancha yiqildim.", "Shoshib yugurib ketayotib toshga qoqilib yiqilganim sababli tizzam qattiq jarohatlandi."]}], "ant": [{"w": "일어나다", "uz": "turmoq"}]},
   "넣다": {"syn": [{"w": "담다", "uz": "solmoq"}], "ant": [{"w": "빼다", "uz": "chiqarmoq"}, {"w": "꺼내다", "uz": "olib chiqmoq"}]},
   "노래": {"syn": [{"w": "가요", "uz": "qo'shiq"}]},
-  "노력하다": {"syn": [{"w": "애쓰다", "uz": "harakat qilmoq"}, {"w": "힘쓰다", "uz": "kuch sarflamoq"}]},
+  "노력하다": {"syn": [{"w": "애쓰다", "uz": "harakat qilmoq", "p": "verb", "def": "to make an effort, to try hard", "ex": ["정말 애썼어요.", "그는 시험에 합격하려고 많이 애썼습니다.", "부모님은 자식들에게 좋은 교육을 시키기 위해 평생 동안 애쓰셨습니다."], "exUz": ["Rosa harakat qildingiz.", "U imtihondan o'tish uchun ko'p harakat qildi.", "Ota-onam farzandlariga yaxshi ta'lim berish uchun butun umr harakat qildilar."]}, {"w": "힘쓰다", "uz": "kuch sarflamoq", "p": "verb", "def": "to strive, to exert oneself", "ex": ["건강을 위해 힘써요.", "회사는 고객 만족을 위해 힘쓰고 있습니다.", "정부는 청년 실업 문제를 해결하기 위해 일자리 창출에 적극적으로 힘쓰겠다고 밝혔습니다."], "exUz": ["Sog'lig'im uchun kuch sarflayman.", "Kompaniya mijozlar mamnunligi uchun kuch sarflamoqda.", "Hukumat yoshlar ishsizligi muammosini hal qilish uchun ish o'rinlari yaratishga faol kuch sarflashini ma'lum qildi."]}]},
   "노트": {"syn": [{"w": "공책", "uz": "daftar"}]},
   "녹색": {"syn": [{"w": "초록색", "uz": "yashil rang"}]},
   "놀다": {"ant": [{"w": "일하다", "uz": "ishlamoq"}]},

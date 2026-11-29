@@ -152,8 +152,15 @@
   .rel-row{ display:flex; flex-wrap:wrap; align-items:baseline; gap: 4px 10px; }
   .rel-label{ font-family:'JetBrains Mono',monospace; font-size: 11.5px; color: var(--accent); text-transform: uppercase; letter-spacing: .04em; }
   .rel-word{ font-family:'Noto Sans KR','Inter',sans-serif; font-size: 14.5px; color: var(--text); }
-  a.rel-word{ border-bottom: 1px dashed var(--accent-dim); }
-  a.rel-word:hover{ color: var(--accent); border-color: var(--accent); }
+  /* Every related word opens its details in a popup: dotted underline = clickable.
+     In the vocabulary: normal colour. Not in the vocabulary (details written for it): green. */
+  button.rel-word{ background:none; border:none; padding:0; font: inherit; font-family:'Noto Sans KR','Inter',sans-serif; font-size: 14.5px;
+    color: var(--text); cursor:pointer; text-decoration: underline dotted; text-decoration-color: var(--muted);
+    text-underline-offset: 4px; text-decoration-thickness: 1.5px; }
+  button.rel-word:hover{ color: var(--accent); text-decoration-color: var(--accent); }
+  button.rel-word.rel-extra{ color: var(--ok); text-decoration-color: var(--ok); }
+  button.rel-word.rel-extra:hover{ color: var(--ok); opacity: .8; }
+
 
   .entry-actions{
     display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap: 10px;
@@ -242,6 +249,7 @@
 
 <script src="data.js"></script>
 <script src="loader.js"></script>
+<script src="wordpopup.js"></script>
 <script src="random.js"></script>
 <script src="scroll.js"></script>
 <script>
@@ -305,25 +313,25 @@
     return examplesFor(item).map(e => `<div class="entry-ex-item">${e.lv ? `<span class="entry-ex-lv">${e.lv}</span>` : ''}<div class="entry-ex">${esc(e.ko)}</div>${e.uz ? `<div class="entry-ex-uz" lang="uz">${esc(e.uz)}</div>` : ''}</div>`).join('');
   }
 
-  // ----- Synonyms / opposites of adjectives (relations.js: topic -> word -> {syn, ant}) -----
-  // A related word that is also in the vocabulary links to its topic.
+  // ----- Synonyms / opposites (relations.js: topic -> word -> {syn, ant}) -----
+  // Each related word is a button that opens its details in a popup (wordpopup.js).
+  // A word not in the vocabulary is shown green; its details are stored with it in relations.js.
   let relations = {};
   const wordTopic = {};
   keys.forEach(k => window.VOCAB_DATA[k].words.forEach(it => { if(!(it.w in wordTopic)) wordTopic[it.w] = k; }));
-  function relItem(r){
-    const k = wordTopic[r.w];
-    const word = k
-      ? `<a class="rel-word" href="topic.html?topic=${k}&q=${encodeURIComponent(r.w)}">${esc(r.w)}</a>`
-      : `<span class="rel-word">${esc(r.w)}</span>`;
-    return word;
+  function relItem(r, head, kind, i){
+    const extra = !wordTopic[r.w];
+    const attrs = `data-head="${esc(head)}" data-kind="${kind}" data-i="${i}"`;
+    return `<button type="button" class="rel-word${extra ? ' rel-extra' : ''}" ${attrs} title="${extra ? 'Not in the word list — click for details' : 'Click for details'}">${esc(r.w)}</button>`;
   }
   function relationsFor(item){
     const r = relations[item.w];
     if(!r || (!(r.syn || []).length && !(r.ant || []).length)) return '';
-    const row = (label, list) => list && list.length
-      ? `<div class="rel-row"><span class="rel-label">${label}</span>${list.map(relItem).join('')}</div>` : '';
-    return `<div class="entry-rel">${row('Synonyms', r.syn)}${row('Opposites', r.ant)}</div>`;
+    const row = (label, kind) => r[kind] && r[kind].length
+      ? `<div class="rel-row"><span class="rel-label">${label}</span>${r[kind].map((x, i) => relItem(x, item.w, kind, i)).join('')}</div>` : '';
+    return `<div class="entry-rel">${row('Synonyms', 'syn')}${row('Opposites', 'ant')}</div>`;
   }
+
 
   const levelBar = document.getElementById('level-bar');
   GROUPS.forEach(g => {
@@ -372,6 +380,8 @@
   }
 
   entriesEl.addEventListener('click', e => {
+    const rw = e.target.closest('button.rel-word');
+    if(rw){ VocabWordPopup.open(rw.dataset.head, rw.dataset.kind, ((relations[rw.dataset.head] || {})[rw.dataset.kind] || [])[+rw.dataset.i]); return; }
     const b = e.target.closest('.status-btn');
     if(!b) return;
     const div = b.closest('.entry');

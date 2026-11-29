@@ -67,12 +67,12 @@
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0022"] = {
   "밥": {"syn": [{"w": "식사", "uz": "ovqat"}]},
   "방법": {"syn": [{"w": "방식", "uz": "usul"}]},
-  "방학": {"ant": [{"w": "개학", "uz": "o'qish boshlanishi"}]},
-  "배": {"syn": [{"w": "선박", "uz": "kema"}]},
+  "방학": {"ant": [{"w": "개학", "uz": "o'qish boshlanishi", "p": "noun", "def": "start of school term", "ex": ["다음 주에 개학해요.", "방학이 끝나고 개학하니까 친구들을 다시 만날 수 있어요.", "개학을 앞둔 학생들은 밀린 방학 숙제를 끝내느라 마지막 며칠을 바쁘게 보냈습니다."], "exUz": ["Keyingi hafta o'qish boshlanadi.", "Ta'til tugab, o'qish boshlangani uchun do'stlarimni yana ko'ra olaman.", "O'qish boshlanishi oldidan o'quvchilar to'planib qolgan ta'til vazifalarini tugatish bilan oxirgi bir necha kunni band o'tkazdilar."]}]},
+  "배": {"syn": [{"w": "선박", "uz": "kema", "p": "noun", "def": "ship, vessel", "ex": ["항구에 선박이 많아요.", "태풍 때문에 모든 선박의 운항이 중단되었어요.", "이 조선소에서 만든 대형 선박들은 전 세계 여러 나라로 수출되고 있습니다."], "exUz": ["Portda kemalar ko'p.", "To'fon tufayli barcha kemalar qatnovi to'xtatildi.", "Bu kemasozlik zavodida qurilgan yirik kemalar dunyoning ko'plab mamlakatlariga eksport qilinmoqda."]}]},
   "배고프다": {"syn": [{"w": "고프다", "uz": "och"}], "ant": [{"w": "배부르다", "uz": "qorni to'q"}]},
-  "배달": {"syn": [{"w": "배송", "uz": "yetkazib berish"}]},
+  "배달": {"syn": [{"w": "배송", "uz": "yetkazib berish", "p": "noun", "def": "delivery, shipping", "ex": ["배송이 빨라요.", "인터넷으로 주문한 물건의 배송이 늦어지고 있어요.", "연말에는 주문량이 급증하여 배송이 평소보다 2~3일 정도 지연될 수 있습니다."], "exUz": ["Yetkazib berish tez.", "Internet orqali buyurtma qilgan narsamni yetkazib berish kechikmoqda.", "Yil oxirida buyurtmalar keskin ko'payganligi sababli yetkazib berish odatdagidan 2-3 kun kechikishi mumkin."]}]},
   "배부르다": {"ant": [{"w": "배고프다", "uz": "qorni och"}]},
-  "배우": {"syn": [{"w": "연기자", "uz": "aktyor"}]},
+  "배우": {"syn": [{"w": "연기자", "uz": "aktyor", "p": "noun", "def": "actor, performer", "ex": ["그 사람은 연기자예요.", "제 꿈은 유명한 연기자가 되는 것이에요.", "그 연기자는 섬세한 감정 표현으로 관객들에게 깊은 감동을 주어 올해 최우수 연기상을 받았습니다."], "exUz": ["U kishi aktyor.", "Mening orzuim mashhur aktyor bo'lish.", "O'sha aktyor nozik his-tuyg'ularni ifodalashi bilan tomoshabinlarni chuqur ta'sirlantirib, bu yil eng yaxshi aktyorlik mukofotini oldi."]}]},
   "배우다": {"syn": [{"w": "공부하다", "uz": "o'qimoq"}, {"w": "익히다", "uz": "o'zlashtirmoq"}], "ant": [{"w": "가르치다", "uz": "o'rgatmoq"}]},
   "배탈": {"syn": [{"w": "복통", "uz": "qorin og'rig'i"}]},
   "버리다": {"ant": [{"w": "줍다", "uz": "terib olmoq"}]},
@@ -81,5 +81,5 @@
   "벗다": {"ant": [{"w": "입다", "uz": "kiymoq"}, {"w": "신다", "uz": "(poyabzal) kiymoq"}]},
   "벽": {"syn": [{"w": "담", "uz": "devor"}]},
   "변호사": {"ant": [{"w": "검사", "uz": "prokuror"}]},
-  "별로": {"syn": [{"w": "그다지", "uz": "unchalik"}, {"w": "그리", "uz": "u qadar"}]}
+  "별로": {"syn": [{"w": "그다지", "uz": "unchalik", "p": "adverb", "def": "not very, not that", "ex": ["그다지 춥지 않아요.", "그 영화는 그다지 재미있지 않았어요.", "그는 시험 결과에 대해 그다지 걱정하지 않는 듯 평소처럼 여유로운 모습을 보였습니다."], "exUz": ["Unchalik sovuq emas.", "O'sha film unchalik qiziqarli emas edi.", "U imtihon natijasi haqida unchalik xavotir olmayotgandek, odatdagidek xotirjam ko'rinardi."]}, {"w": "그리", "uz": "u qadar"}]}
 };

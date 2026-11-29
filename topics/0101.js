@@ -65,21 +65,21 @@
   "수선": ["Kiyimni ta'mirlayman.", "Kiyim ta'mirlash do'koni bor.", "Shim uzun bo'lgani uchun kiyim ta'mirlash ustaxonasida uni kaltalatdim.", "Buvimning eskirgan paltosi ta'mirdan so'ng ancha ozoda va issiq kiyimga aylanib, qaytadan hayot topdi.", "Barqaror modaga e'tibor kuchaygani sari yangi kiyim sotib olish o'rniga eskisini ta'mirlab kiyish madaniyati keng tarqalmoqda.", "Kiyim ta'mirlash ustaxonasining eski tikuv mashinasi tovushini tinglab, u eski narsani qayta ishlatishda mujassam oddiy, kamtarin oliyjanoblikni o'yladi."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0101"] = {
-  "손바닥": {"ant": [{"w": "손등", "uz": "kaft orqasi"}]},
-  "손쉽다": {"syn": [{"w": "쉽다", "uz": "oson"}, {"w": "간단하다", "uz": "oddiy"}, {"w": "수월하다", "uz": "oson"}], "ant": [{"w": "어렵다", "uz": "qiyin"}, {"w": "힘들다", "uz": "qiyin"}]},
-  "손자": {"ant": [{"w": "손녀", "uz": "nevara qiz"}]},
-  "솔직하다": {"syn": [{"w": "정직하다", "uz": "halol"}, {"w": "진솔하다", "uz": "samimiy"}], "ant": [{"w": "거짓되다", "uz": "yolg'on"}]},
-  "솔직히": {"syn": [{"w": "사실", "uz": "aslida"}, {"w": "정직하게", "uz": "rostgo'ylik bilan"}]},
+  "손바닥": {"ant": [{"w": "손등", "uz": "kaft orqasi", "p": "noun", "def": "back of the hand", "ex": ["손등을 다쳤어요.", "모기가 손등을 물어서 가려워요.", "그녀는 너무 긴장한 나머지 자신도 모르게 손등으로 이마의 땀을 닦았습니다."], "exUz": ["Kaft orqasini jarohatladim.", "Chivin kaft orqamni chaqib, qichishyapti.", "U shunchalik hayajonlandiki, beixtiyor kaft orqasi bilan peshonasidagi terni artdi."]}]},
+  "손쉽다": {"syn": [{"w": "쉽다", "uz": "oson"}, {"w": "간단하다", "uz": "oddiy"}, {"w": "수월하다", "uz": "oson", "p": "adjective", "def": "easy, effortless", "ex": ["이 문제는 수월해요.", "친구가 도와줘서 일이 수월했어요.", "새로운 시스템을 도입한 후 서류 처리가 훨씬 수월해져 직원들의 만족도가 높아졌습니다."], "exUz": ["Bu masala oson.", "Do'stim yordam bergani uchun ish oson bo'ldi.", "Yangi tizim joriy etilgandan keyin hujjatlarni rasmiylashtirish ancha oson bo'lib, xodimlarning mamnuniyati oshdi."]}], "ant": [{"w": "어렵다", "uz": "qiyin"}, {"w": "힘들다", "uz": "qiyin", "p": "adjective", "def": "hard, difficult, tiring", "ex": ["이 일은 힘들어요.", "한국어 발음이 처음에는 좀 힘들었어요.", "외국에서 혼자 생활하는 것은 힘들었지만 그 경험 덕분에 저는 훨씬 독립적인 사람이 되었습니다."], "exUz": ["Bu ish qiyin.", "Koreys tili talaffuzi dastlab biroz qiyin edi.", "Chet elda yolg'iz yashash qiyin bo'ldi, lekin o'sha tajriba tufayli men ancha mustaqil inson bo'ldim."]}]},
+  "손자": {"ant": [{"w": "손녀", "uz": "nevara qiz", "p": "noun", "def": "granddaughter", "ex": ["할머니는 손녀를 사랑해요.", "손녀가 할아버지께 편지를 썼어요.", "할아버지는 주말마다 놀러 오는 손녀를 위해 정원에 작은 그네를 만들어 주셨습니다."], "exUz": ["Buvi nevara qizini yaxshi ko'radi.", "Nevara qiz bobosiga xat yozdi.", "Bobo har dam olish kuni o'ynagani keladigan nevara qizi uchun bog'da kichik arg'imchoq yasab berdi."]}]},
+  "솔직하다": {"syn": [{"w": "정직하다", "uz": "halol"}, {"w": "진솔하다", "uz": "samimiy", "p": "adjective", "def": "sincere, candid", "ex": ["그의 말은 진솔해요.", "진솔한 이야기를 듣고 감동했어요.", "그 작가는 자신의 아픈 경험을 진솔하게 털어놓아 독자들의 큰 공감을 얻었습니다."], "exUz": ["Uning gapi samimiy.", "Samimiy hikoyani eshitib ta'sirlandim.", "U yozuvchi o'zining og'riqli tajribasini samimiy so'zlab berib, o'quvchilarning katta hamdardligiga sazovor bo'ldi."]}], "ant": [{"w": "거짓되다", "uz": "yolg'on", "p": "adjective", "def": "false, deceitful", "ex": ["그건 거짓된 말이에요.", "거짓된 소문을 믿지 마세요.", "거짓된 정보로 소비자를 속인 광고는 결국 기업의 신뢰를 크게 떨어뜨렸습니다."], "exUz": ["Bu yolg'on gap.", "Yolg'on mish-mishlarga ishonmang.", "Yolg'on ma'lumot bilan iste'molchini aldagan reklama oxir-oqibat kompaniyaga bo'lgan ishonchni keskin pasaytirdi."]}]},
+  "솔직히": {"syn": [{"w": "사실", "uz": "aslida"}, {"w": "정직하게", "uz": "rostgo'ylik bilan", "p": "adverb", "def": "honestly", "ex": ["정직하게 말해 주세요.", "그는 항상 정직하게 살아왔어요.", "실수를 저질렀을 때는 변명하기보다 정직하게 인정하는 것이 신뢰를 지키는 길입니다."], "exUz": ["Rostgo'ylik bilan aytib bering.", "U doim rostgo'ylik bilan yashab kelgan.", "Xato qilganda bahona qilgandan ko'ra rostgo'ylik bilan tan olish ishonchni saqlashning yo'lidir."]}]},
   "솜씨": {"syn": [{"w": "재주", "uz": "mahorat"}, {"w": "실력", "uz": "mahorat"}]},
   "쇠": {"syn": [{"w": "철", "uz": "temir"}]},
   "쇼핑몰": {"syn": [{"w": "쇼핑센터", "uz": "savdo markazi"}]},
   "쇼핑센터": {"syn": [{"w": "쇼핑몰", "uz": "savdo markazi"}]},
-  "수거": {"syn": [{"w": "회수", "uz": "yig'ib olish"}]},
-  "수고": {"syn": [{"w": "노고", "uz": "mehnat"}]},
+  "수거": {"syn": [{"w": "회수", "uz": "yig'ib olish", "p": "noun", "def": "collection, retrieval", "ex": ["헌 옷을 회수해요.", "회사가 문제가 있는 제품을 회수했어요.", "정부는 유해 물질이 검출된 식품을 전량 회수하고 판매를 금지하는 조치를 내렸습니다."], "exUz": ["Eski kiyimlarni yig'ib olamiz.", "Kompaniya nuqsonli mahsulotlarni yig'ib oldi.", "Hukumat zararli modda aniqlangan oziq-ovqat mahsulotlarini to'liq yig'ib olish va sotishni taqiqlash choralarini ko'rdi."]}]},
+  "수고": {"syn": [{"w": "노고", "uz": "mehnat", "p": "noun", "def": "toil, hard work", "ex": ["부모님의 노고에 감사해요.", "직원들의 노고 덕분에 행사가 잘 끝났어요.", "이번 대회의 성공은 보이지 않는 곳에서 애쓴 자원봉사자들의 노고가 있었기에 가능했습니다."], "exUz": ["Ota-onamning mehnatiga minnatdorman.", "Xodimlarning mehnati tufayli tadbir yaxshi yakunlandi.", "Bu musobaqaning muvaffaqiyati ko'rinmas joylarda jon kuydirgan ko'ngillilarning mehnati tufayli mumkin bo'ldi."]}]},
   "수단": {"syn": [{"w": "방법", "uz": "usul"}, {"w": "방식", "uz": "usul"}]},
   "수량": {"syn": [{"w": "분량", "uz": "miqdor"}]},
   "수리": {"syn": [{"w": "수선", "uz": "ta'mirlash"}]},
   "수면": {"syn": [{"w": "잠", "uz": "uyqu"}]},
-  "수상": {"syn": [{"w": "총리", "uz": "bosh vazir"}]},
+  "수상": {"syn": [{"w": "총리", "uz": "bosh vazir", "p": "noun", "def": "prime minister", "ex": ["총리가 연설했어요.", "새 총리가 오늘 임명되었어요.", "총리는 기자 회견을 열고 물가 안정을 위한 정부의 종합 대책을 발표했습니다."], "exUz": ["Bosh vazir nutq so'zladi.", "Yangi bosh vazir bugun tayinlandi.", "Bosh vazir matbuot anjumani o'tkazib, narxlarni barqarorlashtirish bo'yicha hukumatning kompleks choralarini e'lon qildi."]}]},
   "수선": {"syn": [{"w": "수리", "uz": "ta'mirlash"}]}
 };

@@ -65,15 +65,15 @@
   "염색": ["Sochimni bo'yayman.", "Men sochimni bo'yatdim.", "Onam oq sochlari tufayli oyda bir marta sochlarini bo'yatadilar.", "Matoni an'anaviy usulda bo'yash uchun tabiatdan olingan xomashyo kerak bo'ladi.", "Sochni tez-tez bo'yash uni shikastlashi mumkin, shu bois mutaxassis bilan maslahatlashib, mos davriylikni belgilash ma'qul.", "Ko'k rangga bo'yalgan surp matoning quyosh ostida hilpirashi ustaning uzoq mehnati va vaqt chuqurligidan so'zlab turardi."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0111"] = {
-  "역시": {"syn": [{"w": "과연", "uz": "darhaqiqat"}, {"w": "역시나", "uz": "kutilganidek"}]},
-  "연결": {"ant": [{"w": "단절", "uz": "uzilish"}]},
-  "연말": {"ant": [{"w": "연초", "uz": "yil boshi"}]},
+  "역시": {"syn": [{"w": "과연", "uz": "darhaqiqat"}, {"w": "역시나", "uz": "kutilganidek", "p": "adverb", "def": "as expected, sure enough", "ex": ["역시나 늦었어요.", "역시나 그 식당은 사람이 많았어요.", "걱정했던 대로 역시나 마감 직전에 문제가 발생해 모두가 밤늦게까지 남아 일해야 했습니다."], "exUz": ["Kutilganidek kechikdi.", "Kutilganidek o'sha restoranda odam ko'p edi.", "Xavotirlanganimizdek, kutilganidek muddat tugashiga oz qolganda muammo chiqib, hamma kechgacha qolib ishlashiga to'g'ri keldi."]}]},
+  "연결": {"ant": [{"w": "단절", "uz": "uzilish", "p": "noun", "def": "disconnection, severance", "ex": ["대화가 단절됐어요.", "폭설로 마을과의 교통이 단절되었어요.", "세대 간의 소통 단절은 가족 갈등의 주요 원인 중 하나로 꼽히고 있습니다."], "exUz": ["Muloqot uzilib qoldi.", "Kuchli qor tufayli qishloq bilan qatnov uzilib qoldi.", "Avlodlar o'rtasidagi muloqotning uzilishi oilaviy nizolarning asosiy sabablaridan biri hisoblanadi."]}]},
+  "연말": {"ant": [{"w": "연초", "uz": "yil boshi", "p": "noun", "def": "beginning of the year", "ex": ["연초에 계획을 세워요.", "연초에는 운동을 시작하는 사람이 많아요.", "회사는 연초에 세운 목표를 점검하기 위해 매 분기마다 성과 보고회를 열고 있습니다."], "exUz": ["Yil boshida reja tuzaman.", "Yil boshida sport bilan shug'ullana boshlaydigan odamlar ko'p.", "Kompaniya yil boshida qo'yilgan maqsadlarni tekshirish uchun har chorakda natijalar yig'ilishini o'tkazadi."]}]},
   "연상": {"ant": [{"w": "연하", "uz": "yoshi kichik"}]},
   "연속극": {"syn": [{"w": "드라마", "uz": "serial"}]},
-  "연애결혼": {"ant": [{"w": "중매결혼", "uz": "sovchilik nikohi"}]},
+  "연애결혼": {"ant": [{"w": "중매결혼", "uz": "sovchilik nikohi", "p": "noun", "def": "arranged marriage", "ex": ["부모님은 중매결혼을 하셨어요.", "옛날에는 중매결혼이 더 흔했어요.", "요즘은 연애결혼이 일반적이지만 여전히 중매결혼을 통해 좋은 인연을 만나는 사람들도 있습니다."], "exUz": ["Ota-onam sovchilik orqali turmush qurganlar.", "Qadimda sovchilik nikohi ko'proq tarqalgan edi.", "Hozir sevib turmush qurish odatiy hol bo'lsa-da, hali ham sovchilik nikohi orqali yaxshi juft topadigan odamlar bor."]}]},
   "연인": {"syn": [{"w": "애인", "uz": "sevgili"}]},
-  "연장": {"ant": [{"w": "단축", "uz": "qisqartirish"}]},
+  "연장": {"ant": [{"w": "단축", "uz": "qisqartirish", "p": "noun", "def": "reduction, shortening", "ex": ["근무 시간 단축이 필요해요.", "새 도로 덕분에 이동 시간이 단축되었어요.", "정부는 노동자의 삶의 질을 높이기 위해 주당 근로 시간 단축 방안을 적극적으로 검토하고 있습니다."], "exUz": ["Ish vaqtini qisqartirish kerak.", "Yangi yo'l tufayli yo'l vaqti qisqardi.", "Hukumat ishchilarning hayot sifatini oshirish uchun haftalik ish vaqtini qisqartirish choralarini faol ko'rib chiqmoqda."]}]},
   "연주회": {"syn": [{"w": "음악회", "uz": "konsert"}, {"w": "콘서트", "uz": "konsert"}]},
   "연하": {"ant": [{"w": "연상", "uz": "yoshi katta"}]},
-  "연하다": {"syn": [{"w": "부드럽다", "uz": "yumshoq"}, {"w": "옅다", "uz": "och"}], "ant": [{"w": "질기다", "uz": "pishiq"}, {"w": "진하다", "uz": "quyuq"}]}
+  "연하다": {"syn": [{"w": "부드럽다", "uz": "yumshoq"}, {"w": "옅다", "uz": "och", "p": "adjective", "def": "light, pale, thin", "ex": ["색이 옅어요.", "옅은 화장이 더 자연스러워 보여요.", "새벽녘 옅은 안개가 호수 위에 내려앉아 마치 한 폭의 수채화 같은 풍경을 만들어 냈습니다."], "exUz": ["Rangi och.", "Och rangli pardoz tabiiyroq ko'rinadi.", "Tong chog'ida och tuman ko'l ustiga cho'kib, xuddi akvarel rasmdek manzara yaratdi."]}], "ant": [{"w": "질기다", "uz": "pishiq", "p": "adjective", "def": "tough, durable", "ex": ["고기가 질겨요.", "이 가방은 천이 질겨서 오래 써요.", "이 섬유는 가볍지만 매우 질겨서 등산복이나 작업복을 만드는 데 널리 사용되고 있습니다."], "exUz": ["Go'sht pishiq, qattiq.", "Bu sumkaning matosi pishiq bo'lgani uchun uzoq ishlatiladi.", "Bu tola yengil, ammo juda pishiq bo'lgani uchun tog' kiyimi yoki ish kiyimi tikishda keng qo'llaniladi."]}, {"w": "진하다", "uz": "quyuq"}]}
 };

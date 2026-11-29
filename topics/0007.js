@@ -66,17 +66,17 @@
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0007"] = {
   "그냥": {"syn": [{"w": "그저", "uz": "shunchaki"}, {"w": "그대로", "uz": "o'z holicha"}]},
-  "그동안": {"syn": [{"w": "그사이", "uz": "shu orada"}]},
+  "그동안": {"syn": [{"w": "그사이", "uz": "shu orada", "p": "noun", "def": "meanwhile, in the meantime", "ex": ["그사이에 비가 그쳤어요.", "잠깐 화장실에 다녀온 그사이에 버스가 떠났습니다.", "몇 년 만에 고향에 돌아와 보니 그사이 마을의 모습이 몰라볼 정도로 많이 변해 있었습니다."], "exUz": ["Shu orada yomg'ir to'xtadi.", "Bir zumga hojatxonaga borib kelgunimcha, shu orada avtobus jo'nab ketdi.", "Bir necha yildan keyin ona yurtimga qaytib qarasam, shu orada qishloq tanib bo'lmas darajada o'zgarib ketibdi."]}]},
   "그들": {"ant": [{"w": "우리", "uz": "biz"}]},
-  "그때": {"syn": [{"w": "당시", "uz": "o'sha payt"}], "ant": [{"w": "지금", "uz": "hozir"}]},
-  "그렇게": {"syn": [{"w": "그처럼", "uz": "shunday"}]},
+  "그때": {"syn": [{"w": "당시", "uz": "o'sha payt", "p": "noun", "def": "at that time, then", "ex": ["당시 저는 학생이었어요.", "사고 당시 현장에는 많은 사람들이 있었습니다.", "당시만 해도 휴대 전화가 흔하지 않아서 사람들은 주로 공중전화나 편지로 연락을 주고받았습니다."], "exUz": ["O'sha paytda men talaba edim.", "Hodisa yuz bergan paytda voqea joyida ko'p odam bor edi.", "O'sha paytda mobil telefon keng tarqalmagani uchun odamlar asosan taksofon yoki xat orqali aloqa qilishardi."]}], "ant": [{"w": "지금", "uz": "hozir"}]},
+  "그렇게": {"syn": [{"w": "그처럼", "uz": "shunday", "p": "adverb", "def": "like that, so", "ex": ["그처럼 열심히 하세요.", "그처럼 친절한 사람은 처음 봤어요.", "그처럼 어려운 환경 속에서도 포기하지 않고 꿈을 이룬 그의 이야기는 많은 사람에게 감동을 주었습니다."], "exUz": ["Shunday tirishqoqlik bilan ishlang.", "Shunday mehribon odamni birinchi marta ko'rdim.", "Shunday og'ir sharoitda ham taslim bo'lmay, orzusiga erishgan uning hikoyasi ko'p odamlarni ta'sirlantirdi."]}]},
   "그렇다": {"syn": [{"w": "그러하다", "uz": "shunday"}]},
   "그릇": {"syn": [{"w": "용기", "uz": "idish"}]},
-  "그리다": {"syn": [{"w": "묘사하다", "uz": "tasvirlamoq"}]},
-  "그림": {"syn": [{"w": "회화", "uz": "rassomlik asari"}]},
+  "그리다": {"syn": [{"w": "묘사하다", "uz": "tasvirlamoq", "p": "verb", "def": "to depict, to describe", "ex": ["그림이 바다를 묘사해요.", "작가는 주인공의 감정을 섬세하게 묘사했습니다.", "이 소설은 전쟁 직후 서민들의 고단한 삶을 사실적으로 묘사하여 높은 평가를 받았습니다."], "exUz": ["Rasm dengizni tasvirlaydi.", "Yozuvchi bosh qahramonning his-tuyg'ularini nozik tasvirladi.", "Bu roman urushdan keyingi oddiy xalqning og'ir hayotini real tasvirlagani uchun yuqori baholandi."]}]},
+  "그림": {"syn": [{"w": "회화", "uz": "rassomlik asari", "p": "noun", "def": "painting", "ex": ["저는 회화를 좋아해요.", "이 미술관에는 유명한 화가들의 회화가 전시되어 있습니다.", "조선 후기의 회화는 서민들의 일상생활을 생생하게 담아냈다는 점에서 특별한 의미가 있습니다."], "exUz": ["Men rassomlik asarlarini yaxshi ko'raman.", "Bu san'at muzeyida mashhur rassomlarning asarlari namoyish etilgan.", "Choson davri oxiridagi rassomlik asarlari oddiy xalqning kundalik hayotini jonli aks ettirgani bilan alohida ahamiyatga ega."]}]},
   "그분": {"ant": [{"w": "이분", "uz": "bu kishi"}]},
-  "그저께": {"syn": [{"w": "그제", "uz": "ikki kun oldin"}], "ant": [{"w": "모레", "uz": "indinga"}]},
-  "그쪽": {"syn": [{"w": "그편", "uz": "o'sha tomon"}], "ant": [{"w": "이쪽", "uz": "bu tomon"}]},
-  "그치다": {"syn": [{"w": "멈추다", "uz": "to'xtamoq"}, {"w": "멎다", "uz": "to'xtamoq"}, {"w": "끝나다", "uz": "tugamoq"}], "ant": [{"w": "계속되다", "uz": "davom etmoq"}]},
+  "그저께": {"syn": [{"w": "그제", "uz": "ikki kun oldin", "p": "noun", "def": "day before yesterday", "ex": ["그제 친구를 만났어요.", "그제부터 계속 비가 내리고 있습니다.", "그제 주문한 책이 오늘 아침에 도착해서 주말 동안 읽을 수 있게 되었습니다."], "exUz": ["Ikki kun oldin do'stim bilan uchrashdim.", "Ikki kun oldindan beri tinmay yomg'ir yog'yapti.", "Ikki kun oldin buyurtma qilgan kitobim bugun ertalab yetib keldi, endi uni dam olish kunlari o'qiy olaman."]}], "ant": [{"w": "모레", "uz": "indinga"}]},
+  "그쪽": {"syn": [{"w": "그편", "uz": "o'sha tomon", "p": "pronoun", "def": "that side, that direction", "ex": ["그편으로 가세요.", "역은 그편이 아니라 이쪽에 있습니다.", "길이 막힐 때는 큰길보다 그편으로 돌아가는 것이 오히려 더 빠를 수도 있습니다."], "exUz": ["O'sha tomonga boring.", "Bekat o'sha tomonda emas, bu tomonda.", "Yo'l tirband bo'lganda katta yo'ldan ko'ra o'sha tomondan aylanib o'tish aksincha tezroq bo'lishi mumkin."]}], "ant": [{"w": "이쪽", "uz": "bu tomon"}]},
+  "그치다": {"syn": [{"w": "멈추다", "uz": "to'xtamoq"}, {"w": "멎다", "uz": "to'xtamoq", "p": "verb", "def": "to stop, to cease", "ex": ["비가 멎었어요.", "아이의 울음소리가 겨우 멎었습니다.", "갑작스러운 소식에 그는 마치 심장이 멎는 듯한 충격을 받고 그 자리에 주저앉았습니다."], "exUz": ["Yomg'ir to'xtadi.", "Bolaning yig'isi zo'rg'a to'xtadi.", "Kutilmagan xabardan u go'yo yuragi to'xtab qolgandek larzaga tushib, o'sha joyda o'tirib qoldi."]}, {"w": "끝나다", "uz": "tugamoq"}], "ant": [{"w": "계속되다", "uz": "davom etmoq", "p": "verb", "def": "to continue, to go on", "ex": ["더위가 계속돼요.", "회의가 밤늦게까지 계속되었습니다.", "가뭄이 몇 달째 계속되면서 농민들의 피해가 날이 갈수록 커지고 있습니다."], "exUz": ["Issiq davom etyapti.", "Yig'ilish kechgacha davom etdi.", "Qurg'oqchilik bir necha oydan beri davom etayotgani sababli dehqonlarning zarari kundan-kunga ortib bormoqda."]}]},
   "극장": {"syn": [{"w": "영화관", "uz": "kinoteatr"}]}
 };

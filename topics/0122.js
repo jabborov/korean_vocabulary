@@ -65,19 +65,19 @@
   "장단점": ["Afzallik va kamchiliklari bor.", "O'zimning afzallik va kamchiliklarimni aytaman.", "Ikki usulning afzallik va kamchiliklarini solishtirib, bittasini tanladim.", "Ish suhbatida o'zingizning kuchli va zaif tomonlaringizni ochiq aytish muhim.", "Yangi tizimni joriy etishdan oldin uning afzallik va kamchiliklarini sinchiklab tahlil qilish tartibi zarur.", "Inson bo'ladimi yoki tizim, afzallik va kamchiliklarning yonma-yon mavjudligi dunyoning qonuniyati ekan, faqat bir tomonni bo'rttirib ko'rsatishdan ehtiyot bo'lish kerak."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0122"] = {
-  "작문": {"syn": [{"w": "글짓기", "uz": "insho"}]},
+  "작문": {"syn": [{"w": "글짓기", "uz": "insho", "p": "noun", "def": "composition, essay writing", "ex": ["오늘 글짓기 숙제가 있어요.", "글짓기 대회에서 상을 받았어요.", "어린 시절부터 꾸준히 글짓기를 연습하면 생각을 논리적으로 표현하는 능력을 기를 수 있습니다."], "exUz": ["Bugun insho uy vazifasi bor.", "Insho tanlovida mukofot oldim.", "Bolalikdan muntazam insho yozishni mashq qilsangiz, fikrni mantiqiy ifodalash qobiliyatini rivojlantirishingiz mumkin."]}]},
   "작아지다": {"syn": [{"w": "줄어들다", "uz": "kichraymoq"}], "ant": [{"w": "커지다", "uz": "kattalashmoq"}]},
   "작업": {"syn": [{"w": "일", "uz": "ish"}]},
   "잔돈": {"syn": [{"w": "거스름돈", "uz": "qaytim"}]},
   "잔뜩": {"syn": [{"w": "가득", "uz": "to'la"}, {"w": "많이", "uz": "ko'p"}], "ant": [{"w": "조금", "uz": "ozgina"}]},
-  "잔액": {"syn": [{"w": "잔고", "uz": "qoldiq"}]},
+  "잔액": {"syn": [{"w": "잔고", "uz": "qoldiq", "p": "noun", "def": "balance, remaining amount", "ex": ["통장 잔고가 없어요.", "카드를 쓰기 전에 잔고를 확인하세요.", "월말이 되자 통장 잔고가 바닥나 그는 다음 월급날까지 최대한 지출을 줄여야 했습니다."], "exUz": ["Hisobimda qoldiq yo'q.", "Kartadan foydalanishdan oldin qoldiqni tekshiring.", "Oy oxiriga kelib hisobdagi qoldiq tugab, u keyingi maosh kunigacha xarajatlarni iloji boricha kamaytirishga majbur bo'ldi."]}]},
   "잠그다": {"syn": [{"w": "채우다", "uz": "qulflamoq"}], "ant": [{"w": "열다", "uz": "ochmoq"}]},
   "잠기다": {"syn": [{"w": "빠지다", "uz": "cho'kmoq"}], "ant": [{"w": "열리다", "uz": "ochilmoq"}]},
-  "잠들다": {"ant": [{"w": "깨다", "uz": "uyg'onmoq"}, {"w": "깨어나다", "uz": "uyg'onmoq"}]},
-  "잡히다": {"syn": [{"w": "붙잡히다", "uz": "qo'lga tushmoq"}], "ant": [{"w": "풀려나다", "uz": "ozod bo'lmoq"}]},
+  "잠들다": {"ant": [{"w": "깨다", "uz": "uyg'onmoq"}, {"w": "깨어나다", "uz": "uyg'onmoq", "p": "verb", "def": "to wake up", "ex": ["아침 7시에 깨어났어요.", "아기가 낮잠에서 깨어나 울기 시작했어요.", "사고로 의식을 잃었던 그는 일주일 만에 깨어나 가족들을 알아보았습니다."], "exUz": ["Ertalab soat 7 da uyg'ondim.", "Chaqaloq kunduzgi uyqusidan uyg'onib, yig'lay boshladi.", "Baxtsiz hodisa tufayli hushidan ketgan u bir haftadan keyin uyg'onib, oila a'zolarini tanidi."]}]},
+  "잡히다": {"syn": [{"w": "붙잡히다", "uz": "qo'lga tushmoq"}], "ant": [{"w": "풀려나다", "uz": "ozod bo'lmoq", "p": "verb", "def": "to be released, to be freed", "ex": ["그 사람이 풀려났어요.", "인질들이 모두 무사히 풀려났어요.", "무죄 판결을 받은 그는 3년 만에 감옥에서 풀려나 가족의 품으로 돌아갔습니다."], "exUz": ["U odam ozod bo'ldi.", "Garovga olinganlarning hammasi eson-omon ozod bo'ldi.", "Oqlov hukmini olgan u uch yildan so'ng qamoqdan ozod bo'lib, oilasining bag'riga qaytdi."]}]},
   "장가": {"ant": [{"w": "시집", "uz": "erga tegish"}]},
   "장가가다": {"syn": [{"w": "결혼하다", "uz": "uylanmoq"}]},
-  "장기적": {"ant": [{"w": "단기적", "uz": "qisqa muddatli"}]},
+  "장기적": {"ant": [{"w": "단기적", "uz": "qisqa muddatli", "p": "noun", "def": "short-term", "ex": ["이것은 단기적인 계획이에요.", "단기적인 목표를 세우면 공부하기가 쉬워요.", "단기적인 성과에만 집착하는 경영 방식은 기업의 지속 가능한 성장을 방해할 수 있습니다."], "exUz": ["Bu qisqa muddatli reja.", "Qisqa muddatli maqsad qo'ysangiz, o'qish osonlashadi.", "Faqat qisqa muddatli natijalarga yopishib olgan boshqaruv uslubi kompaniyaning barqaror o'sishiga to'sqinlik qilishi mumkin."]}]},
   "장난꾸러기": {"syn": [{"w": "개구쟁이", "uz": "shumtaka"}]},
   "장남": {"syn": [{"w": "맏아들", "uz": "to'ng'ich o'g'il"}], "ant": [{"w": "장녀", "uz": "to'ng'ich qiz"}]},
   "장녀": {"syn": [{"w": "맏딸", "uz": "to'ng'ich qiz"}], "ant": [{"w": "장남", "uz": "to'ng'ich o'g'il"}]}

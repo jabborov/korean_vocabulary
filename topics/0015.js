@@ -65,19 +65,19 @@
   "듣기": ["Tinglash imtihoni bor.", "Tinglash qiyin.", "Koreys tilida tinglash ko'nikmamni oshirish uchun har kuni yangiliklarni tinglab, takrorlab gapirish mashqini qilaman.", "Chet tilini o'rganishda o'qish va yozishdan tashqari tinglash va gapirishni ham muvozanatli mashq qilish muhim.", "Tinglash ko'nikmasini oshirish uchun o'z darajasiga mos materiallarni qayta-qayta tinglab, tovush va ma'noni bog'lash mashqi zarur.", "Haqiqiy tinglash tovushni quloq bilan qabul qilishdan nariga o'tib, suhbatdoshning so'zlari ortida yashiringan qalb tolalarigacha his etishga intilishdan boshlanadi."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0015"] = {
-  "돌아오다": {"syn": [{"w": "귀가하다", "uz": "uyga qaytmoq"}], "ant": [{"w": "돌아가다", "uz": "qaytib ketmoq"}]},
-  "돕다": {"syn": [{"w": "도와주다", "uz": "yordam bermoq"}, {"w": "거들다", "uz": "ko'maklashmoq"}]},
+  "돌아오다": {"syn": [{"w": "귀가하다", "uz": "uyga qaytmoq", "p": "verb", "def": "to return home", "ex": ["저녁 일곱 시에 귀가했어요.", "늦게 귀가할 때는 가족에게 미리 연락하세요.", "야근이 잦은 직장인들은 밤늦게 귀가하는 일이 많아 가족과 보내는 시간이 부족하다고 호소합니다."], "exUz": ["Kechki soat yettida uyga qaytdim.", "Kech uyga qaytganingizda oilangizga oldindan xabar bering.", "Tez-tez kechgacha ishlaydigan xodimlar tunda kech uyga qaytishi ko'p bo'lgani uchun oilasi bilan o'tkazadigan vaqt yetishmasligidan shikoyat qiladi."]}], "ant": [{"w": "돌아가다", "uz": "qaytib ketmoq"}]},
+  "돕다": {"syn": [{"w": "도와주다", "uz": "yordam bermoq"}, {"w": "거들다", "uz": "ko'maklashmoq", "p": "verb", "def": "to help out, to lend a hand", "ex": ["엄마 일을 거들었어요.", "주말에는 부모님의 가게 일을 거들고 있습니다.", "이웃들이 너도나도 나서서 일을 거들어 준 덕분에 이사를 생각보다 일찍 마칠 수 있었습니다."], "exUz": ["Onamning ishiga ko'maklashdim.", "Dam olish kunlari ota-onamning do'konidagi ishlariga ko'maklashaman.", "Qo'shnilar birin-ketin kelib ishga ko'maklashgani tufayli ko'chishni o'ylaganimdan ertaroq tugatdik."]}]},
   "동네": {"syn": [{"w": "마을", "uz": "mahalla"}]},
   "동물": {"ant": [{"w": "식물", "uz": "o'simlik"}]},
   "동생": {"ant": [{"w": "형", "uz": "aka"}, {"w": "언니", "uz": "opa"}]},
-  "동아리": {"syn": [{"w": "서클", "uz": "to'garak"}]},
+  "동아리": {"syn": [{"w": "서클", "uz": "to'garak", "p": "noun", "def": "club, circle", "ex": ["저는 음악 서클에 들어갔어요.", "대학교에 입학하면 다양한 서클 활동을 할 수 있습니다.", "그는 대학 시절 연극 서클에서 활동하며 만난 친구들과 지금까지도 끈끈한 관계를 유지하고 있습니다."], "exUz": ["Men musiqa to'garagiga a'zo bo'ldim.", "Universitetga kirsangiz, turli to'garak faoliyatlarida qatnasha olasiz.", "U talabalik yillarida teatr to'garagida qatnashib tanishgan do'stlari bilan hozirgacha mustahkam aloqani saqlab kelmoqda."]}]},
   "동안": {"syn": [{"w": "사이", "uz": "orasida"}]},
   "동양": {"ant": [{"w": "서양", "uz": "G'arb"}]},
   "동쪽": {"ant": [{"w": "서쪽", "uz": "g'arb"}]},
   "두껍다": {"ant": [{"w": "얇다", "uz": "yupqa"}]},
   "두다": {"syn": [{"w": "놓다", "uz": "qo'ymoq"}]},
   "뒤": {"ant": [{"w": "앞", "uz": "old"}]},
-  "뒤쪽": {"ant": [{"w": "앞쪽", "uz": "old tomon"}]},
+  "뒤쪽": {"ant": [{"w": "앞쪽", "uz": "old tomon", "p": "noun", "def": "front, front side", "ex": ["앞쪽에 앉으세요.", "버스 앞쪽에 빈자리가 있습니다.", "공연장 앞쪽 좌석은 무대가 잘 보여서 가장 먼저 매진되는 경우가 많습니다."], "exUz": ["Old tomonga o'tiring.", "Avtobusning old tomonida bo'sh joy bor.", "Konsert zalining old tomonidagi o'rindiqlardan sahna yaxshi ko'ringani uchun ular ko'pincha birinchi bo'lib sotilib ketadi."]}]},
   "드리다": {"ant": [{"w": "받다", "uz": "olmoq"}]},
   "드시다": {"syn": [{"w": "잡수시다", "uz": "yemoq (hurmat)"}]},
   "듣기": {"ant": [{"w": "말하기", "uz": "gapirish"}]}

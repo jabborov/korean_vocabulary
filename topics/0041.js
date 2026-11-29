@@ -65,17 +65,17 @@
   "일월": ["Yanvar.", "Yanvar - yilning birinchi oyi.", "Yanvarda qor ko'p yog'adi va havo juda sovuq bo'ladi.", "Birinchi yanvarda yangi yilni kutib olib, oila bilan birga ttokkuk (tteok sho'rvasi) yeb, yil davomida sog'-salomatlik tilaymiz.", "Yanvar yilning boshlanishi bo'lgani uchun ko'pchilik yangi rejalar va ahdlar bilan o'zini qayta sozlaydigan oydir.", "Yanvarning qahraton sovug'ida ham qishni yengib, bahorni kutib olish umidini qalbida asraydigan odamlar bor."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0041"] = {
-  "이해하다": {"syn": [{"w": "알다", "uz": "bilmoq"}, {"w": "깨닫다", "uz": "anglamoq"}], "ant": [{"w": "오해하다", "uz": "noto'g'ri tushunmoq"}]},
-  "인터뷰하다": {"syn": [{"w": "면접하다", "uz": "suhbat o'tkazmoq"}]},
+  "이해하다": {"syn": [{"w": "알다", "uz": "bilmoq"}, {"w": "깨닫다", "uz": "anglamoq"}], "ant": [{"w": "오해하다", "uz": "noto'g'ri tushunmoq", "p": "verb", "def": "to misunderstand", "ex": ["제 말을 오해하지 마세요.", "친구가 제 문자를 오해해서 화가 났어요.", "문화가 다른 사람들과 대화할 때에는 상대방의 의도를 오해하지 않도록 조심스럽게 표현하는 것이 바람직합니다."], "exUz": ["Gapimni noto'g'ri tushunmang.", "Do'stim xabarimni noto'g'ri tushunib, jahli chiqdi.", "Madaniyati boshqa bo'lgan odamlar bilan suhbatlashganda suhbatdoshning niyatini noto'g'ri tushunmaslik uchun ehtiyotkorlik bilan ifodalash maqsadga muvofiqdir."]}]},
+  "인터뷰하다": {"syn": [{"w": "면접하다", "uz": "suhbat o'tkazmoq", "p": "verb", "def": "to interview (job applicant)", "ex": ["오늘 사장님이 지원자를 면접해요.", "부장님이 신입 사원 지원자 다섯 명을 면접했어요.", "회사는 지원자들의 능력과 인성을 정확히 평가하기 위해 여러 명의 면접관이 함께 면접하는 방식을 도입했습니다."], "exUz": ["Bugun direktor nomzod bilan suhbat o'tkazadi.", "Bo'lim boshlig'i yangi xodimlikka beshta nomzod bilan suhbat o'tkazdi.", "Kompaniya nomzodlarning qobiliyati va fe'l-atvorini aniq baholash uchun bir necha suhbatdosh birgalikda suhbat o'tkazadigan usulni joriy qildi."]}]},
   "일": {"syn": [{"w": "작업", "uz": "ish"}]},
-  "일기": {"syn": [{"w": "일지", "uz": "kundalik"}]},
-  "일기예보": {"syn": [{"w": "기상예보", "uz": "ob-havo ma'lumoti"}]},
+  "일기": {"syn": [{"w": "일지", "uz": "kundalik", "p": "noun", "def": "journal, log", "ex": ["매일 일지를 써요.", "선생님은 수업이 끝나면 수업 일지를 작성해요.", "연구원들은 실험 과정에서 일어난 모든 변화를 연구 일지에 꼼꼼하게 기록하여 나중에 결과를 분석하는 데 활용합니다."], "exUz": ["Har kuni kundalik yozaman.", "O'qituvchi dars tugagach, dars kundaligini to'ldiradi.", "Tadqiqotchilar tajriba jarayonida yuz bergan barcha o'zgarishlarni tadqiqot kundaligiga sinchiklab yozib, keyinchalik natijalarni tahlil qilishda foydalanadi."]}]},
+  "일기예보": {"syn": [{"w": "기상예보", "uz": "ob-havo ma'lumoti", "p": "noun", "def": "weather forecast", "ex": ["기상예보를 봤어요?", "기상예보에서 내일 눈이 온다고 했어요.", "기상예보의 정확도가 높아지면서 농민들은 날씨 변화에 미리 대비하여 피해를 크게 줄일 수 있게 되었습니다."], "exUz": ["Ob-havo ma'lumotini ko'rdingizmi?", "Ob-havo ma'lumotida ertaga qor yog'ishi aytildi.", "Ob-havo ma'lumotlarining aniqligi oshgani sari dehqonlar ob-havo o'zgarishlariga oldindan tayyorgarlik ko'rib, zararni ancha kamaytira oladigan bo'ldi."]}]},
   "일본말": {"syn": [{"w": "일본어", "uz": "yapon tili"}]},
-  "일본사람": {"syn": [{"w": "일본인", "uz": "yapon"}]},
+  "일본사람": {"syn": [{"w": "일본인", "uz": "yapon", "p": "noun", "def": "Japanese person", "ex": ["제 친구는 일본인이에요.", "이 마을에는 일본인 관광객이 많이 와요.", "그 일본인 작가는 한국 문화에 깊은 관심을 가지고 오랫동안 한국에 머물며 여러 권의 책을 썼습니다."], "exUz": ["Mening do'stim yapon.", "Bu qishloqqa yapon sayyohlari ko'p keladi.", "U yapon yozuvchisi koreys madaniyatiga katta qiziqish bilan uzoq vaqt Koreyada yashab, bir necha kitob yozgan."]}]},
   "일본어": {"syn": [{"w": "일본말", "uz": "yapon tili"}]},
   "일본요리": {"syn": [{"w": "일식", "uz": "yapon taomi"}]},
   "일상생활": {"syn": [{"w": "일상", "uz": "kundalik hayot"}]},
   "일식": {"syn": [{"w": "일본요리", "uz": "yapon taomi"}]},
-  "일어나다": {"syn": [{"w": "발생하다", "uz": "yuz bermoq"}, {"w": "일어서다", "uz": "o'rnidan turmoq"}, {"w": "깨다", "uz": "uyg'onmoq"}], "ant": [{"w": "눕다", "uz": "yotmoq"}, {"w": "앉다", "uz": "o'tirmoq"}]},
+  "일어나다": {"syn": [{"w": "발생하다", "uz": "yuz bermoq", "p": "verb", "def": "to occur, to happen", "ex": ["사고가 발생했어요.", "어젯밤 시내에서 큰 화재가 발생했습니다.", "예상치 못한 문제가 발생할 경우를 대비하여 미리 비상 계획을 세워 두는 것이 바람직합니다."], "exUz": ["Baxtsiz hodisa yuz berdi.", "Kecha kechqurun shahar markazida katta yong'in yuz berdi.", "Kutilmagan muammo yuz bergan holatga tayyorgarlik sifatida oldindan favqulodda reja tuzib qo'yish maqsadga muvofiq."]}, {"w": "일어서다", "uz": "o'rnidan turmoq"}, {"w": "깨다", "uz": "uyg'onmoq"}], "ant": [{"w": "눕다", "uz": "yotmoq"}, {"w": "앉다", "uz": "o'tirmoq"}]},
   "일어서다": {"syn": [{"w": "일어나다", "uz": "turmoq"}], "ant": [{"w": "앉다", "uz": "o'tirmoq"}]}
 };

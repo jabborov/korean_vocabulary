@@ -47,19 +47,19 @@
   "힘": ["Kuchi ko'p.", "Mening kuchim yo'q.", "Sport bilan shug'ullanganim uchun kuchim ancha oshdi.", "Qiyin vaziyatga duch kelganimda oilam va do'stlarimning qo'llab-quvvatlashi menga katta kuch bag'ishladi va ishni oxirigacha yetkaza oldim.", "Haqiqiy kuch boshqalarni ezishda emas, balki zaiflarga yordam berish va o'zini boshqara bilishdadir.", "Qanchalik kichik kuch bo'lmasin, ko'pchilik birlashsa dunyoni o'zgartiruvchi ulkan kuchga aylanishini tarix qayta-qayta ko'rsatib kelmoqda."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0056"] = {
-  "화장실": {"syn": [{"w": "변소", "uz": "hojatxona"}]},
+  "화장실": {"syn": [{"w": "변소", "uz": "hojatxona", "p": "noun", "def": "toilet, outhouse", "ex": ["변소가 어디예요?", "옛날 시골집에는 변소가 집 밖에 있었어요.", "할머니 댁의 낡은 변소는 마당 구석에 있어서 밤에 가기가 무척 무서웠던 기억이 납니다."], "exUz": ["Hojatxona qayerda?", "Qadimda qishloq uylarida hojatxona uydan tashqarida bo'lardi.", "Buvimning uyidagi eski hojatxona hovlining burchagida bo'lgani uchun kechasi borish juda qo'rqinchli bo'lganini eslayman."]}]},
   "화장하다": {"syn": [{"w": "꾸미다", "uz": "bezamoq"}]},
-  "확인하다": {"syn": [{"w": "검토하다", "uz": "ko'rib chiqmoq"}, {"w": "점검하다", "uz": "tekshirmoq"}]},
-  "환영하다": {"syn": [{"w": "맞이하다", "uz": "kutib olmoq"}, {"w": "반기다", "uz": "xush qarshi olmoq"}]},
-  "환자": {"syn": [{"w": "병자", "uz": "bemor"}]},
+  "확인하다": {"syn": [{"w": "검토하다", "uz": "ko'rib chiqmoq", "p": "verb", "def": "to review, to examine", "ex": ["서류를 검토했어요.", "회의 전에 보고서를 꼼꼼히 검토해 주세요.", "위원회는 제출된 제안서를 여러 차례 검토한 끝에 최종적으로 승인하기로 결정했습니다."], "exUz": ["Hujjatlarni ko'rib chiqdim.", "Majlisdan oldin hisobotni sinchkovlik bilan ko'rib chiqing.", "Qo'mita taqdim etilgan taklifni bir necha bor ko'rib chiqqach, uni yakuniy tasdiqlashga qaror qildi."]}, {"w": "점검하다", "uz": "tekshirmoq", "p": "verb", "def": "to inspect, to check", "ex": ["차를 점검했어요.", "여행 가기 전에 자동차 타이어를 점검하는 게 좋아요.", "공장에서는 사고를 예방하기 위해 매달 모든 기계를 정기적으로 점검하고 있습니다."], "exUz": ["Mashinani tekshirdim.", "Sayohatga chiqishdan oldin mashina shinalarini tekshirgan yaxshi.", "Zavodda baxtsiz hodisalarning oldini olish uchun har oy barcha mashinalar muntazam tekshiriladi."]}]},
+  "환영하다": {"syn": [{"w": "맞이하다", "uz": "kutib olmoq", "p": "verb", "def": "to greet, to receive", "ex": ["손님을 맞이했어요.", "우리 가족은 공항에서 삼촌을 반갑게 맞이했어요.", "회사는 해외에서 온 대표단을 정중하게 맞이하기 위해 며칠 전부터 행사를 준비했습니다."], "exUz": ["Mehmonni kutib oldim.", "Oilamiz aeroportda amakimni xursandchilik bilan kutib oldi.", "Kompaniya chet eldan kelgan delegatsiyani hurmat bilan kutib olish uchun bir necha kun oldin tadbirga tayyorgarlik ko'rdi."]}, {"w": "반기다", "uz": "xush qarshi olmoq", "p": "verb", "def": "to welcome gladly", "ex": ["강아지가 저를 반겼어요.", "오랜만에 고향에 가니 친구들이 저를 반겨 주었어요.", "긴 출장을 마치고 집에 돌아오자 아이들이 문 앞까지 뛰어나와 환하게 웃으며 반겼습니다."], "exUz": ["Kuchukcha meni xush qarshi oldi.", "Uzoq vaqtdan keyin ona yurtimga borganimda do'stlarim meni xush qarshi olishdi.", "Uzoq xizmat safaridan uyga qaytganimda bolalar eshik oldigacha yugurib chiqib, chehralari ochilib meni xush qarshi olishdi."]}]},
+  "환자": {"syn": [{"w": "병자", "uz": "bemor", "p": "noun", "def": "sick person, invalid", "ex": ["병자를 도와요.", "그 마을에는 병자를 돌보는 의사가 한 명뿐이었어요.", "전쟁 중에 수많은 병자와 부상자들이 제대로 된 치료를 받지 못한 채 고통을 겪었습니다."], "exUz": ["Bemorga yordam beraman.", "U qishloqda bemorlarga qaraydigan faqat bitta shifokor bor edi.", "Urush paytida ko'plab bemorlar va yaradorlar to'g'ri davolanmasdan azob chekishdi."]}]},
   "회사": {"syn": [{"w": "기업", "uz": "kompaniya"}]},
   "회사원": {"syn": [{"w": "직장인", "uz": "xodim"}]},
-  "회의": {"syn": [{"w": "미팅", "uz": "yig'ilish"}, {"w": "회합", "uz": "yig'ilish"}]},
+  "회의": {"syn": [{"w": "미팅", "uz": "yig'ilish"}, {"w": "회합", "uz": "yig'ilish", "p": "noun", "def": "meeting, gathering", "ex": ["오늘 회합이 있어요.", "동창들은 일 년에 한 번 회합을 가져요.", "각국 대표들은 비공식 회합을 통해 경제 협력 방안에 대해 의견을 나누었습니다."], "exUz": ["Bugun yig'ilish bor.", "Sinfdoshlar yiliga bir marta yig'ilish o'tkazishadi.", "Turli davlatlar vakillari norasmiy yig'ilish orqali iqtisodiy hamkorlik yo'llari haqida fikr almashishdi."]}]},
   "후": {"ant": [{"w": "전", "uz": "oldin"}]},
   "후배": {"ant": [{"w": "선배", "uz": "katta hamkasb"}]},
   "휴대전화": {"syn": [{"w": "핸드폰", "uz": "mobil telefon"}, {"w": "휴대폰", "uz": "mobil telefon"}]},
   "휴일": {"ant": [{"w": "평일", "uz": "ish kuni"}]},
   "휴지통": {"syn": [{"w": "쓰레기통", "uz": "axlat qutisi"}]},
   "흐리다": {"ant": [{"w": "맑다", "uz": "ochiq"}]},
-  "흰색": {"syn": [{"w": "하얀색", "uz": "oq rang"}, {"w": "백색", "uz": "oq rang"}], "ant": [{"w": "검은색", "uz": "qora rang"}]}
+  "흰색": {"syn": [{"w": "하얀색", "uz": "oq rang"}, {"w": "백색", "uz": "oq rang", "p": "noun", "def": "white (color)", "ex": ["백색 셔츠를 입었어요.", "이 방은 벽이 모두 백색이에요.", "백색은 깨끗하고 순수한 느낌을 주기 때문에 병원이나 실험실 같은 공간에 주로 사용됩니다."], "exUz": ["Oq rangli ko'ylak kiydim.", "Bu xonaning devorlari hammasi oq rangda.", "Oq rang toza va pokiza taassurot uyg'otgani uchun asosan kasalxona yoki laboratoriya kabi joylarda ishlatiladi."]}], "ant": [{"w": "검은색", "uz": "qora rang"}]}
 };

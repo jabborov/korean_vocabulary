@@ -65,18 +65,18 @@
   "살짝": ["Sekingina oching.", "Eshikni sekingina yopdim.", "Uning jilmayib qo'yishi juda yoqimli edi.", "Do'stim bilmay qolishi uchun sovg'ani sekingina stol ustiga qo'yib chiqib ketdim.", "U odamlarning ko'ziga tashlanmasdan sekingina joyidan chiqib ketib, yo'lakning oxirida telefonga javob berdi.", "Yengilgina tegib o'tgan bahor shabadasidek bir rishta edi, ammo o'sha qisqa uchrashuv uning hayotida uzoq vaqt mayin ifor qoldirdi."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0095"] = {
-  "사은품": {"syn": [{"w": "경품", "uz": "sovg'a"}]},
+  "사은품": {"syn": [{"w": "경품", "uz": "sovg'a", "p": "noun", "def": "free gift, prize", "ex": ["경품을 받았어요.", "행사에 참가하면 경품을 줘요.", "백화점은 개점 기념으로 추첨을 통해 고객들에게 다양한 경품을 증정했습니다."], "exUz": ["Sovg'a oldim.", "Tadbirda qatnashsangiz, sovg'a beriladi.", "Univermag ochilish munosabati bilan qur'a orqali mijozlarga turli sovg'alar taqdim etdi."]}]},
   "사이좋다": {"syn": [{"w": "친하다", "uz": "yaqin"}, {"w": "다정하다", "uz": "mehribon"}]},
   "사이트": {"syn": [{"w": "홈페이지", "uz": "veb-sayt"}]},
   "사정": {"syn": [{"w": "형편", "uz": "ahvol"}, {"w": "상황", "uz": "vaziyat"}]},
   "사진첩": {"syn": [{"w": "앨범", "uz": "albom"}]},
-  "사투리": {"syn": [{"w": "방언", "uz": "sheva"}], "ant": [{"w": "표준어", "uz": "adabiy til"}]},
+  "사투리": {"syn": [{"w": "방언", "uz": "sheva", "p": "noun", "def": "dialect", "ex": ["할머니는 방언을 써요.", "지역마다 방언이 조금씩 달라요.", "방언에는 그 지역 사람들의 삶과 문화가 담겨 있어 보존할 가치가 있습니다."], "exUz": ["Buvim shevada gapiradi.", "Har bir hududning shevasi biroz farq qiladi.", "Shevada o'sha hudud odamlarining hayoti va madaniyati aks etgani uchun uni saqlab qolishga arziydi."]}], "ant": [{"w": "표준어", "uz": "adabiy til", "p": "noun", "def": "standard language", "ex": ["뉴스에서는 표준어를 써요.", "표준어를 배우는 것이 중요해요.", "방송에서는 원칙적으로 표준어를 사용하지만 드라마에서는 사투리도 자주 등장합니다."], "exUz": ["Yangiliklarda adabiy til ishlatiladi.", "Adabiy tilni o'rganish muhim.", "Teleradio eshittirishlarida asosan adabiy til ishlatiladi, ammo seriallarda sheva ham tez-tez uchraydi."]}]},
   "사회자": {"syn": [{"w": "진행자", "uz": "boshlovchi"}]},
-  "산꼭대기": {"syn": [{"w": "정상", "uz": "cho'qqi"}], "ant": [{"w": "산기슭", "uz": "tog' etagi"}]},
+  "산꼭대기": {"syn": [{"w": "정상", "uz": "cho'qqi"}], "ant": [{"w": "산기슭", "uz": "tog' etagi", "p": "noun", "def": "foot of a mountain", "ex": ["산기슭에 집이 있어요.", "산기슭에서 잠깐 쉬었다가 올라갔어요.", "작은 마을이 산기슭에 자리 잡고 있어 사계절 아름다운 경치를 즐길 수 있습니다."], "exUz": ["Tog' etagida uy bor.", "Tog' etagida biroz dam olib, keyin chiqdik.", "Kichik qishloq tog' etagida joylashgani uchun to'rt fasl davomida go'zal manzaradan bahramand bo'lish mumkin."]}]},
   "살리다": {"syn": [{"w": "구하다", "uz": "qutqarmoq"}], "ant": [{"w": "죽이다", "uz": "o'ldirmoq"}]},
   "살아가다": {"syn": [{"w": "살다", "uz": "yashamoq"}, {"w": "지내다", "uz": "yashamoq"}]},
-  "살아나다": {"syn": [{"w": "회복하다", "uz": "tiklanmoq"}], "ant": [{"w": "죽다", "uz": "o'lmoq"}]},
-  "살아남다": {"syn": [{"w": "생존하다", "uz": "omon qolmoq"}], "ant": [{"w": "죽다", "uz": "o'lmoq"}]},
+  "살아나다": {"syn": [{"w": "회복하다", "uz": "tiklanmoq", "p": "verb", "def": "to recover", "ex": ["건강을 회복했어요.", "푹 쉬고 나니 체력이 회복됐어요.", "정부의 적극적인 지원 덕분에 지역 경제가 점차 회복하고 있습니다."], "exUz": ["Sog'lig'im tiklandi.", "Yaxshilab dam olganimdan keyin kuchim tiklandi.", "Hukumatning faol yordami tufayli mahalliy iqtisodiyot asta-sekin tiklanmoqda."]}], "ant": [{"w": "죽다", "uz": "o'lmoq"}]},
+  "살아남다": {"syn": [{"w": "생존하다", "uz": "omon qolmoq", "p": "verb", "def": "to survive", "ex": ["모두 생존했어요.", "그 사람은 사고에서 기적적으로 생존했어요.", "극한의 환경에서도 생존할 수 있는 미생물에 대한 연구가 활발히 진행되고 있습니다."], "exUz": ["Hamma omon qoldi.", "U odam halokatdan mo'jizaviy tarzda omon qoldi.", "Eng og'ir sharoitda ham omon qola oladigan mikroorganizmlar ustida faol tadqiqotlar olib borilmoqda."]}], "ant": [{"w": "죽다", "uz": "o'lmoq"}]},
   "살아오다": {"syn": [{"w": "지내다", "uz": "yashamoq"}]},
-  "살짝": {"syn": [{"w": "슬쩍", "uz": "sekin"}, {"w": "조금", "uz": "biroz"}, {"w": "살며시", "uz": "ohista"}], "ant": [{"w": "세게", "uz": "qattiq"}]}
+  "살짝": {"syn": [{"w": "슬쩍", "uz": "sekin", "p": "adverb", "def": "stealthily, quietly", "ex": ["슬쩍 봤어요.", "친구가 제 과자를 슬쩍 가져갔어요.", "그는 회의 도중에 아무도 모르게 슬쩍 자리에서 빠져나갔습니다."], "exUz": ["Sekin qarab qo'ydim.", "Do'stim pechenyemni sekin olib ketdi.", "U yig'ilish paytida hech kimga bildirmay sekin joyidan chiqib ketdi."]}, {"w": "조금", "uz": "biroz"}, {"w": "살며시", "uz": "ohista", "p": "adverb", "def": "gently, softly", "ex": ["문을 살며시 열었어요.", "아기가 깰까 봐 살며시 방에서 나왔어요.", "그녀는 눈물을 흘리는 친구의 손을 살며시 잡아 주며 위로의 말을 건넸습니다."], "exUz": ["Eshikni ohista ochdim.", "Chaqaloq uyg'onib ketmasin deb xonadan ohista chiqdim.", "U ko'z yosh to'kayotgan do'stining qo'lini ohista ushlab, tasalli so'zlarini aytdi."]}], "ant": [{"w": "세게", "uz": "qattiq", "p": "adverb", "def": "hard, strongly", "ex": ["문을 세게 닫지 마세요.", "바람이 세게 불어서 우산이 뒤집혔어요.", "공을 너무 세게 차는 바람에 공이 담장을 넘어 이웃집 마당으로 날아갔습니다."], "exUz": ["Eshikni qattiq yopmang.", "Shamol qattiq esgani uchun soyabon ag'darilib ketdi.", "To'pni juda qattiq tepganim sababli u devordan oshib, qo'shnining hovlisiga uchib ketdi."]}]}
 };

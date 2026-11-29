@@ -65,22 +65,22 @@
   "없이": ["Suvsiz yashay olmaymiz.", "Men qahvani shakarsiz ichaman.", "Do'stim hech narsa demasdan jo'nab ketdi.", "Imtihonga tayyorgarliksiz borganim va natijam yomon chiqqani uchun juda afsuslandim.", "U uzoq yillardan beri hech qanday evaz kutmasdan muhtoj qo'shnilarga yordam berib keladi.", "Hech bir shubhasiz ishongan odami tomonidan xiyonatga uchragandan so'ng uning odamlarga munosabati butunlay o'zgardi."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0034"] = {
-  "얘기하다": {"syn": [{"w": "이야기하다", "uz": "gaplashmoq"}, {"w": "말하다", "uz": "gapirmoq"}, {"w": "대화하다", "uz": "suhbatlashmoq"}]},
+  "얘기하다": {"syn": [{"w": "이야기하다", "uz": "gaplashmoq"}, {"w": "말하다", "uz": "gapirmoq"}, {"w": "대화하다", "uz": "suhbatlashmoq", "p": "verb", "def": "to converse, to talk", "ex": ["친구와 대화했어요.", "부모님과 진로에 대해 오랫동안 대화했어요.", "갈등을 해결하기 위해서는 서로의 입장을 이해하려는 자세로 솔직하게 대화하는 것이 중요합니다."], "exUz": ["Do'stim bilan suhbatlashdim.", "Ota-onam bilan kelajakdagi kasbim haqida uzoq suhbatlashdim.", "Nizolarni hal qilish uchun bir-birining nuqtai nazarini tushunishga intilgan holda samimiy suhbatlashish muhimdir."]}]},
   "어둡다": {"syn": [{"w": "캄캄하다", "uz": "qop-qorong'i"}], "ant": [{"w": "밝다", "uz": "yorug'"}]},
-  "어렵다": {"syn": [{"w": "힘들다", "uz": "qiyin"}], "ant": [{"w": "쉽다", "uz": "oson"}]},
+  "어렵다": {"syn": [{"w": "힘들다", "uz": "qiyin", "p": "adjective", "def": "hard, difficult, tiring", "ex": ["이 일은 힘들어요.", "한국어 발음이 처음에는 좀 힘들었어요.", "외국에서 혼자 생활하는 것은 힘들었지만 그 경험 덕분에 저는 훨씬 독립적인 사람이 되었습니다."], "exUz": ["Bu ish qiyin.", "Koreys tili talaffuzi dastlab biroz qiyin edi.", "Chet elda yolg'iz yashash qiyin bo'ldi, lekin o'sha tajriba tufayli men ancha mustaqil inson bo'ldim."]}], "ant": [{"w": "쉽다", "uz": "oson"}]},
   "어른": {"syn": [{"w": "성인", "uz": "voyaga yetgan"}], "ant": [{"w": "아이", "uz": "bola"}, {"w": "어린이", "uz": "bola"}]},
   "어리다": {"syn": [{"w": "젊다", "uz": "yosh"}], "ant": [{"w": "늙다", "uz": "qarimoq"}]},
   "어린이": {"syn": [{"w": "아이", "uz": "bola"}, {"w": "아동", "uz": "bola"}], "ant": [{"w": "어른", "uz": "katta odam"}]},
-  "어머니": {"syn": [{"w": "모친", "uz": "ona"}, {"w": "엄마", "uz": "oyi"}], "ant": [{"w": "아버지", "uz": "ota"}]},
+  "어머니": {"syn": [{"w": "모친", "uz": "ona", "p": "noun", "def": "mother (formal)", "ex": ["모친께서 건강하세요.", "그의 모친은 고향에서 혼자 사세요.", "그는 수상 소감에서 평생 자신을 위해 희생하신 모친께 이 영광을 바친다고 말했습니다."], "exUz": ["Onalari sog'-salomat.", "Uning onasi ona yurtida yolg'iz yashaydilar.", "U mukofot olgandagi nutqida bu sharafni butun umr uning uchun fidoyilik qilgan onasiga bag'ishlashini aytdi."]}, {"w": "엄마", "uz": "oyi"}], "ant": [{"w": "아버지", "uz": "ota"}]},
   "어머님": {"syn": [{"w": "어머니", "uz": "ona"}], "ant": [{"w": "아버님", "uz": "ota"}]},
   "어서": {"syn": [{"w": "빨리", "uz": "tez"}, {"w": "얼른", "uz": "tezda"}], "ant": [{"w": "천천히", "uz": "sekin"}]},
-  "어울리다": {"syn": [{"w": "맞다", "uz": "mos kelmoq"}, {"w": "어우러지다", "uz": "uyg'unlashmoq"}]},
+  "어울리다": {"syn": [{"w": "맞다", "uz": "mos kelmoq"}, {"w": "어우러지다", "uz": "uyg'unlashmoq", "p": "verb", "def": "to harmonize, to blend", "ex": ["색이 잘 어우러져요.", "음악과 춤이 잘 어우러진 공연이었어요.", "이 도시는 전통 한옥과 현대적인 건물이 조화롭게 어우러져 독특한 아름다움을 자랑합니다."], "exUz": ["Ranglar yaxshi uyg'unlashadi.", "Musiqa va raqs yaxshi uyg'unlashgan tomosha edi.", "Bu shahar an'anaviy koreys uylari va zamonaviy binolar mutanosib uyg'unlashgani bilan o'ziga xos go'zallikka ega."]}]},
   "어저께": {"syn": [{"w": "어제", "uz": "kecha"}], "ant": [{"w": "내일", "uz": "ertaga"}]},
   "어제": {"syn": [{"w": "어저께", "uz": "kecha"}], "ant": [{"w": "내일", "uz": "ertaga"}]},
-  "어젯밤": {"syn": [{"w": "간밤", "uz": "o'tgan tun"}]},
+  "어젯밤": {"syn": [{"w": "간밤", "uz": "o'tgan tun", "p": "noun", "def": "last night", "ex": ["간밤에 비가 왔어요.", "간밤에 잠을 잘 못 잤어요.", "간밤에 내린 폭설로 인해 출근길 도로가 꽁꽁 얼어붙어 곳곳에서 교통 혼잡이 빚어졌습니다."], "exUz": ["O'tgan tun yomg'ir yog'di.", "O'tgan tun yaxshi uxlay olmadim.", "O'tgan tun yoqqan kuchli qor tufayli ishga boriladigan yo'llar muzlab, ko'p joylarda tirbandlik yuzaga keldi."]}]},
   "언니": {"ant": [{"w": "여동생", "uz": "singil"}]},
   "언제나": {"syn": [{"w": "항상", "uz": "har doim"}, {"w": "늘", "uz": "doim"}], "ant": [{"w": "가끔", "uz": "ba'zan"}]},
-  "얼굴": {"syn": [{"w": "낯", "uz": "yuz"}]},
+  "얼굴": {"syn": [{"w": "낯", "uz": "yuz", "p": "noun", "def": "face", "ex": ["낯이 익어요.", "처음 보는 사람인데 낯이 익은 것 같아요.", "그는 자신의 실수로 팀이 패배하자 동료들을 볼 낯이 없다며 고개를 숙였습니다."], "exUz": ["Yuzi tanish.", "Birinchi marta ko'rayotgan odam, lekin yuzi tanishga o'xshaydi.", "U o'z xatosi tufayli jamoa yutqazgach, hamkasblariga qaraydigan yuzi yo'qligini aytib, boshini egdi."]}]},
   "엄마": {"syn": [{"w": "어머니", "uz": "ona"}], "ant": [{"w": "아빠", "uz": "dada"}]},
   "없다": {"ant": [{"w": "있다", "uz": "bor"}]}
 };

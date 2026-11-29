@@ -67,10 +67,10 @@
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0112"] = {
   "영양분": {"syn": [{"w": "영양소", "uz": "oziq moddalar"}]},
   "영양소": {"syn": [{"w": "영양분", "uz": "oziq moddalar"}]},
-  "영역": {"syn": [{"w": "분야", "uz": "soha"}]},
-  "영원히": {"syn": [{"w": "영영", "uz": "abadiy"}, {"w": "언제까지나", "uz": "hamisha"}], "ant": [{"w": "잠시", "uz": "bir zum"}]},
+  "영역": {"syn": [{"w": "분야", "uz": "soha", "p": "noun", "def": "field, sphere, area", "ex": ["어느 분야에서 일해요?", "그는 의학 분야의 전문가예요.", "인공지능 기술은 의료, 교육, 금융 등 거의 모든 분야에서 혁신을 이끌고 있습니다."], "exUz": ["Qaysi sohada ishlaysiz?", "U tibbiyot sohasining mutaxassisi.", "Sun'iy intellekt texnologiyasi tibbiyot, ta'lim, moliya kabi deyarli barcha sohalarda yangilanishlarga yetakchilik qilmoqda."]}]},
+  "영원히": {"syn": [{"w": "영영", "uz": "abadiy", "p": "adverb", "def": "forever, for good", "ex": ["그는 영영 떠났어요.", "그 친구를 영영 못 만날 줄 알았어요.", "그때 용기를 내지 않았다면 나는 그 기회를 영영 놓치고 평생 후회했을지도 모릅니다."], "exUz": ["U abadiy ketdi.", "O'sha do'stimni abadiy ko'rmayman deb o'ylagandim.", "O'shanda jur'at qilmaganimda, o'sha imkoniyatni abadiy qo'ldan boy berib, umr bo'yi afsuslanishim mumkin edi."]}, {"w": "언제까지나", "uz": "hamisha", "p": "adverb", "def": "forever, always", "ex": ["언제까지나 사랑해요.", "언제까지나 네 편이 되어 줄게.", "우리가 함께한 소중한 추억은 시간이 흘러도 언제까지나 마음속에 남아 있을 것입니다."], "exUz": ["Hamisha seni sevaman.", "Hamisha sening tarafingda bo'laman.", "Birga o'tkazgan qadrli xotiralarimiz vaqt o'tsa ham hamisha qalbimizda qoladi."]}], "ant": [{"w": "잠시", "uz": "bir zum"}]},
   "옆집": {"syn": [{"w": "이웃집", "uz": "qo'shni uy"}]},
-  "예금": {"ant": [{"w": "출금", "uz": "pul yechish"}]},
+  "예금": {"ant": [{"w": "출금", "uz": "pul yechish", "p": "noun", "def": "withdrawal (of money)", "ex": ["은행에서 출금했어요.", "현금 인출기에서 출금하면 수수료가 있어요.", "보안을 강화하기 위해 은행은 일정 금액 이상의 출금 시 추가 본인 인증을 요구하고 있습니다."], "exUz": ["Bankdan pul yechdim.", "Bankomatdan pul yechsangiz, komissiya olinadi.", "Xavfsizlikni kuchaytirish maqsadida bank ma'lum miqdordan ortiq pul yechishda qo'shimcha shaxsni tasdiqlashni talab qiladi."]}]},
   "예상": {"syn": [{"w": "예측", "uz": "taxmin"}]},
   "예습": {"ant": [{"w": "복습", "uz": "takrorlash"}]},
   "예의": {"syn": [{"w": "예절", "uz": "odob"}]},

@@ -65,14 +65,14 @@
   "스포츠": ["Men sportni yaxshi ko'raman.", "Sport turlari ichida men futbolni eng yaxshi ko'raman.", "Oilamiz har dam olish kuni birga sport bilan shug'ullanishni yaxshi ko'radi.", "Muntazam ravishda sport bilan shug'ullansangiz, jismoniy holatingiz yaxshilanadi va stressni ham kamaytirish mumkin.", "Sport g'alaba va mag'lubiyatdan tashqari, adolatli qoidalar doirasida hamkorlik va hurmatni o'rgatadigan tarbiyaviy qadriyatga ega.", "Chegaralarni oshib o'tib odamlarni birlashtiruvchi sportning qudrati ba'zan diplomatiyadan ham kuchliroq aks-sado beradi."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0029"] = {
-  "수업": {"syn": [{"w": "강의", "uz": "ma'ruza"}, {"w": "레슨", "uz": "dars"}]},
-  "수영": {"syn": [{"w": "헤엄", "uz": "suzish"}]},
-  "수영장": {"syn": [{"w": "풀장", "uz": "basseyn"}]},
-  "수첩": {"syn": [{"w": "메모장", "uz": "bloknot"}]},
+  "수업": {"syn": [{"w": "강의", "uz": "ma'ruza"}, {"w": "레슨", "uz": "dars", "p": "noun", "def": "lesson", "ex": ["피아노 레슨을 받아요.", "매주 토요일에 수영 레슨이 있어요.", "그는 유명한 강사에게 개인 레슨을 받은 후 실력이 눈에 띄게 향상되었습니다."], "exUz": ["Pianino darsi olaman.", "Har shanba suzish darsi bor.", "U mashhur murabbiydan shaxsiy dars olgandan keyin mahorati ko'zga tashlanadigan darajada oshdi."]}]},
+  "수영": {"syn": [{"w": "헤엄", "uz": "suzish", "p": "noun", "def": "swimming", "ex": ["저는 헤엄을 잘 쳐요.", "강아지가 물에서 헤엄을 치고 있어요.", "어릴 때 바닷가에서 자란 그는 누구에게 배우지 않고도 자연스럽게 헤엄치는 법을 익혔습니다."], "exUz": ["Men yaxshi suzaman.", "Kuchukcha suvda suzmoqda.", "Bolaligida dengiz bo'yida o'sgan u hech kimdan o'rganmasdan tabiiy ravishda suzishni o'zlashtirdi."]}]},
+  "수영장": {"syn": [{"w": "풀장", "uz": "basseyn", "p": "noun", "def": "swimming pool", "ex": ["풀장에서 수영해요.", "이 호텔에는 야외 풀장이 있어요.", "여름 방학을 맞아 아이들은 동네 풀장에서 시원한 물놀이를 즐기며 더위를 식혔습니다."], "exUz": ["Basseynda suzaman.", "Bu mehmonxonada ochiq basseyn bor.", "Yozgi ta'tilda bolalar mahalladagi basseynda salqin suvda o'ynab, issiqdan qutuldilar."]}]},
+  "수첩": {"syn": [{"w": "메모장", "uz": "bloknot", "p": "noun", "def": "notepad, memo pad", "ex": ["메모장에 썼어요.", "중요한 일은 메모장에 적어 두세요.", "그는 갑자기 떠오르는 아이디어를 놓치지 않기 위해 항상 작은 메모장을 가지고 다닙니다."], "exUz": ["Bloknotga yozdim.", "Muhim ishlarni bloknotga yozib qo'ying.", "U to'satdan kelgan g'oyalarni boy bermaslik uchun doim kichik bloknot olib yuradi."]}]},
   "숙제": {"syn": [{"w": "과제", "uz": "vazifa"}]},
-  "순서": {"syn": [{"w": "차례", "uz": "navbat"}, {"w": "순번", "uz": "navbat raqami"}]},
-  "술": {"syn": [{"w": "주류", "uz": "spirtli ichimliklar"}]},
-  "쉬다": {"syn": [{"w": "휴식하다", "uz": "dam olmoq"}], "ant": [{"w": "일하다", "uz": "ishlamoq"}]},
+  "순서": {"syn": [{"w": "차례", "uz": "navbat"}, {"w": "순번", "uz": "navbat raqami", "p": "noun", "def": "turn, order number", "ex": ["제 순번은 5번이에요.", "순번대로 이름을 부를 테니 기다려 주세요.", "은행에서는 고객들이 대기표의 순번에 따라 차례대로 업무를 볼 수 있도록 안내하고 있습니다."], "exUz": ["Mening navbat raqamim 5.", "Navbat raqami bo'yicha ismlarni chaqiraman, kutib turing.", "Bankda mijozlarga navbat chiptasidagi navbat raqami bo'yicha ketma-ket xizmat ko'rsatiladi."]}]},
+  "술": {"syn": [{"w": "주류", "uz": "spirtli ichimliklar", "p": "noun", "def": "alcoholic beverages, liquor", "ex": ["여기는 주류를 팔아요.", "미성년자에게는 주류를 판매할 수 없어요.", "정부는 청소년의 음주를 막기 위해 주류 광고에 대한 규제를 더욱 강화하기로 하였습니다."], "exUz": ["Bu yerda spirtli ichimliklar sotiladi.", "Voyaga yetmaganlarga spirtli ichimliklar sotish mumkin emas.", "Hukumat o'smirlarning ichkilikka berilishining oldini olish uchun spirtli ichimliklar reklamasiga oid cheklovlarni yanada kuchaytirishga qaror qildi."]}]},
+  "쉬다": {"syn": [{"w": "휴식하다", "uz": "dam olmoq", "p": "verb", "def": "to rest, to take a break", "ex": ["집에서 휴식했어요.", "오래 일했으니까 잠깐 휴식하세요.", "전문가들은 장시간 컴퓨터를 사용할 때 한 시간마다 십 분씩 휴식할 것을 권장합니다."], "exUz": ["Uyda dam oldim.", "Uzoq ishladingiz, biroz dam oling.", "Mutaxassislar kompyuterdan uzoq foydalanganda har soatda o'n daqiqa dam olishni tavsiya qiladilar."]}], "ant": [{"w": "일하다", "uz": "ishlamoq"}]},
   "쉽다": {"syn": [{"w": "간단하다", "uz": "oddiy"}], "ant": [{"w": "어렵다", "uz": "qiyin"}]},
   "슈퍼마켓": {"syn": [{"w": "마트", "uz": "supermarket"}]},
   "스포츠": {"syn": [{"w": "운동", "uz": "sport"}]}

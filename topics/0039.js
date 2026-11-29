@@ -65,17 +65,17 @@
   "의사": ["Shifokor bor.", "Otam shifokor.", "Shamollab qolganim uchun shifokor ko'rigidan o'tdim.", "Shifokor bemorning shikoyatlarini diqqat bilan tinglab, aniq tashxis qo'yganidan so'ng mos davolash usulini tushuntirib beradi.", "Yaxshi shifokor faqat kasallikni davolaydigan emas, balki bemorning xavotirli ko'nglini tushunib, unga tasalli beradigan insondir.", "Shifokorning bir og'iz so'zi bemor uchun ham umid, ham umidsizlik bo'lishi mumkin, shu bois so'z tanlashdagi ehtiyotkorlik hamma narsadan ham muhimroqdir."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0039"] = {
-  "원하다": {"syn": [{"w": "바라다", "uz": "istamoq"}, {"w": "희망하다", "uz": "umid qilmoq"}]},
-  "월급": {"syn": [{"w": "봉급", "uz": "maosh"}, {"w": "급여", "uz": "ish haqi"}]},
+  "원하다": {"syn": [{"w": "바라다", "uz": "istamoq"}, {"w": "희망하다", "uz": "umid qilmoq", "p": "verb", "def": "to hope, to wish", "ex": ["저는 의사가 되기를 희망해요.", "그는 한국 회사에 취직하기를 희망하고 있어요.", "본 행사에 참가를 희망하시는 분은 이번 주 금요일까지 신청서를 제출해 주시기 바랍니다."], "exUz": ["Men shifokor bo'lishni umid qilaman.", "U Koreya kompaniyasiga ishga kirishni umid qilmoqda.", "Ushbu tadbirda qatnashishni umid qilganlar arizani shu haftaning jumasigacha topshirishlari so'raladi."]}]},
+  "월급": {"syn": [{"w": "봉급", "uz": "maosh", "p": "noun", "def": "salary, pay", "ex": ["봉급이 올랐어요.", "이번 달 봉급으로 부모님 선물을 샀어요.", "물가는 계속 오르는데 봉급은 몇 년째 그대로여서 많은 직장인들이 생활에 어려움을 겪고 있습니다."], "exUz": ["Maosh oshdi.", "Bu oygi maoshimga ota-onamga sovg'a oldim.", "Narxlar to'xtovsiz oshayapti, maosh esa bir necha yildan beri o'zgarmagani sababli ko'plab xodimlar turmushda qiyinchilik ko'rmoqda."]}, {"w": "급여", "uz": "ish haqi", "p": "noun", "def": "pay, wages", "ex": ["급여는 매달 25일에 나와요.", "이 회사는 급여도 좋고 휴가도 많아요.", "직원들의 만족도를 높이기 위해 회사는 내년부터 급여를 인상하고 복지 제도를 개선하겠다고 발표했습니다."], "exUz": ["Ish haqi har oyning 25-sanasida beriladi.", "Bu kompaniyada ish haqi ham yaxshi, ta'til ham ko'p.", "Xodimlarning qoniqishini oshirish uchun kompaniya kelasi yildan ish haqini oshirib, ijtimoiy ta'minot tizimini yaxshilashini e'lon qildi."]}]},
   "월세": {"ant": [{"w": "전세", "uz": "jeonse ijara"}]},
   "위": {"ant": [{"w": "아래", "uz": "past"}, {"w": "밑", "uz": "ost"}]},
   "위치": {"syn": [{"w": "자리", "uz": "o'rin"}]},
   "위험하다": {"ant": [{"w": "안전하다", "uz": "xavfsiz"}]},
-  "유행": {"syn": [{"w": "트렌드", "uz": "trend"}]},
+  "유행": {"syn": [{"w": "트렌드", "uz": "trend", "p": "noun", "def": "trend", "ex": ["이 옷이 요즘 트렌드예요.", "젊은 사람들은 패션 트렌드에 관심이 많아요.", "소비자의 취향이 빠르게 변하기 때문에 기업은 새로운 트렌드를 신속하게 파악하고 대응해야 살아남을 수 있습니다."], "exUz": ["Bu kiyim hozir trendda.", "Yoshlar moda trendlariga juda qiziqishadi.", "Iste'molchilarning didi tez o'zgargani uchun kompaniyalar yangi trendlarni tezda aniqlab, ularga moslashsagina omon qola oladi."]}]},
   "음료수": {"syn": [{"w": "음료", "uz": "ichimlik"}]},
-  "음반": {"syn": [{"w": "앨범", "uz": "albom"}, {"w": "레코드", "uz": "plastinka"}]},
+  "음반": {"syn": [{"w": "앨범", "uz": "albom"}, {"w": "레코드", "uz": "plastinka", "p": "noun", "def": "(vinyl) record", "ex": ["할아버지는 레코드를 좋아해요.", "오래된 레코드에서 따뜻한 소리가 나요.", "최근 디지털 음원의 시대에도 불구하고 아날로그 감성을 찾는 사람들 사이에서 레코드 판매량이 다시 늘고 있습니다."], "exUz": ["Bobom plastinkalarni yaxshi ko'radi.", "Eski plastinkadan iliq ovoz chiqadi.", "Raqamli musiqa davriga qaramay, analog tuyg'uni izlovchi odamlar orasida plastinkalar savdosi yana o'smoqda."]}]},
   "음식": {"syn": [{"w": "요리", "uz": "taom"}, {"w": "먹을거리", "uz": "yegulik"}]},
-  "음악가": {"syn": [{"w": "뮤지션", "uz": "musiqachi"}]},
+  "음악가": {"syn": [{"w": "뮤지션", "uz": "musiqachi", "p": "noun", "def": "musician", "ex": ["제 꿈은 뮤지션이에요.", "그 뮤지션은 노래도 직접 만들어요.", "그는 무명 시절의 어려움을 이겨 내고 지금은 세계적으로 인정받는 뮤지션으로 활발하게 활동하고 있습니다."], "exUz": ["Mening orzuim musiqachi bo'lish.", "U musiqachi qo'shiqlarni ham o'zi yaratadi.", "U nomsiz davridagi qiyinchiliklarni yengib, hozir dunyo miqyosida tan olingan musiqachi sifatida faol ijod qilmoqda."]}]},
   "의미": {"syn": [{"w": "뜻", "uz": "ma'no"}, {"w": "의의", "uz": "ahamiyat"}]},
   "의사": {"ant": [{"w": "환자", "uz": "bemor"}]}
 };

@@ -65,16 +65,16 @@
   "할인": ["Chegirma bor.", "Bu do'konda chegirma bor.", "Chegirma aksiyasi paytida kiyimlarni arzon sotib oldim.", "Bu do'konda faqat bugun barcha mahsulotlar o'ttiz foiz chegirma bilan sotilmoqda, kerakli narsalaringizni xarid qiling.", "Haddan tashqari chegirma raqobati kompaniyalar foydasini kamaytirib, mahsulot sifatining pasayishiga olib kelishi mumkinligi haqida xavotirlar bildirildi.", "\"Chegirma\" degan so'zga uchib, keraksiz narsalarni ham sotib olaveradigan hissiy xaridlar oxir-oqibat yanada katta isrofgarchilikka aylanishi oson."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0054"] = {
-  "하얀색": {"syn": [{"w": "흰색", "uz": "oq rang"}, {"w": "백색", "uz": "oq rang"}], "ant": [{"w": "검은색", "uz": "qora rang"}]},
+  "하얀색": {"syn": [{"w": "흰색", "uz": "oq rang"}, {"w": "백색", "uz": "oq rang", "p": "noun", "def": "white (color)", "ex": ["백색 셔츠를 입었어요.", "이 방은 벽이 모두 백색이에요.", "백색은 깨끗하고 순수한 느낌을 주기 때문에 병원이나 실험실 같은 공간에 주로 사용됩니다."], "exUz": ["Oq rangli ko'ylak kiydim.", "Bu xonaning devorlari hammasi oq rangda.", "Oq rang toza va pokiza taassurot uyg'otgani uchun asosan kasalxona yoki laboratoriya kabi joylarda ishlatiladi."]}], "ant": [{"w": "검은색", "uz": "qora rang"}]},
   "하얗다": {"syn": [{"w": "희다", "uz": "oq"}], "ant": [{"w": "까맣다", "uz": "qop-qora"}, {"w": "검다", "uz": "qora"}]},
   "하지만": {"syn": [{"w": "그러나", "uz": "lekin"}, {"w": "그렇지만", "uz": "biroq"}, {"w": "그런데", "uz": "ammo"}]},
   "학생": {"ant": [{"w": "선생님", "uz": "o'qituvchi"}]},
   "한국말": {"syn": [{"w": "한국어", "uz": "koreys tili"}]},
-  "한국사람": {"syn": [{"w": "한국인", "uz": "koreys"}]},
+  "한국사람": {"syn": [{"w": "한국인", "uz": "koreys", "p": "noun", "def": "Korean person", "ex": ["저는 한국인이에요.", "이 회사에는 한국인 직원이 많아요.", "해외에 거주하는 한국인들은 현지 문화에 적응하면서도 고유의 전통을 지키기 위해 노력하고 있습니다."], "exUz": ["Men koreysman.", "Bu kompaniyada koreys xodimlar ko'p.", "Chet elda yashovchi koreyslar mahalliy madaniyatga moslashgan holda o'z an'analarini saqlab qolishga harakat qilmoqda."]}]},
   "한국어": {"syn": [{"w": "한국말", "uz": "koreys tili"}]},
   "한국요리": {"syn": [{"w": "한식", "uz": "koreys taomi"}]},
   "한식": {"syn": [{"w": "한국요리", "uz": "koreys taomi"}], "ant": [{"w": "양식", "uz": "yevropa taomi"}]},
-  "할머니": {"syn": [{"w": "조모", "uz": "buvi"}], "ant": [{"w": "할아버지", "uz": "bobo"}]},
-  "할아버지": {"syn": [{"w": "조부", "uz": "bobo"}], "ant": [{"w": "할머니", "uz": "buvi"}]},
-  "할인": {"ant": [{"w": "할증", "uz": "ustama"}]}
+  "할머니": {"syn": [{"w": "조모", "uz": "buvi", "p": "noun", "def": "grandmother (formal)", "ex": ["조모께서 건강하세요.", "조모께서는 올해 아흔 살이 되셨어요.", "그는 어린 시절 조모의 손에서 자랐기 때문에 조모를 누구보다 존경하고 그리워합니다."], "exUz": ["Buvim sog'-salomatlar.", "Buvim bu yil to'qson yoshga to'ldilar.", "U bolaligida buvisining qo'lida o'sgani uchun buvisini hammadan ko'ra hurmat qiladi va sog'inadi."]}], "ant": [{"w": "할아버지", "uz": "bobo"}]},
+  "할아버지": {"syn": [{"w": "조부", "uz": "bobo", "p": "noun", "def": "grandfather (formal)", "ex": ["조부께서 오셨어요.", "조부께서는 젊었을 때 교사셨어요.", "조부께서 남기신 일기를 읽으며 나는 그분이 살아오신 험난한 시대를 조금이나마 이해할 수 있었습니다."], "exUz": ["Bobom keldilar.", "Bobom yoshliklarida o'qituvchi bo'lganlar.", "Bobom qoldirgan kundalikni o'qib, men u kishi yashagan og'ir davrni ozgina bo'lsa ham tushuna oldim."]}], "ant": [{"w": "할머니", "uz": "buvi"}]},
+  "할인": {"ant": [{"w": "할증", "uz": "ustama", "p": "noun", "def": "surcharge, extra charge", "ex": ["밤에는 할증이 있어요.", "자정이 넘으면 택시 요금에 할증이 붙어요.", "성수기에는 항공료와 숙박비에 할증이 적용되므로 비수기에 여행을 가면 경비를 크게 아낄 수 있습니다."], "exUz": ["Kechasi ustama bor.", "Yarim tundan keyin taksi narxiga ustama qo'shiladi.", "Mavsum avjida aviachipta va mehmonxona narxlariga ustama qo'llanilgani uchun mavsumdan tashqari paytda sayohat qilsangiz, xarajatlarni ancha tejash mumkin."]}]}
 };

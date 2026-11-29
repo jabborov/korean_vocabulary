@@ -67,20 +67,20 @@
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0014"] = {
   "대학교": {"syn": [{"w": "대학", "uz": "universitet"}]},
   "대한민국": {"syn": [{"w": "한국", "uz": "Koreya"}]},
-  "대화": {"syn": [{"w": "회화", "uz": "suhbat"}]},
+  "대화": {"syn": [{"w": "회화", "uz": "suhbat", "p": "noun", "def": "conversation (language)", "ex": ["한국어 회화를 배워요.", "저는 문법보다 회화 실력을 늘리고 싶어요.", "외국어 회화 능력을 키우려면 원어민과 직접 대화할 기회를 자주 만드는 것이 효과적입니다."], "exUz": ["Koreyscha suhbatni o'rganyapman.", "Men grammatikadan ko'ra suhbat mahoratimni oshirmoqchiman.", "Chet tilida suhbat qobiliyatini rivojlantirish uchun ona tilida so'zlashuvchilar bilan bevosita gaplashish imkoniyatini tez-tez yaratish samarali."]}]},
   "대회": {"syn": [{"w": "시합", "uz": "musobaqa"}]},
   "더": {"syn": [{"w": "더욱", "uz": "yanada"}], "ant": [{"w": "덜", "uz": "kamroq"}]},
   "더럽다": {"syn": [{"w": "지저분하다", "uz": "iflos"}], "ant": [{"w": "깨끗하다", "uz": "toza"}]},
-  "더운물": {"syn": [{"w": "온수", "uz": "issiq suv"}], "ant": [{"w": "찬물", "uz": "sovuq suv"}]},
-  "덕분": {"ant": [{"w": "탓", "uz": "aybi bilan"}]},
+  "더운물": {"syn": [{"w": "온수", "uz": "issiq suv", "p": "noun", "def": "hot water", "ex": ["온수가 안 나와요.", "겨울에는 온수로 샤워를 합니다.", "보일러가 고장 나는 바람에 아파트 전체에 이틀 동안 온수가 공급되지 않아 주민들이 큰 불편을 겪었습니다."], "exUz": ["Issiq suv kelmayapti.", "Qishda issiq suvda dush qabul qilaman.", "Qozonxona buzilib qolgani sababli butun uy-joy majmuasiga ikki kun issiq suv berilmay, aholi katta noqulaylik chekdi."]}], "ant": [{"w": "찬물", "uz": "sovuq suv"}]},
+  "덕분": {"ant": [{"w": "탓", "uz": "aybi bilan", "p": "noun", "def": "fault, blame", "ex": ["제 탓이에요.", "늦은 것은 길이 막힌 탓입니다.", "실패의 원인을 남의 탓으로 돌리기보다는 자신에게 부족한 점이 무엇이었는지 먼저 돌아보아야 합니다."], "exUz": ["Bu mening aybim bilan bo'ldi.", "Kechikkanim yo'l tirbandligi aybi bilan bo'ldi.", "Muvaffaqiyatsizlik sababini boshqalarning aybiga ag'darishdan ko'ra, avval o'zingizda nima yetishmaganini o'ylab ko'rishingiz kerak."]}]},
   "덥다": {"syn": [{"w": "무덥다", "uz": "dim issiq"}], "ant": [{"w": "춥다", "uz": "sovuq"}]},
   "덮다": {"syn": [{"w": "가리다", "uz": "to'smoq"}], "ant": [{"w": "열다", "uz": "ochmoq"}]},
   "도로": {"syn": [{"w": "길", "uz": "yo'l"}]},
   "도시": {"ant": [{"w": "시골", "uz": "qishloq"}, {"w": "농촌", "uz": "qishloq"}]},
   "도와주다": {"syn": [{"w": "돕다", "uz": "yordam bermoq"}]},
   "도착": {"ant": [{"w": "출발", "uz": "jo'nash"}]},
-  "도착하다": {"syn": [{"w": "닿다", "uz": "yetmoq"}, {"w": "도달하다", "uz": "yetib bormoq"}], "ant": [{"w": "출발하다", "uz": "jo'nab ketmoq"}, {"w": "떠나다", "uz": "ketmoq"}]},
+  "도착하다": {"syn": [{"w": "닿다", "uz": "yetmoq", "p": "verb", "def": "to reach, to arrive", "ex": ["배가 항구에 닿았어요.", "편지가 일주일 만에 친구에게 닿았습니다.", "긴 항해 끝에 마침내 배가 육지에 닿자 선원들은 환호성을 지르며 기뻐했습니다."], "exUz": ["Kema bandargohga yetdi.", "Xat bir haftadan keyin do'stimga yetdi.", "Uzoq dengiz safaridan so'ng nihoyat kema quruqlikka yetganida dengizchilar xursandchilikdan qichqirib yuborishdi."]}, {"w": "도달하다", "uz": "yetib bormoq", "p": "verb", "def": "to reach, to attain", "ex": ["정상에 도달했어요.", "등산객들은 세 시간 만에 산 정상에 도달했습니다.", "양측은 몇 달에 걸친 협상 끝에 마침내 합의에 도달하여 계약서에 서명했습니다."], "exUz": ["Cho'qqiga yetib bordik.", "Alpinistlar uch soatdan keyin tog' cho'qqisiga yetib borishdi.", "Ikki tomon bir necha oylik muzokaralardan so'ng nihoyat kelishuvga yetib borib, shartnomani imzolashdi."]}], "ant": [{"w": "출발하다", "uz": "jo'nab ketmoq"}, {"w": "떠나다", "uz": "ketmoq"}]},
   "독서하다": {"syn": [{"w": "읽다", "uz": "o'qimoq"}]},
-  "돈": {"syn": [{"w": "금전", "uz": "pul"}]},
-  "돌아가다": {"syn": [{"w": "귀가하다", "uz": "uyga qaytmoq"}], "ant": [{"w": "돌아오다", "uz": "qaytib kelmoq"}]}
+  "돈": {"syn": [{"w": "금전", "uz": "pul", "p": "noun", "def": "money, cash", "ex": ["금전 문제로 싸웠어요.", "친구 사이에 금전 거래는 하지 않는 것이 좋습니다.", "그는 금전적인 이익보다 사회에 기여하는 보람을 더 소중하게 여기는 사람입니다."], "exUz": ["Pul masalasida janjallashdik.", "Do'stlar o'rtasida pul muomalasi qilmagan ma'qul.", "U pul foydasidan ko'ra jamiyatga hissa qo'shish quvonchini qadrliroq biladigan odam."]}]},
+  "돌아가다": {"syn": [{"w": "귀가하다", "uz": "uyga qaytmoq", "p": "verb", "def": "to return home", "ex": ["저녁 일곱 시에 귀가했어요.", "늦게 귀가할 때는 가족에게 미리 연락하세요.", "야근이 잦은 직장인들은 밤늦게 귀가하는 일이 많아 가족과 보내는 시간이 부족하다고 호소합니다."], "exUz": ["Kechki soat yettida uyga qaytdim.", "Kech uyga qaytganingizda oilangizga oldindan xabar bering.", "Tez-tez kechgacha ishlaydigan xodimlar tunda kech uyga qaytishi ko'p bo'lgani uchun oilasi bilan o'tkazadigan vaqt yetishmasligidan shikoyat qiladi."]}], "ant": [{"w": "돌아오다", "uz": "qaytib kelmoq"}]}
 };

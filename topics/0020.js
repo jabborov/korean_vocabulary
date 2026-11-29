@@ -66,19 +66,19 @@
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0020"] = {
   "무엇": {"syn": [{"w": "뭐", "uz": "nima"}]},
-  "무역": {"syn": [{"w": "교역", "uz": "savdo"}]},
+  "무역": {"syn": [{"w": "교역", "uz": "savdo", "p": "noun", "def": "trade, commerce", "ex": ["두 나라는 교역을 해요.", "한국은 많은 나라와 활발하게 교역하고 있어요.", "옛날부터 이 항구 도시는 동서양 교역의 중심지로서 크게 번성하였습니다."], "exUz": ["Ikki davlat savdo qiladi.", "Koreya ko'plab davlatlar bilan faol savdo qilmoqda.", "Qadimdan bu port shahri Sharq va G'arb savdosining markazi sifatida gullab-yashnagan."]}]},
   "무용": {"syn": [{"w": "춤", "uz": "raqs"}]},
   "무척": {"syn": [{"w": "매우", "uz": "juda"}, {"w": "아주", "uz": "juda"}, {"w": "몹시", "uz": "o'ta"}]},
-  "문구점": {"syn": [{"w": "문방구", "uz": "kantselyariya do'koni"}]},
-  "문제": {"ant": [{"w": "답", "uz": "javob"}, {"w": "해답", "uz": "yechim"}]},
+  "문구점": {"syn": [{"w": "문방구", "uz": "kantselyariya do'koni", "p": "noun", "def": "stationery store", "ex": ["문방구에서 연필을 샀어요.", "학교 앞 문방구에는 학생들이 항상 많아요.", "어린 시절 학교가 끝나면 친구들과 함께 문방구에 들러 작은 장난감을 구경하곤 했습니다."], "exUz": ["Kantselyariya do'konidan qalam sotib oldim.", "Maktab oldidagi kantselyariya do'konida doim o'quvchilar ko'p bo'ladi.", "Bolaligimda darsdan keyin do'stlarim bilan kantselyariya do'koniga kirib, kichik o'yinchoqlarni tomosha qilardik."]}]},
+  "문제": {"ant": [{"w": "답", "uz": "javob"}, {"w": "해답", "uz": "yechim", "p": "noun", "def": "answer, solution", "ex": ["해답을 찾았어요.", "책 뒤에 문제의 해답이 있어요.", "전문가들은 오랜 연구 끝에 환경 문제에 대한 현실적인 해답을 제시하였습니다."], "exUz": ["Yechimni topdim.", "Kitob oxirida masalalarning yechimi bor.", "Mutaxassislar uzoq tadqiqotlardan so'ng ekologik muammoga real yechim taklif qildilar."]}]},
   "묻다": {"syn": [{"w": "질문하다", "uz": "savol bermoq"}, {"w": "물어보다", "uz": "so'rab ko'rmoq"}], "ant": [{"w": "대답하다", "uz": "javob bermoq"}]},
   "물건": {"syn": [{"w": "물품", "uz": "buyum"}]},
   "물론": {"syn": [{"w": "당연히", "uz": "albatta"}]},
   "물어보다": {"syn": [{"w": "묻다", "uz": "so'ramoq"}, {"w": "질문하다", "uz": "savol bermoq"}], "ant": [{"w": "대답하다", "uz": "javob bermoq"}]},
   "뭐": {"syn": [{"w": "무엇", "uz": "nima"}]},
   "미래": {"syn": [{"w": "장래", "uz": "kelajak"}], "ant": [{"w": "과거", "uz": "o'tmish"}]},
-  "미리": {"syn": [{"w": "먼저", "uz": "avval"}, {"w": "앞서", "uz": "oldin"}], "ant": [{"w": "나중에", "uz": "keyinroq"}]},
+  "미리": {"syn": [{"w": "먼저", "uz": "avval"}, {"w": "앞서", "uz": "oldin", "p": "adverb", "def": "beforehand, previously, ahead", "ex": ["앞서 말했어요.", "회의에 앞서 자료를 미리 읽어 보세요.", "앞서 말씀드린 바와 같이, 이번 프로젝트는 예산 문제로 인해 일정이 다소 연기되었습니다."], "exUz": ["Oldin aytgan edim.", "Yig'ilishdan oldin materiallarni o'qib chiqing.", "Oldin aytib o'tganimdek, bu loyiha byudjet muammosi tufayli biroz kechiktirildi."]}], "ant": [{"w": "나중에", "uz": "keyinroq", "p": "adverb", "def": "later", "ex": ["나중에 전화할게요.", "지금은 바쁘니까 나중에 다시 이야기합시다.", "당장은 힘들더라도 나중에 돌아보면 지금의 경험이 큰 도움이 되었다는 것을 알게 될 것입니다."], "exUz": ["Keyinroq qo'ng'iroq qilaman.", "Hozir bandman, keyinroq yana gaplashaylik.", "Hozir qiyin bo'lsa ham, keyinroq ortga qarasangiz, hozirgi tajriba katta yordam berganini tushunasiz."]}]},
   "미안하다": {"syn": [{"w": "죄송하다", "uz": "kechirasiz"}]},
   "밀리다": {"syn": [{"w": "쌓이다", "uz": "to'planib qolmoq"}]},
-  "바꾸다": {"syn": [{"w": "변경하다", "uz": "o'zgartirmoq"}, {"w": "교환하다", "uz": "almashtirmoq"}]}
+  "바꾸다": {"syn": [{"w": "변경하다", "uz": "o'zgartirmoq", "p": "verb", "def": "to change, to alter", "ex": ["비밀번호를 변경했어요.", "날씨 때문에 여행 일정을 변경해야 했어요.", "회사는 고객의 요구를 반영하여 제품의 디자인을 전면적으로 변경하기로 결정하였습니다."], "exUz": ["Parolni o'zgartirdim.", "Ob-havo tufayli sayohat rejasini o'zgartirishga to'g'ri keldi.", "Kompaniya mijozlar talablarini hisobga olib, mahsulot dizaynini butunlay o'zgartirishga qaror qildi."]}, {"w": "교환하다", "uz": "almashtirmoq", "p": "verb", "def": "to exchange", "ex": ["옷을 교환했어요.", "사이즈가 안 맞아서 신발을 다른 것으로 교환했어요.", "두 나라 대표들은 회담에서 서로의 의견을 자유롭게 교환하며 협력 방안을 논의하였습니다."], "exUz": ["Kiyimni almashtirdim.", "O'lchami to'g'ri kelmagani uchun poyabzalni boshqasiga almashtirdim.", "Ikki davlat vakillari muzokarada o'zaro fikr almashib, hamkorlik yo'llarini muhokama qildilar."]}]}
 };

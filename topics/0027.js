@@ -72,13 +72,13 @@
   "서점": {"syn": [{"w": "책방", "uz": "kitob do'koni"}]},
   "서쪽": {"ant": [{"w": "동쪽", "uz": "sharq tomon"}]},
   "선배": {"ant": [{"w": "후배", "uz": "kichik (quyi kurs)"}]},
-  "선생님": {"syn": [{"w": "교사", "uz": "o'qituvchi"}, {"w": "스승", "uz": "ustoz"}], "ant": [{"w": "학생", "uz": "o'quvchi"}]},
+  "선생님": {"syn": [{"w": "교사", "uz": "o'qituvchi"}, {"w": "스승", "uz": "ustoz", "p": "noun", "def": "teacher, mentor", "ex": ["그분은 제 스승이에요.", "스승의 날에 선생님께 편지를 썼어요.", "훌륭한 스승은 지식뿐만 아니라 삶의 올바른 방향까지 제자에게 가르쳐 줍니다."], "exUz": ["U kishi mening ustozim.", "Ustozlar kunida o'qituvchimga xat yozdim.", "Yaxshi ustoz shogirdiga nafaqat bilim, balki hayotning to'g'ri yo'nalishini ham o'rgatadi."]}], "ant": [{"w": "학생", "uz": "o'quvchi"}]},
   "선수": {"syn": [{"w": "운동선수", "uz": "sportchi"}]},
   "선택하다": {"syn": [{"w": "고르다", "uz": "tanlamoq"}, {"w": "뽑다", "uz": "tanlab olmoq"}]},
-  "설날": {"syn": [{"w": "구정", "uz": "qamariy Yangi yil"}]},
-  "설명": {"syn": [{"w": "해설", "uz": "izoh"}]},
-  "성": {"syn": [{"w": "성씨", "uz": "familiya"}]},
-  "성격": {"syn": [{"w": "성품", "uz": "fe'l-atvor"}, {"w": "기질", "uz": "tabiat"}]},
+  "설날": {"syn": [{"w": "구정", "uz": "qamariy Yangi yil", "p": "noun", "def": "Lunar New Year", "ex": ["구정에 고향에 가요.", "구정에는 가족들이 모여 떡국을 먹어요.", "예전에는 양력설과 구정을 구분하여 불렀으나 지금은 대개 음력 1월 1일을 설날이라고 부릅니다."], "exUz": ["Qamariy Yangi yilda ona yurtimga boraman.", "Qamariy Yangi yilda oila a'zolari yig'ilib, tokpokkuk yeydi.", "Ilgari quyosh kalendaridagi Yangi yil va qamariy Yangi yilni ajratib atashgan, hozir esa odatda qamariy kalendarning 1-oy 1-kunini Sollal deyishadi."]}]},
+  "설명": {"syn": [{"w": "해설", "uz": "izoh", "p": "noun", "def": "commentary, explanation", "ex": ["해설을 들었어요.", "축구 경기 해설이 아주 재미있었어요.", "박물관에서는 관람객의 이해를 돕기 위해 전문 해설사의 해설을 무료로 제공하고 있습니다."], "exUz": ["Izohni tingladim.", "Futbol o'yinining izohi juda qiziqarli edi.", "Muzey tashrif buyuruvchilarga tushunishni osonlashtirish uchun professional gid izohini bepul taqdim etmoqda."]}]},
+  "성": {"syn": [{"w": "성씨", "uz": "familiya", "p": "noun", "def": "surname, family name", "ex": ["성씨가 뭐예요?", "한국에서 가장 흔한 성씨는 김씨예요.", "한국의 성씨는 대부분 한 글자이며, 같은 성씨라도 본관에 따라 서로 다른 집안으로 구분됩니다."], "exUz": ["Familiyangiz nima?", "Koreyadagi eng keng tarqalgan familiya Kim.", "Koreys familiyalari asosan bir bo'g'indan iborat bo'lib, bir xil familiya bo'lsa ham kelib chiqish joyiga qarab turli urug'larga ajratiladi."]}]},
+  "성격": {"syn": [{"w": "성품", "uz": "fe'l-atvor", "p": "noun", "def": "character, nature", "ex": ["그 사람은 성품이 좋아요.", "할아버지는 온화한 성품을 가지신 분이에요.", "그는 뛰어난 능력뿐만 아니라 겸손하고 너그러운 성품으로 많은 사람들의 존경을 받았습니다."], "exUz": ["U kishining fe'l-atvori yaxshi.", "Bobom yumshoq fe'l-atvorli inson.", "U nafaqat yuksak qobiliyati, balki kamtar va saxiy fe'l-atvori bilan ham ko'pchilikning hurmatini qozondi."]}, {"w": "기질", "uz": "tabiat", "p": "noun", "def": "temperament, disposition", "ex": ["그는 기질이 급해요.", "형제라도 기질이 서로 많이 달라요.", "그는 타고난 예술가 기질 덕분에 어릴 때부터 그림과 음악에서 남다른 재능을 보였습니다."], "exUz": ["Uning tabiati shoshqaloq.", "Aka-uka bo'lsa ham tabiatlari bir-biridan juda farq qiladi.", "U tug'ma san'atkor tabiati tufayli bolaligidan rasm va musiqada o'zgacha iste'dod ko'rsatgan."]}]},
   "성함": {"syn": [{"w": "이름", "uz": "ism"}]},
   "세계": {"syn": [{"w": "세상", "uz": "dunyo"}]}
 };

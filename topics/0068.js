@@ -65,25 +65,25 @@
   "깨소금": ["Qovurilgan kunjut tuzini solaman.", "Kunjut tuzi xushbo'y va mazali.", "Nomulga kunjut yog'i va tuzlangan qovurilgan kunjut qo'shib, aralashtirib tayyorladim.", "Buvim nomul taomlarini tayyorlashda mazasi yanada xushta'm bo'lishi uchun kunjut tuzini mo'l separdilar.", "Qovurilgan kunjutni tuyib, tuz bilan aralashtirib tayyorlanadigan kunjut tuzi koreys taomlari ta'mini oshiruvchi asosiy ziravordir.", "Hozirgina qovurilgan kunjut tuzining xushbo'y hidi oshxonani tutib ketganda, bolalikdagi onamning dasturxoni g'ira-shira yodga tushardi."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0068"] = {
-  "기억나다": {"syn": [{"w": "떠오르다", "uz": "esga kelmoq"}, {"w": "생각나다", "uz": "esiga tushmoq"}], "ant": [{"w": "잊히다", "uz": "unutilmoq"}]},
+  "기억나다": {"syn": [{"w": "떠오르다", "uz": "esga kelmoq"}, {"w": "생각나다", "uz": "esiga tushmoq"}], "ant": [{"w": "잊히다", "uz": "unutilmoq", "p": "verb", "def": "to be forgotten", "ex": ["그 이름이 잊혔어요.", "시간이 지나면 슬픈 일도 잊혀요.", "한때 큰 인기를 끌었던 그 가수는 세월이 흐르면서 점점 사람들의 기억 속에서 잊혀 갔습니다."], "exUz": ["U ism unutildi.", "Vaqt o'tishi bilan qayg'uli voqealar ham unutiladi.", "Bir paytlar juda mashhur bo'lgan o'sha qo'shiqchi yillar o'tishi bilan asta-sekin odamlar xotirasidan unutilib ketdi."]}]},
   "기업": {"syn": [{"w": "회사", "uz": "kompaniya"}]},
   "기업인": {"syn": [{"w": "사업가", "uz": "tadbirkor"}]},
-  "기운": {"syn": [{"w": "힘", "uz": "kuch"}, {"w": "기력", "uz": "quvvat"}]},
-  "기울이다": {"syn": [{"w": "숙이다", "uz": "egmoq"}, {"w": "기울다", "uz": "og'moq"}], "ant": [{"w": "세우다", "uz": "tik qo'ymoq"}]},
-  "기준": {"syn": [{"w": "표준", "uz": "standart"}]},
+  "기운": {"syn": [{"w": "힘", "uz": "kuch"}, {"w": "기력", "uz": "quvvat", "p": "noun", "def": "strength, vigor", "ex": ["할아버지가 기력이 없으세요.", "아파서 기력이 많이 떨어졌어요.", "오랜 투병 생활로 기력이 쇠약해진 환자에게는 영양가 높은 음식과 충분한 휴식이 필요합니다."], "exUz": ["Bobomning quvvatlari yo'q.", "Kasal bo'lib, quvvatim ancha kamaydi.", "Uzoq davolanish tufayli quvvati zaiflashgan bemorga to'yimli ovqat va yetarli dam olish kerak."]}]},
+  "기울이다": {"syn": [{"w": "숙이다", "uz": "egmoq"}, {"w": "기울다", "uz": "og'moq", "p": "verb", "def": "to lean, to tilt", "ex": ["그림이 기울었어요.", "오래된 나무가 한쪽으로 기울어 있어요.", "지반이 약해지면서 건물이 조금씩 기울기 시작하자 주민들은 긴급히 대피해야 했습니다."], "exUz": ["Rasm og'ib qoldi.", "Eski daraxt bir tomonga og'ib turibdi.", "Zamin zaiflashib, bino asta-sekin og'a boshlagach, aholi zudlik bilan evakuatsiya qilinishi kerak bo'ldi."]}], "ant": [{"w": "세우다", "uz": "tik qo'ymoq"}]},
+  "기준": {"syn": [{"w": "표준", "uz": "standart", "p": "noun", "def": "standard, norm", "ex": ["이 제품은 표준 크기예요.", "회사마다 평가 표준이 조금씩 다릅니다.", "국제 표준에 맞추지 않으면 해외 시장에 제품을 수출하기 어렵습니다."], "exUz": ["Bu mahsulot standart o'lchamda.", "Har bir kompaniyada baholash standarti biroz farq qiladi.", "Xalqaro standartga moslashtirmasa, mahsulotni xorijiy bozorga eksport qilish qiyin."]}]},
   "기차역": {"syn": [{"w": "역", "uz": "bekat"}]},
-  "기초": {"syn": [{"w": "기본", "uz": "asos"}, {"w": "토대", "uz": "poydevor"}]},
-  "기행문": {"syn": [{"w": "여행기", "uz": "sayohatnoma"}]},
-  "기호": {"syn": [{"w": "부호", "uz": "belgi"}]},
+  "기초": {"syn": [{"w": "기본", "uz": "asos"}, {"w": "토대", "uz": "poydevor", "p": "noun", "def": "foundation, groundwork", "ex": ["건물의 토대가 튼튼해요.", "어릴 때 배운 습관이 성공의 토대가 되었어요.", "이 연구는 앞으로의 정책 수립을 위한 중요한 토대를 마련했다는 점에서 의의가 있습니다."], "exUz": ["Binoning poydevori mustahkam.", "Bolalikda o'rgangan odatlar muvaffaqiyatning poydevori bo'ldi.", "Bu tadqiqot kelajakdagi siyosatni ishlab chiqish uchun muhim poydevor yaratgani bilan ahamiyatlidir."]}]},
+  "기행문": {"syn": [{"w": "여행기", "uz": "sayohatnoma", "p": "noun", "def": "travelogue, travel writing", "ex": ["저는 여행기를 자주 읽어요.", "그는 유럽을 여행하고 여행기를 써서 책으로 냈어요.", "그 작가의 여행기에는 낯선 땅에서 느낀 감정과 현지 사람들의 삶이 생생하게 담겨 있습니다."], "exUz": ["Men sayohatnomalarni tez-tez o'qiyman.", "U Yevropaga sayohat qilib, sayohatnoma yozdi va kitob qilib chiqardi.", "O'sha yozuvchining sayohatnomasida begona yurtda his qilgan tuyg'ular va mahalliy aholining hayoti jonli aks etgan."]}]},
+  "기호": {"syn": [{"w": "부호", "uz": "belgi", "p": "noun", "def": "sign, mark, code", "ex": ["이 부호는 무슨 뜻이에요?", "문장 끝에는 알맞은 문장 부호를 써야 해요.", "수학에서 사용하는 부호의 의미를 정확히 이해하지 못하면 문제를 풀기 어렵습니다."], "exUz": ["Bu belgi nimani anglatadi?", "Gap oxirida mos tinish belgisini qo'yish kerak.", "Matematikada ishlatiladigan belgilarning ma'nosini aniq tushunmasangiz, masalani yechish qiyin."]}]},
   "기혼": {"ant": [{"w": "미혼", "uz": "turmush qurmagan"}]},
-  "기회": {"syn": [{"w": "찬스", "uz": "imkoniyat"}]},
-  "긴장감": {"ant": [{"w": "안도감", "uz": "yengillik"}]},
-  "길가": {"syn": [{"w": "도로변", "uz": "yo'l bo'yi"}]},
+  "기회": {"syn": [{"w": "찬스", "uz": "imkoniyat", "p": "noun", "def": "chance, opportunity", "ex": ["좋은 찬스예요.", "그는 골을 넣을 찬스를 놓쳐서 아쉬워했어요.", "이번 경기에서 몇 번의 결정적인 찬스가 있었지만 선수들은 끝내 득점에 성공하지 못했습니다."], "exUz": ["Bu yaxshi imkoniyat.", "U gol urish imkoniyatini qo'ldan boy bergani uchun afsuslandi.", "Bu o'yinda bir necha hal qiluvchi imkoniyat bo'ldi, ammo o'yinchilar oxir-oqibat gol ura olmadi."]}]},
+  "긴장감": {"ant": [{"w": "안도감", "uz": "yengillik", "p": "noun", "def": "sense of relief", "ex": ["시험이 끝나서 안도감을 느꼈어요.", "아이가 무사히 돌아오자 엄마의 얼굴에 안도감이 퍼졌어요.", "오랜 협상 끝에 합의가 이루어지자 양측 대표들은 깊은 안도감을 드러냈습니다."], "exUz": ["Imtihon tugagani uchun yengillik his qildim.", "Bola eson-omon qaytgach, onaning yuziga yengillik yoyildi.", "Uzoq muzokaralardan so'ng kelishuvga erishilgach, ikki tomon vakillari chuqur yengillik izhor qildi."]}]},
+  "길가": {"syn": [{"w": "도로변", "uz": "yo'l bo'yi", "p": "noun", "def": "roadside", "ex": ["도로변에 꽃이 많아요.", "도로변에 차를 세우고 잠깐 쉬었어요.", "도로변에 불법으로 주차된 차량 때문에 출퇴근 시간마다 교통 체증이 심해지고 있습니다."], "exUz": ["Yo'l bo'yida gullar ko'p.", "Mashinani yo'l bo'yida to'xtatib, biroz dam oldim.", "Yo'l bo'yida noqonuniy to'xtatilgan avtomobillar tufayli har ish vaqti boshlanishi va tugashida tirbandlik kuchaymoqda."]}]},
   "길거리": {"syn": [{"w": "거리", "uz": "ko'cha"}]},
-  "깊다": {"ant": [{"w": "얕다", "uz": "sayoz"}]},
+  "깊다": {"ant": [{"w": "얕다", "uz": "sayoz", "p": "adjective", "def": "to be shallow", "ex": ["이 강은 물이 얕아요.", "아이들은 얕은 곳에서만 수영하세요.", "그는 그 분야에 대한 지식이 얕으면서도 마치 전문가인 것처럼 말하곤 합니다."], "exUz": ["Bu daryoning suvi sayoz.", "Bolalar faqat sayoz joyda suzinglar.", "U bu sohada bilimi sayoz bo'lsa ham, xuddi mutaxassisdek gapiradi."]}]},
   "까다": {"syn": [{"w": "벗기다", "uz": "po'stini archmoq"}]},
   "깔다": {"syn": [{"w": "펴다", "uz": "yoymoq"}, {"w": "펼치다", "uz": "yoymoq"}], "ant": [{"w": "걷다", "uz": "yig'ishtirmoq"}]},
-  "깨끗이": {"syn": [{"w": "말끔히", "uz": "ozoda"}]},
+  "깨끗이": {"syn": [{"w": "말끔히", "uz": "ozoda", "p": "adverb", "def": "neatly, cleanly", "ex": ["방을 말끔히 치웠어요.", "그는 수염을 말끔히 깎고 면접에 갔어요.", "행사가 끝난 뒤 자원봉사자들이 공원의 쓰레기를 말끔히 치워 주어 시민들의 칭찬을 받았습니다."], "exUz": ["Xonani ozoda qilib yig'ishtirdim.", "U soqolini toza qirib, suhbatga bordi.", "Tadbir tugagach, ko'ngillilar bog'dagi axlatni ozoda tozalab, fuqarolarning maqtoviga sazovor bo'ldi."]}]},
   "깨닫다": {"syn": [{"w": "알다", "uz": "bilmoq"}, {"w": "느끼다", "uz": "his qilmoq"}]},
-  "깨뜨리다": {"syn": [{"w": "깨다", "uz": "sindirmoq"}, {"w": "부수다", "uz": "buzmoq"}]}
+  "깨뜨리다": {"syn": [{"w": "깨다", "uz": "sindirmoq"}, {"w": "부수다", "uz": "buzmoq", "p": "verb", "def": "to destroy, to demolish", "ex": ["오래된 집을 부쉈어요.", "재개발을 위해 낡은 건물들을 부수고 있습니다.", "적군은 퇴각하면서 다리를 부수어 추격을 막으려고 했지만 결국 실패하고 말았습니다."], "exUz": ["Eski uyni buzdik.", "Qayta qurish uchun eski binolarni buzishmoqda.", "Dushman qo'shini chekinayotib ta'qibni to'xtatish uchun ko'prikni buzmoqchi bo'ldi, biroq oxir-oqibat muvaffaqiyatsizlikka uchradi."]}]}
 };

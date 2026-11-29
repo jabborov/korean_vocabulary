@@ -66,18 +66,18 @@
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0055"] = {
   "함께": {"syn": [{"w": "같이", "uz": "birga"}], "ant": [{"w": "따로", "uz": "alohida"}]},
-  "합격": {"ant": [{"w": "불합격", "uz": "yiqilish"}]},
+  "합격": {"ant": [{"w": "불합격", "uz": "yiqilish", "p": "noun", "def": "failure (in an exam)", "ex": ["시험에서 불합격했어요.", "불합격 소식을 듣고 많이 울었어요.", "그는 두 번의 불합격에도 포기하지 않고 꾸준히 노력한 끝에 마침내 원하던 회사에 합격했습니다."], "exUz": ["Imtihondan yiqildim.", "Yiqilganim haqidagi xabarni eshitib, ko'p yig'ladim.", "U ikki marta yiqilganiga qaramay taslim bo'lmay, tinimsiz harakat qilib, nihoyat orzu qilgan kompaniyasiga qabul qilindi."]}]},
   "항상": {"syn": [{"w": "늘", "uz": "doim"}, {"w": "언제나", "uz": "har doim"}], "ant": [{"w": "가끔", "uz": "ba'zan"}]},
   "해": {"syn": [{"w": "태양", "uz": "quyosh"}], "ant": [{"w": "달", "uz": "oy"}]},
   "해외": {"syn": [{"w": "외국", "uz": "chet el"}], "ant": [{"w": "국내", "uz": "mamlakat ichi"}]},
-  "해외여행": {"ant": [{"w": "국내여행", "uz": "ichki sayohat"}]},
+  "해외여행": {"ant": [{"w": "국내여행", "uz": "ichki sayohat", "p": "noun", "def": "domestic travel", "ex": ["이번 여름에 국내여행을 가요.", "요즘은 해외보다 국내여행이 더 인기가 많아요.", "정부는 지역 경제를 살리기 위해 국내여행을 하는 사람들에게 숙박비 할인 혜택을 제공하고 있습니다."], "exUz": ["Bu yoz ichki sayohatga boraman.", "Hozir chet elga qaraganda ichki sayohat ko'proq ommabop.", "Hukumat mintaqa iqtisodiyotini jonlantirish maqsadida ichki sayohat qiladigan odamlarga mehmonxona narxida chegirma imtiyozini bermoqda."]}]},
   "핸드폰": {"syn": [{"w": "휴대전화", "uz": "mobil telefon"}, {"w": "휴대폰", "uz": "mobil telefon"}]},
   "햇빛": {"syn": [{"w": "햇볕", "uz": "quyosh nuri"}], "ant": [{"w": "그늘", "uz": "soya"}]},
   "행복": {"ant": [{"w": "불행", "uz": "baxtsizlik"}]},
-  "행복하다": {"syn": [{"w": "기쁘다", "uz": "xursand"}], "ant": [{"w": "불행하다", "uz": "baxtsiz"}]},
+  "행복하다": {"syn": [{"w": "기쁘다", "uz": "xursand"}], "ant": [{"w": "불행하다", "uz": "baxtsiz", "p": "adjective", "def": "unhappy, unfortunate", "ex": ["그는 불행해요.", "돈이 많아도 불행한 사람이 있어요.", "그는 불행한 어린 시절을 보냈지만 그 경험을 바탕으로 어려운 아이들을 돕는 일에 평생을 바쳤습니다."], "exUz": ["U baxtsiz.", "Puli ko'p bo'lsa ham baxtsiz odamlar bor.", "U baxtsiz bolalikni o'tkazgan bo'lsa ham, o'sha tajriba asosida umrini qiyin ahvoldagi bolalarga yordam berishga bag'ishladi."]}]},
   "현재": {"syn": [{"w": "지금", "uz": "hozir"}], "ant": [{"w": "과거", "uz": "o'tmish"}, {"w": "미래", "uz": "kelajak"}]},
   "형": {"ant": [{"w": "동생", "uz": "uka"}]},
-  "화": {"syn": [{"w": "분노", "uz": "g'azab"}]},
-  "화나다": {"syn": [{"w": "성나다", "uz": "jahli chiqmoq"}]},
-  "화내다": {"syn": [{"w": "성내다", "uz": "jahl qilmoq"}]}
+  "화": {"syn": [{"w": "분노", "uz": "g'azab", "p": "noun", "def": "rage, fury", "ex": ["그는 분노를 참았어요.", "불공정한 결정에 시민들의 분노가 커졌습니다.", "정부의 무책임한 대응은 국민들의 깊은 분노를 불러일으켰으며, 결국 대규모 시위로 이어졌습니다."], "exUz": ["U g'azabini bosdi.", "Adolatsiz qarorga fuqarolarning g'azabi kuchaydi.", "Hukumatning mas'uliyatsiz munosabati xalqning chuqur g'azabini qo'zg'atdi va oxir-oqibat katta namoyishlarga olib keldi."]}]},
+  "화나다": {"syn": [{"w": "성나다", "uz": "jahli chiqmoq", "p": "verb", "def": "to get angry", "ex": ["아버지가 성났어요.", "동생이 장난감을 망가뜨려서 형이 단단히 성났어요.", "평소에 온화하던 선생님께서 성난 얼굴로 교실에 들어오시자 학생들은 모두 숨을 죽였습니다."], "exUz": ["Otamning jahli chiqdi.", "Ukasi o'yinchoqni buzib qo'ygani uchun akasining qattiq jahli chiqdi.", "Odatda yumshoq tabiatli o'qituvchi jahli chiqqan yuz bilan sinfga kirganda, o'quvchilarning hammasi nafasini ichiga yutdi."]}]},
+  "화내다": {"syn": [{"w": "성내다", "uz": "jahl qilmoq", "p": "verb", "def": "to lose one's temper", "ex": ["친구에게 성내지 마세요.", "그는 작은 일에도 쉽게 성내는 편이에요.", "아무리 화가 나더라도 아이들 앞에서 성내기보다는 차분하게 이유를 설명하는 것이 바람직합니다."], "exUz": ["Do'stingizga jahl qilmang.", "U kichik narsaga ham tez jahl qiladigan odam.", "Qanchalik jahl chiqmasin, bolalar oldida jahl qilgandan ko'ra sababini xotirjam tushuntirish maqsadga muvofiqdir."]}]}
 };

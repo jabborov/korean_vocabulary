@@ -67,9 +67,9 @@
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0103"] = {
   "슬픔": {"ant": [{"w": "기쁨", "uz": "quvonch"}]},
   "승강기": {"syn": [{"w": "엘리베이터", "uz": "lift"}]},
-  "승리": {"ant": [{"w": "패배", "uz": "mag'lubiyat"}]},
-  "승차": {"ant": [{"w": "하차", "uz": "transportdan tushish"}]},
-  "시대": {"syn": [{"w": "시절", "uz": "davr"}]},
+  "승리": {"ant": [{"w": "패배", "uz": "mag'lubiyat", "p": "noun", "def": "defeat", "ex": ["우리 팀이 패배했어요.", "패배를 인정하는 것도 용기예요.", "그는 쓰라린 패배를 경험한 뒤 더욱 열심히 훈련하여 다음 대회에서 우승을 차지했습니다."], "exUz": ["Bizning jamoa mag'lubiyatga uchradi.", "Mag'lubiyatni tan olish ham jasorat.", "U achchiq mag'lubiyatni boshdan kechirgach, yanada qattiq mashq qilib, keyingi musobaqada g'olib bo'ldi."]}]},
+  "승차": {"ant": [{"w": "하차", "uz": "transportdan tushish", "p": "noun", "def": "getting off (a vehicle)", "ex": ["다음 역에서 하차해요.", "하차할 때 교통카드를 찍어야 해요.", "버스가 완전히 멈춘 후에 하차하는 것이 승객의 안전을 위해 반드시 지켜야 할 규칙입니다."], "exUz": ["Keyingi bekatda tushaman.", "Transportdan tushayotganda transport kartasini tekkizish kerak.", "Avtobus to'liq to'xtagandan keyin transportdan tushish yo'lovchilar xavfsizligi uchun albatta rioya qilinishi kerak bo'lgan qoidadir."]}]},
+  "시대": {"syn": [{"w": "시절", "uz": "davr", "p": "noun", "def": "days, period (of life)", "ex": ["학생 시절이 그리워요.", "어린 시절에 시골에서 살았어요.", "어려웠던 시절을 함께 견뎌 낸 친구들은 지금도 저에게 가장 소중한 존재입니다."], "exUz": ["Talabalik davrimni sog'inaman.", "Bolalik davrimda qishloqda yashaganman.", "Qiyin davrni birga yengib o'tgan do'stlarim hozir ham men uchun eng qadrli insonlardir."]}]},
   "시리다": {"syn": [{"w": "차갑다", "uz": "sovuq"}]},
   "시아버지": {"ant": [{"w": "시어머니", "uz": "qaynona"}]},
   "시어머니": {"ant": [{"w": "시아버지", "uz": "qaynota"}]},

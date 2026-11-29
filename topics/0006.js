@@ -66,17 +66,17 @@
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0006"] = {
   "교체": {"syn": [{"w": "교환", "uz": "almashtirish"}]},
-  "구경하다": {"syn": [{"w": "관람하다", "uz": "tomosha qilmoq"}, {"w": "둘러보다", "uz": "ko'zdan kechirmoq"}]},
-  "구하다": {"syn": [{"w": "찾다", "uz": "izlamoq"}, {"w": "구조하다", "uz": "qutqarmoq"}]},
+  "구경하다": {"syn": [{"w": "관람하다", "uz": "tomosha qilmoq", "p": "verb", "def": "to watch, to view (a show)", "ex": ["영화를 관람했어요.", "주말에 가족과 함께 뮤지컬을 관람했습니다.", "박물관을 관람하실 때에는 작품 보호를 위해 사진 촬영을 삼가 주시기 바랍니다."], "exUz": ["Film tomosha qildim.", "Dam olish kuni oilam bilan myuzikl tomosha qildim.", "Muzeyni tomosha qilayotganingizda asarlarni muhofaza qilish maqsadida suratga olishdan saqlanishingizni so'raymiz."]}, {"w": "둘러보다", "uz": "ko'zdan kechirmoq"}]},
+  "구하다": {"syn": [{"w": "찾다", "uz": "izlamoq"}, {"w": "구조하다", "uz": "qutqarmoq", "p": "verb", "def": "to rescue", "ex": ["소방관이 아이를 구조했어요.", "구조대는 바다에 빠진 사람을 무사히 구조했습니다.", "지진이 발생한 지 사흘 만에 건물 잔해 속에서 생존자를 구조했다는 소식이 전해졌습니다."], "exUz": ["O't o'chiruvchi bolani qutqardi.", "Qutqaruvchilar dengizga cho'kayotgan odamni eson-omon qutqarishdi.", "Zilziladan uch kun o'tib bino vayronalari ostidan tirik qolgan odam qutqarilgani haqida xabar tarqaldi."]}]},
   "국": {"syn": [{"w": "탕", "uz": "sho'rva"}]},
   "국내": {"ant": [{"w": "국외", "uz": "chet el"}, {"w": "해외", "uz": "xorij"}]},
-  "국립": {"ant": [{"w": "사립", "uz": "xususiy"}]},
+  "국립": {"ant": [{"w": "사립", "uz": "xususiy", "p": "noun", "def": "private (institution)", "ex": ["저는 사립 학교에 다녀요.", "사립 대학교는 국립 대학교보다 등록금이 비쌉니다.", "사립 병원은 정부의 지원을 적게 받는 대신 운영 방식을 비교적 자유롭게 결정할 수 있습니다."], "exUz": ["Men xususiy maktabda o'qiyman.", "Xususiy universitetlarning o'qish to'lovi davlat universitetlarinikidan qimmat.", "Xususiy shifoxonalar davlatdan kamroq yordam olishi evaziga faoliyat usulini nisbatan erkin belgilay oladi."]}]},
   "국수": {"syn": [{"w": "면", "uz": "lag'mon"}]},
   "국어": {"syn": [{"w": "한국어", "uz": "koreys tili"}]},
   "국제": {"ant": [{"w": "국내", "uz": "mamlakat ichi"}]},
-  "군인": {"syn": [{"w": "병사", "uz": "askar"}]},
-  "귀엽다": {"syn": [{"w": "사랑스럽다", "uz": "yoqimtoy"}, {"w": "예쁘다", "uz": "chiroyli"}], "ant": [{"w": "밉다", "uz": "xunuk"}]},
-  "규칙": {"syn": [{"w": "규정", "uz": "qoida"}]},
+  "군인": {"syn": [{"w": "병사", "uz": "askar", "p": "noun", "def": "soldier", "ex": ["병사들이 행진해요.", "병사들은 추운 날씨에도 밤새 경계를 섰습니다.", "전쟁터에서 목숨을 잃은 병사들을 기리기 위해 매년 이곳에서 추모식이 열립니다."], "exUz": ["Askarlar saf tortib yuryapti.", "Askarlar sovuq havoda ham tun bo'yi qorovullik qilishdi.", "Jang maydonida halok bo'lgan askarlarni yod etish uchun har yili bu yerda xotira marosimi o'tkaziladi."]}]},
+  "귀엽다": {"syn": [{"w": "사랑스럽다", "uz": "yoqimtoy", "p": "adjective", "def": "lovely, adorable", "ex": ["아기가 정말 사랑스러워요.", "강아지가 꼬리를 흔드는 모습이 너무 사랑스러웠습니다.", "할머니는 손녀가 재롱을 부리는 모습을 사랑스러운 눈빛으로 한참 동안 바라보셨습니다."], "exUz": ["Chaqaloq juda yoqimtoy.", "Kuchukchaning dum likillatishi juda yoqimtoy edi.", "Buvim nevarasining erkalanishini mehrli nigoh bilan uzoq tomosha qildilar."]}, {"w": "예쁘다", "uz": "chiroyli"}], "ant": [{"w": "밉다", "uz": "xunuk"}]},
+  "규칙": {"syn": [{"w": "규정", "uz": "qoida", "p": "noun", "def": "regulation, rule", "ex": ["회사 규정을 지켜야 해요.", "도서관 규정에 따라 책은 이 주 동안 빌릴 수 있습니다.", "새로운 안전 규정이 시행되면서 모든 공사 현장에서는 보호 장비 착용이 의무화되었습니다."], "exUz": ["Kompaniya qoidasiga rioya qilish kerak.", "Kutubxona qoidasiga ko'ra kitobni ikki haftaga olish mumkin.", "Yangi xavfsizlik qoidasi kuchga kirishi bilan barcha qurilish maydonlarida himoya vositalarini taqish majburiy bo'ldi."]}]},
   "그거": {"syn": [{"w": "그것", "uz": "o'sha narsa"}], "ant": [{"w": "이거", "uz": "bu narsa"}]},
   "그것": {"syn": [{"w": "그거", "uz": "o'sha narsa"}], "ant": [{"w": "이것", "uz": "bu narsa"}]},
   "그곳": {"syn": [{"w": "거기", "uz": "u yer"}], "ant": [{"w": "이곳", "uz": "bu joy"}]}

@@ -65,15 +65,15 @@
   "자주": ["Tez-tez kelaman.", "Men tez-tez kino ko'raman.", "Men kutubxonaga tez-tez borib, kitob olib o'qiyman.", "Tez-tez shamollaydigan odamlar muntazam jismoniy mashqlar va yetarlicha dam olish orqali immunitetini mustahkamlashi kerak.", "U bilan tez-tez bog'lana olmayotgani uni qiynasa-da, ular bir-birining hayotini hurmat qilib, ma'lum masofani saqlab kelishdi.", "Tez-tez ko'risha olmasa ham, bir-birini dilida yod etib yuradiganlar chinakam do'stlar deyishga arziydi."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0042"] = {
-  "일주일": {"syn": [{"w": "한 주", "uz": "bir hafta"}]},
-  "일찍": {"ant": [{"w": "늦게", "uz": "kech"}]},
-  "일하다": {"syn": [{"w": "근무하다", "uz": "ishlamoq"}], "ant": [{"w": "쉬다", "uz": "dam olmoq"}, {"w": "놀다", "uz": "o'ynamoq"}]},
+  "일주일": {"syn": [{"w": "한 주", "uz": "bir hafta", "p": "noun", "def": "one week", "ex": ["한 주 동안 바빴어요.", "한 주에 세 번 운동을 해요.", "새로운 한 주를 시작하기 전에 일요일 저녁마다 다음 주 일정을 미리 정리해 두면 훨씬 효율적으로 일할 수 있습니다."], "exUz": ["Bir hafta davomida band edim.", "Bir haftada uch marta sport bilan shug'ullanaman.", "Yangi haftani boshlashdan oldin har yakshanba kechqurun kelasi hafta rejasini tartibga solib qo'ysangiz, ancha samarali ishlay olasiz."]}]},
+  "일찍": {"ant": [{"w": "늦게", "uz": "kech", "p": "adverb", "def": "late", "ex": ["어제 늦게 잤어요.", "길이 막혀서 회사에 늦게 도착했어요.", "밤늦게까지 스마트폰을 사용하는 습관은 수면의 질을 떨어뜨려 다음 날 업무 집중력에도 나쁜 영향을 줍니다."], "exUz": ["Kecha kech uxladim.", "Yo'l tirband bo'lgani uchun ishxonaga kech yetib keldim.", "Kechgacha smartfondan foydalanish odati uyqu sifatini pasaytirib, ertasi kungi ishdagi diqqatga ham salbiy ta'sir qiladi."]}]},
+  "일하다": {"syn": [{"w": "근무하다", "uz": "ishlamoq", "p": "verb", "def": "to work, be employed", "ex": ["저는 은행에서 근무해요.", "언니는 병원에서 간호사로 근무하고 있어요.", "그는 해외 지사에서 오 년 동안 근무하면서 쌓은 경험을 바탕으로 이번에 본사 팀장으로 승진했습니다."], "exUz": ["Men bankda ishlayman.", "Opam kasalxonada hamshira bo'lib ishlayapti.", "U chet eldagi filialda besh yil ishlab orttirgan tajribasi asosida bu safar bosh ofisda jamoa rahbari lavozimiga ko'tarildi."]}], "ant": [{"w": "쉬다", "uz": "dam olmoq"}, {"w": "놀다", "uz": "o'ynamoq"}]},
   "읽기": {"ant": [{"w": "쓰기", "uz": "yozish"}]},
   "잃다": {"syn": [{"w": "잃어버리다", "uz": "yo'qotib qo'ymoq"}], "ant": [{"w": "찾다", "uz": "topmoq"}, {"w": "얻다", "uz": "olmoq"}]},
-  "잃어버리다": {"syn": [{"w": "잃다", "uz": "yo'qotmoq"}, {"w": "분실하다", "uz": "yo'qotmoq"}], "ant": [{"w": "찾다", "uz": "topmoq"}]},
+  "잃어버리다": {"syn": [{"w": "잃다", "uz": "yo'qotmoq"}, {"w": "분실하다", "uz": "yo'qotmoq", "p": "verb", "def": "to lose (an item)", "ex": ["지갑을 분실했어요.", "여권을 분실하면 대사관에 연락하세요.", "카드를 분실했을 때에는 다른 사람이 사용하지 못하도록 즉시 카드사에 신고하여 사용을 정지해야 합니다."], "exUz": ["Hamyonimni yo'qotdim.", "Pasportingizni yo'qotsangiz, elchixonaga murojaat qiling.", "Kartani yo'qotganda boshqa birov ishlata olmasligi uchun darhol karta kompaniyasiga xabar berib, uni bloklash kerak."]}], "ant": [{"w": "찾다", "uz": "topmoq"}]},
   "입구": {"ant": [{"w": "출구", "uz": "chiqish"}]},
-  "입다": {"syn": [{"w": "착용하다", "uz": "kiymoq"}], "ant": [{"w": "벗다", "uz": "yechmoq"}]},
-  "입원하다": {"ant": [{"w": "퇴원하다", "uz": "kasalxonadan chiqmoq"}]},
+  "입다": {"syn": [{"w": "착용하다", "uz": "kiymoq", "p": "verb", "def": "to wear, put on", "ex": ["안전모를 착용하세요.", "공사장에서는 항상 안전모를 착용해야 해요.", "자전거를 탈 때 헬멧을 착용하면 사고가 나더라도 머리 부상의 위험을 크게 줄일 수 있습니다."], "exUz": ["Xavfsizlik kaskasini kiying.", "Qurilish maydonida doim xavfsizlik kaskasini kiyish kerak.", "Velosiped haydaganda dubulg'a kiysangiz, baxtsiz hodisa yuz bersa ham bosh jarohati xavfini ancha kamaytirish mumkin."]}], "ant": [{"w": "벗다", "uz": "yechmoq"}]},
+  "입원하다": {"ant": [{"w": "퇴원하다", "uz": "kasalxonadan chiqmoq", "p": "verb", "def": "to leave the hospital", "ex": ["할머니가 내일 퇴원해요.", "수술이 잘 끝나서 일주일 후에 퇴원할 수 있어요.", "의사는 환자의 상태가 많이 좋아졌지만 퇴원한 후에도 한동안 무리한 운동은 피하라고 당부했습니다."], "exUz": ["Buvim ertaga kasalxonadan chiqadi.", "Operatsiya yaxshi o'tgani uchun bir haftadan keyin kasalxonadan chiqish mumkin.", "Shifokor bemorning ahvoli ancha yaxshilanganini, lekin kasalxonadan chiqqandan keyin ham bir muddat og'ir mashqlardan saqlanishni tayinladi."]}]},
   "입학": {"ant": [{"w": "졸업", "uz": "bitirish"}]},
   "있다": {"ant": [{"w": "없다", "uz": "yo'q"}]},
   "잊다": {"syn": [{"w": "잊어버리다", "uz": "unutib qo'ymoq"}], "ant": [{"w": "기억하다", "uz": "eslamoq"}]},
@@ -81,10 +81,10 @@
   "자기": {"syn": [{"w": "자신", "uz": "o'zi"}]},
   "자다": {"syn": [{"w": "잠자다", "uz": "uxlamoq"}], "ant": [{"w": "깨다", "uz": "uyg'onmoq"}, {"w": "일어나다", "uz": "turmoq"}]},
   "자동차": {"syn": [{"w": "차", "uz": "mashina"}]},
-  "자르다": {"syn": [{"w": "썰다", "uz": "to'g'ramoq"}, {"w": "베다", "uz": "kesmoq"}]},
+  "자르다": {"syn": [{"w": "썰다", "uz": "to'g'ramoq"}, {"w": "베다", "uz": "kesmoq", "p": "verb", "def": "to cut, to slice", "ex": ["칼에 손을 베었어요.", "할아버지가 낫으로 풀을 베고 계세요.", "농부들은 가을이 되면 잘 익은 벼를 베어 들판 가득 수확의 기쁨을 나눕니다."], "exUz": ["Pichoq bilan qo'limni kesib oldim.", "Bobom o'roq bilan o't kesyaptilar.", "Dehqonlar kuz kelishi bilan yaxshi pishgan sholini kesib, dalada hosil quvonchini baham ko'radilar."]}]},
   "자리": {"syn": [{"w": "좌석", "uz": "o'rindiq"}, {"w": "장소", "uz": "joy"}]},
   "자신": {"syn": [{"w": "자기", "uz": "o'zi"}]},
-  "자연": {"ant": [{"w": "인공", "uz": "sun'iylik"}]},
-  "자유": {"ant": [{"w": "구속", "uz": "cheklov"}]},
-  "자주": {"syn": [{"w": "종종", "uz": "tez-tez"}, {"w": "흔히", "uz": "ko'pincha"}], "ant": [{"w": "가끔", "uz": "ba'zan"}, {"w": "드물게", "uz": "kamdan-kam"}]}
+  "자연": {"ant": [{"w": "인공", "uz": "sun'iylik", "p": "noun", "def": "artificiality, man-made", "ex": ["이 호수는 인공 호수예요.", "이 공원에는 인공 폭포가 있어요.", "도시 개발로 인공 시설이 늘어나면서 자연과 인공이 조화를 이루는 공간을 만드는 것이 중요한 과제가 되었습니다."], "exUz": ["Bu ko'l sun'iy ko'l.", "Bu bog'da sun'iy sharshara bor.", "Shahar rivojlanishi bilan sun'iy inshootlar ko'paygani sari tabiat va sun'iylik uyg'unlashgan makon yaratish muhim vazifaga aylandi."]}]},
+  "자유": {"ant": [{"w": "구속", "uz": "cheklov", "p": "noun", "def": "restraint, constraint", "ex": ["저는 구속을 싫어해요.", "아이들은 부모의 지나친 구속을 싫어해요.", "개인의 자유를 지나치게 구속하는 규칙은 오히려 구성원들의 창의성과 자발성을 떨어뜨릴 수 있습니다."], "exUz": ["Men cheklovni yoqtirmayman.", "Bolalar ota-onaning haddan tashqari cheklovini yoqtirmaydi.", "Shaxs erkinligini haddan tashqari cheklaydigan qoidalar, aksincha, a'zolarning ijodkorligi va tashabbuskorligini pasaytirishi mumkin."]}]},
+  "자주": {"syn": [{"w": "종종", "uz": "tez-tez"}, {"w": "흔히", "uz": "ko'pincha"}], "ant": [{"w": "가끔", "uz": "ba'zan"}, {"w": "드물게", "uz": "kamdan-kam", "p": "adverb", "def": "rarely, seldom", "ex": ["그는 드물게 웃어요.", "이 지역에는 겨울에도 눈이 드물게 내려요.", "이 병은 아주 드물게 발생하지만 한번 걸리면 치료가 어렵기 때문에 조기 발견이 무엇보다 중요합니다."], "exUz": ["U kamdan-kam kuladi.", "Bu hududda qishda ham qor kamdan-kam yog'adi.", "Bu kasallik juda kamdan-kam uchraydi, lekin bir marta yuqsa davolash qiyin bo'lgani uchun uni erta aniqlash hammadan muhimdir."]}]}
 };

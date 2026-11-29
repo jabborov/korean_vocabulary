@@ -65,15 +65,15 @@
   "복통": ["Qornim og'riyapti.", "Qorin og'rig'i tufayli kasalxonaga bordim.", "Buzilgan ovqat yedimmi, to'satdan qornim qattiq og'riy boshladi.", "Bola tun bo'yi qorni og'riyotganidan nolib chiqqani uchun ertalab erta bolalar shifokoriga olib bordim.", "Qorin og'rig'i va qusish davom etsa, suvsizlanish alomatlari paydo bo'lishi mumkin, shuning uchun zudlik bilan shifokorga murojaat qilish kerak.", "Chidab bo'lmas qorin og'rig'idan bukilib qolgan u odatda o'z tanasiga qanchalik beparvo munosabatda bo'lganidan kech pushaymon bo'ldi."]
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0090"] = {
-  "별명": {"syn": [{"w": "별칭", "uz": "laqab"}]},
+  "별명": {"syn": [{"w": "별칭", "uz": "laqab", "p": "noun", "def": "alias, nickname", "ex": ["그 가수의 별칭은 '국민 여동생'이에요.", "파리는 '빛의 도시'라는 별칭이 있어요.", "그 선수는 결정적인 순간마다 골을 넣어 '해결사'라는 별칭으로 불리게 되었습니다."], "exUz": ["U qo'shiqchining laqabi \"xalq singlisi\".", "Parijning \"Nur shahri\" degan laqabi bor.", "U futbolchi hal qiluvchi daqiqalarda gol urgani uchun \"muammo hal qiluvchi\" degan laqab bilan atala boshladi."]}]},
   "병문안": {"syn": [{"w": "문병", "uz": "bemorni yo'qlash"}]},
   "보관": {"syn": [{"w": "저장", "uz": "saqlash"}]},
-  "보관실": {"syn": [{"w": "창고", "uz": "omborxona"}]},
-  "보기": {"syn": [{"w": "예", "uz": "misol"}, {"w": "예시", "uz": "namuna"}]},
-  "보너스": {"syn": [{"w": "상여금", "uz": "mukofot puli"}]},
-  "보름달": {"ant": [{"w": "초승달", "uz": "yangi oy"}]},
-  "보물": {"syn": [{"w": "보배", "uz": "xazina"}]},
-  "보살피다": {"syn": [{"w": "돌보다", "uz": "qaramoq"}, {"w": "챙기다", "uz": "g'amxo'rlik qilmoq"}], "ant": [{"w": "방치하다", "uz": "qarovsiz qoldirmoq"}]},
+  "보관실": {"syn": [{"w": "창고", "uz": "omborxona", "p": "noun", "def": "warehouse, storehouse", "ex": ["창고에 짐이 많아요.", "안 쓰는 물건은 창고에 넣어 두세요.", "온라인 쇼핑이 급증하면서 대형 물류 창고가 도시 외곽에 잇따라 들어서고 있습니다."], "exUz": ["Omborxonada yuk ko'p.", "Ishlatilmaydigan narsalarni omborxonaga qo'yib qo'ying.", "Onlayn xaridlar keskin ko'paygani sababli shahar chekkasida yirik logistika omborxonalari ketma-ket qurilmoqda."]}]},
+  "보기": {"syn": [{"w": "예", "uz": "misol"}, {"w": "예시", "uz": "namuna", "p": "noun", "def": "example, illustration", "ex": ["예시를 보세요.", "선생님이 예시를 들어 설명해 주셨어요.", "보고서를 작성할 때는 구체적인 예시를 제시해야 주장의 설득력을 높일 수 있습니다."], "exUz": ["Namunaga qarang.", "O'qituvchi namuna keltirib tushuntirib berdi.", "Hisobot yozayotganda aniq namunalar keltirsangiz, fikringizning ishonarliligini oshirasiz."]}]},
+  "보너스": {"syn": [{"w": "상여금", "uz": "mukofot puli", "p": "noun", "def": "bonus (pay)", "ex": ["연말에 상여금을 받았어요.", "상여금으로 부모님 선물을 샀어요.", "회사는 올해 사상 최대 실적을 거두어 전 직원에게 특별 상여금을 지급하기로 했습니다."], "exUz": ["Yil oxirida mukofot puli oldim.", "Mukofot puliga ota-onamga sovg'a sotib oldim.", "Kompaniya bu yil tarixidagi eng yuqori natijaga erishgani uchun barcha xodimlarga maxsus mukofot puli berishga qaror qildi."]}]},
+  "보름달": {"ant": [{"w": "초승달", "uz": "yangi oy", "p": "noun", "def": "crescent moon, new moon", "ex": ["하늘에 초승달이 떴어요.", "초승달은 눈썹처럼 가늘어요.", "해 질 녘 서쪽 하늘에 걸린 가느다란 초승달이 고요한 저녁 풍경을 더욱 운치 있게 만들었습니다."], "exUz": ["Osmonda yangi oy chiqdi.", "Yangi oy qoshdek ingichka.", "Kun botar paytida g'arbiy osmonda osilib turgan ingichka yangi oy sokin kechki manzarani yanada jozibali qildi."]}]},
+  "보물": {"syn": [{"w": "보배", "uz": "xazina", "p": "noun", "def": "treasure, precious thing", "ex": ["아이들은 우리의 보배예요.", "이 책은 우리 집의 보배예요.", "한글은 누구나 쉽게 배울 수 있도록 만들어진 우리 민족의 소중한 보배라 할 수 있습니다."], "exUz": ["Bolalar bizning xazinamiz.", "Bu kitob uyimizning xazinasi.", "Hangul har kim oson o'rgana olishi uchun yaratilgan xalqimizning qimmatli xazinasi deyish mumkin."]}]},
+  "보살피다": {"syn": [{"w": "돌보다", "uz": "qaramoq"}, {"w": "챙기다", "uz": "g'amxo'rlik qilmoq"}], "ant": [{"w": "방치하다", "uz": "qarovsiz qoldirmoq", "p": "verb", "def": "to neglect, to leave unattended", "ex": ["쓰레기를 방치하지 마세요.", "상처를 방치하면 더 심해질 수 있어요.", "오랫동안 방치된 건물은 안전 문제를 일으킬 수 있어 철거가 결정되었습니다."], "exUz": ["Axlatni qarovsiz qoldirmang.", "Jarohatni qarovsiz qoldirsangiz, u battar bo'lishi mumkin.", "Uzoq vaqt qarovsiz qoldirilgan bino xavfsizlik muammolarini keltirib chiqarishi mumkinligi sababli buzib tashlashga qaror qilindi."]}]},
   "복": {"syn": [{"w": "행운", "uz": "omad"}], "ant": [{"w": "불행", "uz": "baxtsizlik"}]},
   "복습": {"ant": [{"w": "예습", "uz": "oldindan tayyorlanish"}]}
 };

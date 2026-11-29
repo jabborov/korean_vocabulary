@@ -69,9 +69,9 @@
   "모레": {"ant": [{"w": "그저께", "uz": "ikki kun oldin"}]},
   "모르다": {"ant": [{"w": "알다", "uz": "bilmoq"}]},
   "모양": {"syn": [{"w": "형태", "uz": "shakl"}, {"w": "모습", "uz": "ko'rinish"}]},
-  "모으다": {"syn": [{"w": "수집하다", "uz": "yig'moq"}, {"w": "거두다", "uz": "to'plamoq"}]},
-  "모이다": {"syn": [{"w": "집합하다", "uz": "yig'ilmoq"}], "ant": [{"w": "흩어지다", "uz": "tarqalmoq"}]},
-  "모임": {"syn": [{"w": "집회", "uz": "yig'ilish"}]},
+  "모으다": {"syn": [{"w": "수집하다", "uz": "yig'moq", "p": "verb", "def": "to collect, to gather", "ex": ["저는 우표를 수집해요.", "회사는 고객의 의견을 수집하기 위해 설문 조사를 했어요.", "연구팀은 정확한 결과를 얻기 위해 3년 동안 전국에서 자료를 수집하였습니다."], "exUz": ["Men marka yig'aman.", "Kompaniya mijozlarning fikrini yig'ish uchun so'rovnoma o'tkazdi.", "Tadqiqot guruhi aniq natija olish uchun uch yil davomida butun mamlakat bo'ylab ma'lumot yig'di."]}, {"w": "거두다", "uz": "to'plamoq", "p": "verb", "def": "to gather, to collect, to harvest", "ex": ["가을에 곡식을 거둬요.", "선생님이 학생들의 숙제를 거두어 가셨어요.", "마을 사람들은 어려운 이웃을 돕기 위해 성금을 거두어 복지관에 전달했습니다."], "exUz": ["Kuzda don to'playmiz.", "O'qituvchi o'quvchilarning uy vazifalarini to'plab oldi.", "Qishloq aholisi qiynalgan qo'shnilarga yordam berish uchun xayriya pulini to'plab, ijtimoiy markazga topshirdi."]}]},
+  "모이다": {"syn": [{"w": "집합하다", "uz": "yig'ilmoq", "p": "verb", "def": "to assemble, to gather", "ex": ["아침 아홉 시에 운동장에 집합해요.", "모든 학생은 출발 전에 버스 앞에 집합해야 합니다.", "훈련이 시작되자 병사들은 지휘관의 명령에 따라 신속하게 연병장에 집합하였습니다."], "exUz": ["Ertalab soat to'qqizda stadionda yig'ilamiz.", "Barcha o'quvchilar jo'nashdan oldin avtobus oldida yig'ilishlari kerak.", "Mashg'ulot boshlanishi bilan askarlar qo'mondonning buyrug'iga ko'ra tezda mashq maydoniga yig'ilishdi."]}], "ant": [{"w": "흩어지다", "uz": "tarqalmoq", "p": "verb", "def": "to scatter, to disperse", "ex": ["사람들이 흩어졌어요.", "회의가 끝나자 직원들은 각자 자리로 흩어졌어요.", "경찰이 도착하자 광장에 모여 있던 군중은 순식간에 사방으로 흩어지기 시작했습니다."], "exUz": ["Odamlar tarqalib ketdi.", "Yig'ilish tugagach, xodimlar har biri o'z joyiga tarqaldi.", "Politsiya yetib kelgach, maydonda to'plangan olomon bir zumda har tomonga tarqala boshladi."]}]},
+  "모임": {"syn": [{"w": "집회", "uz": "yig'ilish", "p": "noun", "def": "rally, assembly, meeting", "ex": ["광장에서 집회가 있어요.", "주말에 시청 앞에서 큰 집회가 열렸어요.", "시민 단체는 환경 보호를 촉구하기 위해 대규모 평화 집회를 개최하였습니다."], "exUz": ["Maydonda yig'ilish bor.", "Dam olish kuni shahar hokimligi oldida katta yig'ilish bo'lib o'tdi.", "Fuqarolik tashkiloti atrof-muhitni muhofaza qilishga chaqirish uchun keng ko'lamli tinch yig'ilish o'tkazdi."]}]},
   "목소리": {"syn": [{"w": "음성", "uz": "ovoz"}]},
   "목욕하다": {"syn": [{"w": "씻다", "uz": "yuvinmoq"}]},
   "목적": {"syn": [{"w": "목표", "uz": "maqsad"}]},
@@ -79,5 +79,5 @@
   "못하다": {"ant": [{"w": "잘하다", "uz": "yaxshi qilmoq"}]},
   "무겁다": {"ant": [{"w": "가볍다", "uz": "yengil"}]},
   "무료": {"syn": [{"w": "공짜", "uz": "tekin"}], "ant": [{"w": "유료", "uz": "pullik"}]},
-  "무섭다": {"syn": [{"w": "두렵다", "uz": "qo'rqinchli"}]}
+  "무섭다": {"syn": [{"w": "두렵다", "uz": "qo'rqinchli", "p": "adjective", "def": "afraid, fearful", "ex": ["밤에 혼자 있으면 두려워요.", "처음 비행기를 탔을 때 조금 두려웠어요.", "실패가 두려워 아무것도 시도하지 않는다면 결코 성장할 수 없을 것입니다."], "exUz": ["Kechasi yolg'iz qolsam qo'rqaman.", "Birinchi marta samolyotga chiqqanimda biroz qo'rqinchli edi.", "Agar muvaffaqiyatsizlikdan qo'rqib hech narsaga urinmasangiz, hech qachon o'sa olmaysiz."]}]}
 };

@@ -68,14 +68,14 @@
   "곱다": {"syn": [{"w": "아름답다", "uz": "go'zal"}, {"w": "예쁘다", "uz": "chiroyli"}], "ant": [{"w": "밉다", "uz": "xunuk"}]},
   "곳": {"syn": [{"w": "장소", "uz": "joy"}]},
   "공부": {"syn": [{"w": "학습", "uz": "o'qish"}]},
-  "공부하다": {"syn": [{"w": "배우다", "uz": "o'rganmoq"}, {"w": "학습하다", "uz": "o'qib o'rganmoq"}]},
+  "공부하다": {"syn": [{"w": "배우다", "uz": "o'rganmoq"}, {"w": "학습하다", "uz": "o'qib o'rganmoq", "p": "verb", "def": "to learn, to study", "ex": ["매일 한국어를 학습해요.", "이 프로그램은 아이들이 놀면서 영어를 학습할 수 있도록 만들어졌습니다.", "인공지능은 방대한 양의 데이터를 학습하여 사람처럼 판단하고 예측하는 능력을 갖추게 됩니다."], "exUz": ["Har kuni koreys tilini o'qib o'rganaman.", "Bu dastur bolalar o'ynab turib ingliz tilini o'rganishi uchun yaratilgan.", "Sun'iy intellekt ulkan hajmdagi ma'lumotlarni o'rganib, inson kabi mulohaza qilish va bashorat qilish qobiliyatiga ega bo'ladi."]}]},
   "공짜": {"syn": [{"w": "무료", "uz": "bepul"}], "ant": [{"w": "유료", "uz": "pullik"}]},
   "공책": {"syn": [{"w": "노트", "uz": "daftar"}]},
   "공휴일": {"ant": [{"w": "평일", "uz": "ish kuni"}]},
   "과거": {"syn": [{"w": "옛날", "uz": "o'tmish"}], "ant": [{"w": "미래", "uz": "kelajak"}, {"w": "현재", "uz": "hozirgi zamon"}]},
   "관계": {"syn": [{"w": "관련", "uz": "aloqa"}]},
-  "관광하다": {"syn": [{"w": "구경하다", "uz": "tomosha qilmoq"}, {"w": "여행하다", "uz": "sayohat qilmoq"}]},
+  "관광하다": {"syn": [{"w": "구경하다", "uz": "tomosha qilmoq"}, {"w": "여행하다", "uz": "sayohat qilmoq", "p": "verb", "def": "to travel", "ex": ["저는 여행하는 것을 좋아해요.", "지난여름에 친구와 함께 제주도를 여행했습니다.", "여러 나라를 여행하면서 다양한 문화를 접하다 보면 세상을 보는 시야가 훨씬 넓어집니다."], "exUz": ["Men sayohat qilishni yaxshi ko'raman.", "O'tgan yozda do'stim bilan Chejudo orolida sayohat qildim.", "Turli mamlakatlarda sayohat qilib, xilma-xil madaniyatlar bilan tanishgan sari dunyoqarash ancha kengayadi."]}]},
   "관심": {"syn": [{"w": "흥미", "uz": "qiziqish"}], "ant": [{"w": "무관심", "uz": "befarqlik"}]},
-  "광고": {"syn": [{"w": "선전", "uz": "targ'ibot"}]},
+  "광고": {"syn": [{"w": "선전", "uz": "targ'ibot", "p": "noun", "def": "publicity, promotion", "ex": ["텔레비전에서 새 상품 선전을 해요.", "그 회사는 신제품 선전에 많은 돈을 썼습니다.", "과장된 선전에 속지 않으려면 소비자 스스로 정보를 꼼꼼히 확인하는 습관을 길러야 합니다."], "exUz": ["Televizorda yangi mahsulot targ'iboti bo'lyapti.", "O'sha kompaniya yangi mahsulot targ'ibotiga ko'p pul sarfladi.", "Bo'rttirilgan targ'ibotga aldanmaslik uchun iste'molchilar ma'lumotni o'zlari sinchiklab tekshirish odatini shakllantirishlari kerak."]}]},
   "괜찮다": {"syn": [{"w": "좋다", "uz": "yaxshi"}]}
 };

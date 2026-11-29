@@ -84,7 +84,12 @@
   .rw-rel-label{ font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--accent);
     text-transform:uppercase; letter-spacing:.04em; }
   .rw-rel{ display:inline-flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; font-size:14px; }
-  .rw-rel-word{ font-family:'Noto Sans KR','Inter',sans-serif; font-size:15px; }
+  /* Each synonym / opposite opens its details (wordpopup.js); dotted underline = clickable, green = not in the word list */
+  .rw-rel-word{ background:none; border:none; padding:0; font-family:'Noto Sans KR','Inter',sans-serif; font-size:15px; color:var(--text);
+    cursor:pointer; text-decoration:underline dotted; text-decoration-color:var(--muted); text-underline-offset:4px; text-decoration-thickness:1.5px; }
+  .rw-rel-word:hover{ color:var(--accent); text-decoration-color:var(--accent); }
+  .rw-rel-word.rw-rel-extra{ color:var(--ok, #3E9B63); text-decoration-color:var(--ok, #3E9B63); }
+  .rw-rel-word.rw-rel-extra:hover{ opacity:.8; }
   .rw-missing{ font-size:14px; color:var(--muted); }
   .rw-actions{ display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;
     margin-top:18px; padding-top:14px; border-top:1px dashed var(--line); }
@@ -160,7 +165,13 @@
       const list = (f.rel && f.rel[key]) || [], box = $(id);
       box.textContent = '';
       list.forEach(r => {
-        const w = document.createElement('span'); w.className = 'rw-rel-word'; w.textContent = r.w;
+        const extra = !!(window.VocabWordPopup && VocabWordPopup.isExtra(r.w));
+        const w = document.createElement('button');
+        w.type = 'button';
+        w.className = 'rw-rel-word' + (extra ? ' rw-rel-extra' : '');
+        w.title = extra ? 'Not in the word list — click for details' : 'Click for details';
+        w.textContent = r.w;
+        w.addEventListener('click', () => window.VocabWordPopup && VocabWordPopup.open(it.w, key, r));
         box.appendChild(w);
       });
       $(id + '-row').style.display = list.length ? '' : 'none';

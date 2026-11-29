@@ -66,16 +66,16 @@
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0028"] = {
   "세수하다": {"syn": [{"w": "씻다", "uz": "yuvinmoq"}]},
-  "세우다": {"syn": [{"w": "만들다", "uz": "yasamoq"}, {"w": "설립하다", "uz": "tashkil etmoq"}, {"w": "정하다", "uz": "belgilamoq"}]},
-  "세일하다": {"syn": [{"w": "할인하다", "uz": "chegirma qilmoq"}]},
-  "센터": {"syn": [{"w": "중심", "uz": "markaz"}, {"w": "중앙", "uz": "markaz"}]},
+  "세우다": {"syn": [{"w": "만들다", "uz": "yasamoq"}, {"w": "설립하다", "uz": "tashkil etmoq", "p": "verb", "def": "to establish, to found", "ex": ["그는 회사를 설립했어요.", "할아버지가 이 학교를 설립하셨어요.", "그 재단은 가난한 학생들에게 장학금을 지원하기 위해 1990년에 설립되었습니다."], "exUz": ["U kompaniya tashkil etdi.", "Bu maktabni bobom tashkil etganlar.", "O'sha jamg'arma kambag'al talabalarga stipendiya berish maqsadida 1990-yilda tashkil etilgan."]}, {"w": "정하다", "uz": "belgilamoq"}]},
+  "세일하다": {"syn": [{"w": "할인하다", "uz": "chegirma qilmoq", "p": "verb", "def": "to give a discount", "ex": ["이 옷은 30% 할인해요.", "학생증을 보여 주시면 입장료를 할인해 드립니다.", "연말을 맞아 백화점들이 대부분의 상품을 최대 절반 가격으로 할인하는 행사를 진행하고 있습니다."], "exUz": ["Bu kiyimga 30% chegirma qilishyapti.", "Talabalik guvohnomasini ko'rsatsangiz, kirish chiptasiga chegirma qilib beramiz.", "Yil oxiri munosabati bilan univermaglar ko'pchilik mahsulotlarga yarim narxgacha chegirma qiladigan aksiya o'tkazmoqda."]}]},
+  "센터": {"syn": [{"w": "중심", "uz": "markaz"}, {"w": "중앙", "uz": "markaz", "p": "noun", "def": "center, middle", "ex": ["방 중앙에 테이블이 있어요.", "광장 중앙에는 큰 분수가 있습니다.", "도시 중앙에 위치한 이 공원은 시민들이 가장 많이 찾는 휴식 공간입니다."], "exUz": ["Xonaning markazida stol bor.", "Maydonning markazida katta favvora bor.", "Shahar markazida joylashgan bu bog' fuqarolar eng ko'p tashrif buyuradigan dam olish maskanidir."]}]},
   "소리": {"syn": [{"w": "음성", "uz": "ovoz"}]},
   "소식": {"syn": [{"w": "뉴스", "uz": "yangilik"}]},
-  "소풍": {"syn": [{"w": "피크닉", "uz": "piknik"}, {"w": "나들이", "uz": "sayr"}]},
+  "소풍": {"syn": [{"w": "피크닉", "uz": "piknik", "p": "noun", "def": "picnic", "ex": ["주말에 피크닉을 가요.", "날씨가 좋아서 한강으로 피크닉을 갔어요.", "우리는 도시락과 돗자리를 챙겨 가족과 함께 숲속으로 즐거운 피크닉을 떠났습니다."], "exUz": ["Dam olish kuni piknikka boramiz.", "Havo yaxshi bo'lgani uchun Xan daryosiga piknikka bordik.", "Biz ovqat va to'shama olib, oilamiz bilan o'rmonga quvnoq piknikka jo'nadik."]}, {"w": "나들이", "uz": "sayr"}]},
   "속": {"syn": [{"w": "안", "uz": "ich"}], "ant": [{"w": "겉", "uz": "tashqi tomon"}]},
   "손": {"ant": [{"w": "발", "uz": "oyoq"}]},
   "손가락": {"ant": [{"w": "발가락", "uz": "oyoq barmog'i"}]},
   "손님": {"syn": [{"w": "고객", "uz": "mijoz"}], "ant": [{"w": "주인", "uz": "mezbon"}]},
-  "쇼핑": {"syn": [{"w": "장보기", "uz": "xarid qilish"}]},
+  "쇼핑": {"syn": [{"w": "장보기", "uz": "xarid qilish", "p": "noun", "def": "grocery shopping", "ex": ["오늘 장보기를 했어요.", "주말마다 어머니와 함께 장보기를 해요.", "물가가 크게 오르면서 많은 주부들이 장보기 비용을 줄이기 위해 할인 행사를 꼼꼼히 확인합니다."], "exUz": ["Bugun xarid qilishga bordim.", "Har dam olish kuni onam bilan birga xarid qilaman.", "Narxlar keskin oshgani sababli ko'plab uy bekalari xarid qilish xarajatlarini kamaytirish uchun chegirmalarni sinchiklab kuzatadi."]}]},
   "수건": {"syn": [{"w": "타월", "uz": "sochiq"}]}
 };
