@@ -37,7 +37,7 @@
   .wp-tr{ font-size:15px; color:var(--accent); }
   .wp-ex-item + .wp-ex-item{ margin-top:0; }
   .wp-ex-item.new-grp{ margin-top:14px; }
-  .wp-ex{ display:inline; font-family:'Noto Sans KR','Inter',sans-serif; font-size:16px; line-height:1.7; color:var(--text); }
+  .wp-ex{ display:inline; font-family:'Noto Sans KR','Inter',sans-serif; font-size:16px; line-height:1.7; color:var(--muted); }
   .wp-ex::before{ content:"\\201C"; } .wp-ex::after{ content:"\\201D"; }
   .wp-ex-lv, .wp-ex-uz::before{ font-family:'JetBrains Mono',monospace; font-size:12px; margin-right:6px; }
   .wp-ex-lv{ color:var(--muted); }

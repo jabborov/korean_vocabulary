@@ -71,7 +71,7 @@
   .rw-exs-row{ margin-top:14px; margin-bottom:12px; }
   .rw-en{ font-size:15px; }
   .rw-uz{ font-size:15px; color:var(--accent); }
-  .rw-ex{ font-family:'Noto Sans KR','Inter',sans-serif; font-size:16.5px; line-height:1.7; color:var(--text); font-style:normal; }
+  .rw-ex{ font-family:'Noto Sans KR','Inter',sans-serif; font-size:16.5px; line-height:1.7; color:var(--muted); font-style:normal; }
   .rw-ex-uz{ font-size:14px; color:var(--text); margin-top:4px; }
   .rw-ex-item + .rw-ex-item{ margin-top:0; }
   .rw-ex-item.new-grp{ margin-top:14px; }
