@@ -143,10 +143,10 @@
   .entry-ex-item + .entry-ex-item{ margin-top: 10px; }
   /* "[A1] sentence": the level tag sits on the sentence's line, the Uzbek line goes below */
   .entry-ex-item > .entry-ex{ display:inline; }
-  .entry-ex-lv{ font-family:'JetBrains Mono',monospace; font-size: 12px; color: var(--muted); margin-right: 6px; }
+  .entry-ex-lv{ font-family:'JetBrains Mono',monospace; font-size: 12px; color: var(--text); margin-right: 6px; }
   .entry-ex-lv::before{ content: "["; } .entry-ex-lv::after{ content: "]"; }
   /* "[UZ] translation" on the next line, its label styled like the level tag */
-  .entry-ex-item > .entry-ex-uz::before{ content: "[UZ]"; font-family:'JetBrains Mono',monospace; font-size: 12px; color: var(--muted); margin-right: 6px; }
+  .entry-ex-item > .entry-ex-uz::before{ content: "[UZ]"; font-family:'JetBrains Mono',monospace; font-size: 12px; color: var(--accent); margin-right: 6px; }
   /* Synonyms / Opposites sit on the word line, next to the part-of-speech tag */
   .entry-rel{ display:flex; flex-wrap:wrap; align-items:baseline; gap: 4px 16px; font-size: 13.5px; }
   .rel-row{ display:flex; flex-wrap:wrap; align-items:baseline; gap: 4px 10px; }
@@ -177,16 +177,6 @@
 
   .no-results{ color: var(--muted); text-align:center; padding: 48px 0; font-size: 15px; }
 
-  .topic-nav{
-    display:flex; flex-wrap:wrap; gap:8px; margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--line);
-  }
-  .topic-nav a{
-    font-family:'JetBrains Mono',monospace; font-size: 13px; color: var(--muted);
-    border: 1px solid var(--line); border-radius: 6px; padding: 6px 12px;
-  }
-  .topic-nav a.active{ color: var(--accent); border-color: var(--accent); }
-  .topic-nav a:hover{ color: var(--text); border-color: var(--text); }
-
   footer{ padding: 32px 0 48px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--line); }
 
   @media (max-width: 600px){
@@ -200,7 +190,7 @@
     .level-bar .pill{ flex:1; height:32px; }
   }
   @media print{
-    nav, .search-box, .topic-nav, .theme-toggle, .level-bar, .status-group{ display:none; }
+    nav, .search-box, .theme-toggle, .level-bar, .status-group{ display:none; }
   }
 </style>
 </head>
@@ -238,8 +228,6 @@
     <div id="count" class="mono"></div>
     <div id="entries"></div>
     <div id="no-results" class="no-results" style="display:none;">No words match your search.</div>
-
-    <div class="topic-nav" id="topic-nav"></div>
   </div>
 </main>
 
@@ -381,7 +369,11 @@
 
   entriesEl.addEventListener('click', e => {
     const rw = e.target.closest('button.rel-word');
-    if(rw){ VocabWordPopup.open(rw.dataset.head, rw.dataset.kind, ((relations[rw.dataset.head] || {})[rw.dataset.kind] || [])[+rw.dataset.i]); return; }
+    if(rw){
+      const rel = relations[rw.dataset.head] || {};
+      VocabWordPopup.open(rw.dataset.head, rw.dataset.kind, (rel[rw.dataset.kind] || [])[+rw.dataset.i], rel);
+      return;
+    }
     const b = e.target.closest('.status-btn');
     if(!b) return;
     const div = b.closest('.entry');
@@ -443,16 +435,6 @@
     examplesUz = (window.VOCAB_EXAMPLES_UZ || {})[topicKey] || {};
     relations  = (window.VOCAB_RELATIONS   || {})[topicKey] || {};
     render(searchEl.value);
-  });
-
-  // Topic switcher
-  const navEl = document.getElementById('topic-nav');
-  keys.forEach(key => {
-    const a = document.createElement('a');
-    a.href = `topic.html?topic=${key}`;
-    a.textContent = `${key} · ${window.VOCAB_DATA[key].title}`;
-    if(key === topicKey) a.classList.add('active');
-    navEl.appendChild(a);
   });
 
   // Theme toggle

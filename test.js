@@ -46,6 +46,8 @@ async function load(url){
       entries.length ? [...entries].map((_, i) => String(i + 1)) : []);
     assert.strictEqual(entries[0].querySelectorAll('.status-btn').length, 3);
     assert.ok(!entries[0].querySelector('.dict-link'), 'no dictionary link');
+    assert.ok(!t.document.querySelector('.topic-nav'), 'no list of all topics on a topic page');
+    assert.strictEqual(t.document.querySelector('a.back').getAttribute('href'), 'index.html');
     assert.strictEqual(entries[0].querySelector('.entry-ex').textContent, t.VOCAB_DATA[k].words[0].ex);
     assert.ok(!/undefined/.test(t.document.getElementById('entries').textContent), 'no "undefined" on ' + k);
   }
@@ -305,35 +307,43 @@ async function load(url){
     far.click();
     await t.VocabWordPopup.pending;
     const wp = t.document.getElementById('wp'), farIt = Object.values(D).flatMap(x => x.words).find(x => x.w === '멀다');
+    const q = sel => wp.querySelector(sel), qa = sel => [...wp.querySelectorAll(sel)].map(x => x.textContent);
     assert.ok(wp.classList.contains('open') && !wp.classList.contains('wp-extra'));
-    assert.strictEqual(t.document.getElementById('wp-word').textContent, '멀다');
-    assert.match(t.document.getElementById('wp-origin').textContent, /^Opposite of 가깝다$/);
-    assert.strictEqual(t.document.getElementById('wp-def').textContent, farIt.def);
-    assert.strictEqual(t.document.getElementById('wp-tr').textContent, farIt.tr);
-    assert.deepStrictEqual([...wp.querySelectorAll('.wp-ex-lv')].map(x => x.textContent), ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+    assert.strictEqual(wp.querySelectorAll('.wp-sec').length, 1, 'a vocabulary word opens on its own');
+    assert.strictEqual(q('.wp-word').textContent, '멀다');
+    assert.strictEqual(q('.wp-origin').textContent, 'Opposite of 가깝다');
+    assert.strictEqual(q('.wp-def').textContent, farIt.def);
+    assert.strictEqual(q('.wp-tr').textContent, farIt.tr);
+    assert.deepStrictEqual(qa('.wp-ex-lv'), ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
     assert.strictEqual(wp.querySelectorAll('.wp-ex-uz').length, 6);
-    assert.match(t.document.getElementById('wp-link').getAttribute('href'), /topic=\d{4}&q=/);
+    assert.match(q('.wp-link').getAttribute('href'), /topic=\d{4}&q=/);
     t.document.dispatchEvent(new t.KeyboardEvent('keydown', { key: 'Escape' }));
     assert.ok(!wp.classList.contains('open'), 'Escape closes the popup');
-    // every related word not in the vocabulary is green and has details: p, def, A/B/C examples + Uzbek
+    // every related word not in the vocabulary is green and has details: p, def, A1–C2 examples + Uzbek
     const vocab = new Set(Object.values(D).flatMap(x => x.words.map(y => y.w)));
     for (const k of Object.keys(R)) for (const w of Object.keys(R[k])) for (const kind of ['syn', 'ant'])
       for (const x of R[k][w][kind] || []) if (!vocab.has(x.w)) {
-        assert.ok(x.p && x.def && x.ex.length === 3 && x.exUz.length === 3 && x.ex.every(Boolean) && x.exUz.every(Boolean), 'details for ' + x.w);
+        assert.ok(x.p && x.def && x.ex.length === 6 && x.exUz.length === 6 && x.ex.every(Boolean) && x.exUz.every(Boolean), 'details for ' + x.w);
       }
-    const extraBtn = t.document.querySelector('button.rel-word.rel-extra');
-    assert.ok(extraBtn, 'a green word on topic 0001');
-    const head = extraBtn.dataset.head, ex = R['0001'][head][extraBtn.dataset.kind][+extraBtn.dataset.i];
-    extraBtn.click();
+    // a green word opens one popup with ALL green synonyms/opposites of that word, the clicked one first
+    const greenOf = w => ['syn', 'ant'].flatMap(kd => (R['0001'][w][kd] || []).filter(x => !vocab.has(x.w)).map(x => ({ kd, x })));
+    const multi = [...t.document.querySelectorAll('button.rel-word.rel-extra')].find(b => greenOf(b.dataset.head).length > 1
+      && greenOf(b.dataset.head)[0].x !== R['0001'][b.dataset.head][b.dataset.kind][+b.dataset.i]);
+    assert.ok(multi, 'a word on topic 0001 with several green related words');
+    const head = multi.dataset.head, ex = R['0001'][head][multi.dataset.kind][+multi.dataset.i], greens = greenOf(head);
+    multi.click();
     assert.ok(wp.classList.contains('open') && wp.classList.contains('wp-extra'));
-    assert.strictEqual(t.document.getElementById('wp-word').textContent, ex.w);
-    assert.match(t.document.getElementById('wp-origin').textContent, new RegExp('of ' + head + '$'));
-    assert.strictEqual(t.document.getElementById('wp-def').textContent, ex.def);
-    assert.strictEqual(t.document.getElementById('wp-tr').textContent, ex.uz);
-    assert.deepStrictEqual([...wp.querySelectorAll('.wp-ex')].map(x => x.textContent), ex.ex);
-    assert.deepStrictEqual([...wp.querySelectorAll('.wp-ex-uz')].map(x => x.textContent), ex.exUz);
-    assert.deepStrictEqual([...wp.querySelectorAll('.wp-ex-lv')].map(x => x.textContent), ['A', 'B', 'C']);
-    assert.strictEqual(t.document.getElementById('wp-link').style.display, 'none');
+    assert.strictEqual(wp.querySelectorAll('.wp-sec').length, greens.length);
+    assert.deepStrictEqual(qa('.wp-word'), [ex, ...greens.map(g => g.x).filter(x => x !== ex)].map(x => x.w), 'clicked word first, then the rest');
+    assert.match(q('#wp-title').textContent, new RegExp(greens.length + ' words not in the word list · related to ' + head));
+    const sec = q('.wp-sec');
+    assert.strictEqual(sec.querySelector('.wp-origin').textContent, (multi.dataset.kind === 'syn' ? 'Synonym' : 'Opposite') + ' of ' + head);
+    assert.strictEqual(sec.querySelector('.wp-def').textContent, ex.def);
+    assert.strictEqual(sec.querySelector('.wp-tr').textContent, ex.uz);
+    assert.deepStrictEqual([...sec.querySelectorAll('.wp-ex')].map(x => x.textContent), ex.ex);
+    assert.deepStrictEqual([...sec.querySelectorAll('.wp-ex-uz')].map(x => x.textContent), ex.exUz);
+    assert.deepStrictEqual([...sec.querySelectorAll('.wp-ex-lv')].map(x => x.textContent), ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+    assert.ok(!q('.wp-link'), 'no topic link for words not in the list');
     t.document.getElementById('wp-close').click();
     assert.ok(!wp.classList.contains('open'));
     // only opposites -> one row; a noun -> no block
@@ -392,10 +402,13 @@ async function load(url){
       await h.VocabWordPopup.pending;
       const wp = h.document.getElementById('wp');
       assert.ok(wp.classList.contains('open'));
-      assert.strictEqual(h.document.getElementById('wp-word').textContent, x.w);
-      assert.strictEqual(h.document.getElementById('wp-origin').textContent, (kind === 'syn' ? 'Synonym' : 'Opposite') + ' of ' + head);
-      assert.strictEqual(wp.querySelectorAll('.wp-ex').length, x.ex ? 3 : 6);
+      const sec = wp.querySelector('.wp-sec');                 // the clicked word comes first
+      assert.strictEqual(sec.querySelector('.wp-word').textContent, x.w);
+      assert.strictEqual(sec.querySelector('.wp-origin').textContent, (kind === 'syn' ? 'Synonym' : 'Opposite') + ' of ' + head);
+      assert.strictEqual(sec.querySelectorAll('.wp-ex').length, 6);
       assert.strictEqual(wp.classList.contains('wp-extra'), !!x.ex);
+      if (x.ex) assert.strictEqual(wp.querySelectorAll('.wp-sec').length,
+        ['syn', 'ant'].reduce((n, kd) => n + (rel[kd] || []).filter(y => y.ex).length, 0), 'all green words of the card together');
       // Escape closes the popup only; the random card stays open underneath
       h.document.dispatchEvent(new h.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
       assert.ok(!wp.classList.contains('open'));

@@ -76,9 +76,9 @@
   .rw-ex-uz{ font-size:14px; color:var(--accent); margin-top:4px; }
   .rw-ex-item + .rw-ex-item{ margin-top:10px; }
   .rw-ex-item > .rw-ex{ display:inline; }
-  .rw-ex-lv{ font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--muted); margin-right:6px; }
+  .rw-ex-lv{ font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--text); margin-right:6px; }
   .rw-ex-lv::before{ content:"["; } .rw-ex-lv::after{ content:"]"; }
-  .rw-ex-item > .rw-ex-uz::before{ content:"[UZ]"; font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--muted); margin-right:6px; }
+  .rw-ex-item > .rw-ex-uz::before{ content:"[UZ]"; font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--accent); margin-right:6px; }
   .rw-ex::before{ content:"\\201C"; } .rw-ex::after{ content:"\\201D"; }
   .rw-relbox{ display:inline-flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; }
   .rw-rel-label{ font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--accent);
@@ -171,7 +171,7 @@
         w.className = 'rw-rel-word' + (extra ? ' rw-rel-extra' : '');
         w.title = extra ? 'Not in the word list — click for details' : 'Click for details';
         w.textContent = r.w;
-        w.addEventListener('click', () => window.VocabWordPopup && VocabWordPopup.open(it.w, key, r));
+        w.addEventListener('click', () => window.VocabWordPopup && VocabWordPopup.open(it.w, key, r, f.rel));
         box.appendChild(w);
       });
       $(id + '-row').style.display = list.length ? '' : 'none';

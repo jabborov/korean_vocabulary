@@ -14,7 +14,7 @@ Learn Korean vocabulary for the TOPIK I and TOPIK II exams, with English meaning
 ## Features
 - **TOPIK I / TOPIK II filter** and a **search** across both levels: Korean words, English meanings and Uzbek translations
 - **CEFR example sentences (A1–C2)** for every word, each with an **Uzbek translation**; the **A / B / C** buttons show both levels of a group (A = A1 + A2) and can be combined (A + C)
-- **Synonyms and opposites** for nouns, verbs, adjectives and adverbs (e.g. 남자 ↔ 여자, 열다 ↔ 닫다, 가깝다 ↔ 멀다, 빨리 ↔ 천천히), with Uzbek meanings; click any of them (dotted underline) for its meaning, Uzbek translation and example sentences. Words that are not in the TOPIK lists are shown in **green**, with their own A / B / C examples
+- **Synonyms and opposites** for nouns, verbs, adjectives and adverbs (e.g. 남자 ↔ 여자, 열다 ↔ 닫다, 가깝다 ↔ 멀다, 빨리 ↔ 천천히), with Uzbek meanings; click any of them (dotted underline) for its meaning, Uzbek translation and example sentences. Words that are not in the TOPIK lists are shown in **green**; clicking one shows all green words of that entry together in one popup, each with A1–C2 examples
 - **Random word** card for quick review
 - Light and dark theme
 
@@ -31,7 +31,7 @@ Learn Korean vocabulary for the TOPIK I and TOPIK II exams, with English meaning
 | `topics/NNNN.js` | One file per topic: example sentences (A1–C2), Uzbek translations, synonyms and opposites — generated, don't edit |
 | `examples.js` | Source: Korean example sentences for levels A1–C2 |
 | `examples_uz.js` | Source: Uzbek translations of the example sentences |
-| `relations.js` | Source: synonyms and opposites of nouns, verbs, adjectives and adverbs, with Uzbek meanings; words not in `data.js` also carry an English meaning and A / B / C examples with Uzbek |
+| `relations.js` | Source: synonyms and opposites of nouns, verbs, adjectives and adverbs, with Uzbek meanings; words not in `data.js` also carry an English meaning and A1–C2 examples with Uzbek |
 | `build_topics.py` | Splits the three source files into `topics/` |
 | `test.js` | jsdom tests (`node test.js`) |
 
