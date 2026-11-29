@@ -67,9 +67,15 @@
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0035"] = {
   "엘리베이터": {"syn": [{"w": "승강기", "uz": "lift"}]},
   "여기": {"syn": [{"w": "이곳", "uz": "bu yer"}], "ant": [{"w": "저기", "uz": "u yer"}, {"w": "거기", "uz": "o'sha yer"}]},
+  "여덟": {"syn": [{"w": "팔", "uz": "sakkiz"}]},
   "여동생": {"ant": [{"w": "남동생", "uz": "uka"}]},
+  "여든": {"syn": [{"w": "팔십", "uz": "sakson"}]},
+  "여러": {"syn": [{"w": "각종", "uz": "turli xil"}, {"w": "온갖", "uz": "har xil, barcha"}]},
   "여러가지": {"syn": [{"w": "각종", "uz": "turli"}, {"w": "갖가지", "uz": "har xil", "p": "noun", "def": "all kinds, various", "ex": ["시장에 갖가지 과일이 있어요.", "가게에 갖가지 색깔의 옷이 있어요.", "축제에서 갖가지 음식을 맛봤어요.", "이 공원에는 갖가지 꽃이 피어 있어서 봄에 사람들이 많이 찾아와요.", "그는 사업을 시작하면서 예상치 못한 갖가지 어려움에 부딪혔지만 끝까지 포기하지 않았습니다.", "세계화 시대에는 갖가지 정보가 무분별하게 쏟아지므로 신뢰할 수 있는 정보를 선별하는 능력이 그 어느 때보다 중요하다."], "exUz": ["Bozorda har xil mevalar bor.", "Do'konda har xil rangdagi kiyimlar bor.", "Festivalda har xil taomlarni tatib ko'rdim.", "Bu bog'da har xil gullar ochilgani uchun bahorda odamlar ko'p keladi.", "U biznesni boshlaganida kutilmagan har xil qiyinchiliklarga duch keldi, ammo oxirigacha taslim bo'lmadi.", "Globallashuv davrida har xil ma'lumotlar tartibsiz ravishda oqib kelgani uchun ishonchli ma'lumotni saralash qobiliyati har qachongidan ham muhimroq."]}]},
+  "여러분": {"syn": [{"w": "모두", "uz": "hamma"}, {"w": "다들", "uz": "hamma, hammangiz", "p": "adverb", "def": "everyone, all", "ex": ["다들 왔어요?", "다들 잘 지내요?", "다들 배고프니까 먼저 밥부터 먹자.", "회의가 끝나자 다들 피곤한 얼굴로 집에 돌아갔다.", "처음에는 다들 그 계획이 불가능하다고 했지만 결국 성공적으로 끝났다.", "다들 바쁜 일정 속에서도 이번 행사를 위해 시간을 내 주셔서 진심으로 감사드리며, 오늘 논의한 내용이 앞으로의 협력에 좋은 밑거름이 되기를 바랍니다."], "exUz": ["Hamma keldimi?", "Hammangiz yaxshimisiz?", "Hamma och, shuning uchun avval ovqat yeylik.", "Majlis tugagach, hamma charchagan holda uyga qaytdi.", "Avvaliga hamma bu reja amalga oshmaydi dedi, ammo oxir-oqibat muvaffaqiyatli yakunlandi.", "Barchangiz band jadvalingizga qaramay bu tadbir uchun vaqt ajratganingiz uchun chin dildan minnatdorman va bugun muhokama qilingan masalalar kelgusi hamkorlik uchun yaxshi poydevor bo'lishini istayman."]}]},
   "여름": {"ant": [{"w": "겨울", "uz": "qish"}]},
+  "여보세요": {"syn": [{"w": "여기요", "uz": "kechirasiz, bu yoqqa qarang (chaqiriq)", "p": "interjection", "def": "excuse me (calling someone, e.g. a waiter)", "ex": ["여기요!", "여기요, 물 좀 주세요.", "식당에서 여기요라고 부르면 직원이 온다.", "여기요, 주문한 음식이 아직 안 나왔는데 확인해 주시겠어요?", "한국 식당에서는 손을 들고 여기요라고 말하며 직원을 부르는 것이 자연스럽다.", "여기요는 본래 장소를 가리키는 말에서 비롯되었지만, 오늘날에는 낯선 사람의 주의를 끌거나 점원을 부를 때 쓰는 호칭처럼 널리 사용되고 있다."], "exUz": ["Kechirasiz!", "Kechirasiz, suv bering.", "Restoranda \"kechirasiz\" deb chaqirsangiz, xodim keladi.", "Kechirasiz, buyurtma qilgan taomim hali chiqmadi, tekshirib bera olasizmi?", "Koreya restoranlarida qo'lni ko'tarib \"kechirasiz\" deb xodimni chaqirish tabiiy hol.", "\"Kechirasiz\" ma'nosidagi bu chaqiriq aslida \"shu yer\" degan joyni ko'rsatuvchi so'zdan kelib chiqqan bo'lsa-da, bugungi kunda notanish odamning e'tiborini tortish yoki sotuvchini chaqirishda murojaat sifatida keng qo'llanilmoqda."]}, {"w": "저기", "uz": "anavi yer; kechirasiz"}]},
+  "여섯": {"syn": [{"w": "육", "uz": "olti"}]},
   "여자": {"syn": [{"w": "여성", "uz": "ayol"}], "ant": [{"w": "남자", "uz": "erkak"}]},
   "여학생": {"ant": [{"w": "남학생", "uz": "o'g'il talaba"}]},
   "역": {"syn": [{"w": "정거장", "uz": "bekat"}]},
@@ -77,5 +83,6 @@
   "연습": {"syn": [{"w": "훈련", "uz": "mashg'ulot"}]},
   "연습하다": {"syn": [{"w": "훈련하다", "uz": "mashq qilmoq", "p": "verb", "def": "to train, to drill", "ex": ["선수들이 훈련해요.", "우리 개는 매일 공원에서 훈련해요.", "그는 매일 아침 체육관에서 훈련해요.", "그 팀은 대회를 앞두고 비가 오는 날에도 쉬지 않고 훈련했어요.", "국가대표 선수들은 올림픽에서 좋은 성적을 거두기 위해 하루 여덟 시간씩 강도 높게 훈련하고 있습니다.", "재난 대응 인력은 실제 상황에서 침착하게 대처할 수 있도록 다양한 시나리오에 따라 정기적으로 훈련하여야 한다."], "exUz": ["Sportchilar mashq qilmoqda.", "Bizning itimiz har kuni bog'da mashq qiladi.", "U har kuni ertalab sport zalida mashq qiladi.", "U jamoa musobaqa oldidan yomg'irli kunlarda ham dam olmay mashq qildi.", "Terma jamoa sportchilari Olimpiadada yaxshi natija ko'rsatish uchun kuniga sakkiz soatdan jadal mashq qilmoqdalar.", "Favqulodda vaziyatlarga qarshi kurashuvchi xodimlar real vaziyatda xotirjam harakat qila olishi uchun turli ssenariylar asosida muntazam mashq qilishi lozim."]}, {"w": "익히다", "uz": "o'rganmoq"}]},
   "연예인": {"syn": [{"w": "스타", "uz": "yulduz"}]},
+  "열": {"syn": [{"w": "십", "uz": "o'n"}]},
   "열다": {"ant": [{"w": "닫다", "uz": "yopmoq"}, {"w": "잠그다", "uz": "qulflamoq"}]}
 };

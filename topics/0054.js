@@ -69,6 +69,7 @@
   "하얗다": {"syn": [{"w": "희다", "uz": "oq"}], "ant": [{"w": "까맣다", "uz": "qop-qora"}, {"w": "검다", "uz": "qora"}]},
   "하지만": {"syn": [{"w": "그러나", "uz": "lekin"}, {"w": "그렇지만", "uz": "biroq"}, {"w": "그런데", "uz": "ammo"}]},
   "학생": {"ant": [{"w": "선생님", "uz": "o'qituvchi"}]},
+  "한": {"syn": [{"w": "하나", "uz": "bir"}, {"w": "어느", "uz": "qaysidir, bir"}]},
   "한국말": {"syn": [{"w": "한국어", "uz": "koreys tili"}]},
   "한국사람": {"syn": [{"w": "한국인", "uz": "koreys", "p": "noun", "def": "Korean person", "ex": ["저는 한국인이에요.", "제 친구는 한국인이에요.", "이 회사에는 한국인 직원이 많아요.", "이 식당은 외국 음식인데도 한국인의 입맛에 맞게 만들어서 손님이 많아요.", "해외에 거주하는 한국인들은 현지 문화에 적응하면서도 고유의 전통을 지키기 위해 노력하고 있습니다.", "한국인의 정체성을 혈통이 아닌 공유된 가치와 문화에 대한 소속감으로 재정의해야 한다는 주장은 다문화 사회로의 전환 속에서 점차 설득력을 얻고 있다."], "exUz": ["Men koreysman.", "Mening do'stim koreys.", "Bu kompaniyada koreys xodimlar ko'p.", "Bu restoranning taomlari chet elniki bo'lsa ham, koreyslarning didiga moslab tayyorlangani uchun mijozlar ko'p.", "Chet elda yashovchi koreyslar mahalliy madaniyatga moslashgan holda o'z an'analarini saqlab qolishga harakat qilmoqda.", "Koreys bo'lishning mohiyatini qon-qardoshlik bilan emas, balki umumiy qadriyatlar va madaniyatga mansublik tuyg'usi bilan qayta belgilash kerak degan fikr ko'p madaniyatli jamiyatga o'tish jarayonida tobora ishonarli bo'lib bormoqda."]}]},
   "한국어": {"syn": [{"w": "한국말", "uz": "koreys tili"}]},

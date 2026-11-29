@@ -162,6 +162,7 @@
     <p>A self-study vocabulary reference organized by topic. Each topic is a single page with word, part of speech, English meaning, Uzbek translation, and an example sentence. Search instantly within any topic.</p>
     <div class="hero-actions">
       <button class="random-btn" type="button" data-random-word>↻ Random word</button>
+      <button class="random-btn" type="button" data-last-word>⚑ Last word</button>
       <div role="group" aria-label="TOPIK level" style="display:contents">
         <button class="topik-btn" type="button" data-topik="I" aria-pressed="false">TOPIK I</button>
         <button class="topik-btn" type="button" data-topik="II" aria-pressed="false">TOPIK II</button>
@@ -201,6 +202,7 @@
 <script src="wordpopup.js"></script>
 <script src="random.js"></script>
 <script src="scroll.js"></script>
+<script src="lastword.js"></script>
 <script>
   const list = document.getElementById('topic-list');
   const resultsEl = document.getElementById('search-results');

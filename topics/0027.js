@@ -68,6 +68,7 @@
   "샤워하다": {"syn": [{"w": "씻다", "uz": "yuvinmoq"}]},
   "서다": {"syn": [{"w": "멈추다", "uz": "to'xtamoq"}], "ant": [{"w": "앉다", "uz": "o'tirmoq"}]},
   "서류": {"syn": [{"w": "문서", "uz": "hujjat"}]},
+  "서른": {"syn": [{"w": "삼십", "uz": "o'ttiz (30)"}]},
   "서양": {"ant": [{"w": "동양", "uz": "Sharq"}]},
   "서점": {"syn": [{"w": "책방", "uz": "kitob do'koni"}]},
   "서쪽": {"ant": [{"w": "동쪽", "uz": "sharq tomon"}]},

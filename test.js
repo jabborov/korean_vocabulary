@@ -83,6 +83,8 @@ async function load(url){
   assert.deepStrictEqual(exOf(w.document), [X4[0], X4[1], X4[4], X4[5]]);
   assert.deepStrictEqual(lvOf(w.document), ['A1', 'A2', 'C1', 'C2']);
   assert.match(w.document.getElementById('count').textContent, /A \+ C examples/);
+  // no gap between A1 and A2 or C1 and C2, a gap before the C group
+  assert.deepStrictEqual([...w.document.querySelector('.entry').querySelectorAll('.entry-ex-item')].map(x => x.classList.contains('new-grp')), [false, false, true, false]);
   assert.deepStrictEqual(JSON.parse(store['vocab-levels']), ['A', 'C']);
   w.document.querySelector('.level-btn[data-level="C"]').click();
   w.document.querySelector('.level-btn[data-level="A"]').click(); // all off -> original
@@ -180,7 +182,7 @@ async function load(url){
   assert.deepStrictEqual([...w.document.querySelectorAll('#rw-exs .rw-ex')].map(x => x.textContent), [X[0], X[1], X[4], X[5]]);
   assert.deepStrictEqual([...w.document.querySelectorAll('#rw-exs .rw-ex-uz')].map(x => x.textContent), [U[0], U[1], U[4], U[5]]);
   assert.deepStrictEqual([...w.document.querySelectorAll('#rw-exs .rw-ex-lv')].map(x => x.textContent), ['A1', 'A2', 'C1', 'C2']);
-  assert.strictEqual(w.document.getElementById('rw-ex-label').textContent, 'Examples · A + C');
+  assert.ok(!w.document.querySelector('.rw-label') && !w.document.getElementById('rw-ex-label'), 'random card has no labels');
   // Backdrop click closes
   w.document.querySelector('.rw-backdrop').click();
   assert.ok(!w.document.querySelector('.rw-backdrop').classList.contains('open'));
@@ -288,13 +290,13 @@ async function load(url){
     assert.ok(sawI && sawII, 'saw words from both levels');
     store['vocab-levels'] = '[]'; }
 
-  // ---- Synonyms / opposites of nouns, verbs, adjectives and adverbs (relations.js) + scroll buttons (scroll.js) ----
+  // ---- Synonyms / opposites of every part of speech (relations.js) + scroll buttons (scroll.js) ----
   { const t = await load('topic.html?topic=0001'), D = t.VOCAB_DATA, R = ALL.REL;
     assert.ok(R && R['0001'], 'relations loaded');
-    // every relations entry points at a real noun, verb, adjective or adverb in that topic
+    // every relations entry points at a real word in that topic
     for (const k of Object.keys(R)) for (const w of Object.keys(R[k])) {
       const it = D[k].words.find(x => x.w === w);
-      assert.ok(it && /noun|adjective|verb/.test(it.p), 'relation for noun/verb/adjective/adverb ' + k + ' ' + w);
+      assert.ok(it, 'relation for a word of topic ' + k + ' ' + w);
     }
     const entryOf = w => [...t.document.querySelectorAll('.entry')].find(e => e.querySelector('.entry-word').textContent === w);
     const near = entryOf('가깝다'), rows = near.querySelectorAll('.rel-row');
@@ -416,6 +418,52 @@ async function load(url){
       if (x.ex) clickedExtra = true; else clickedVocab = true;
     }
     assert.ok(clickedVocab && clickedExtra, 'clicked both kinds of related word in the random card'); }
+
+  // ---- "Last word" bookmark (lastword.js): mark a word on its card, jump to it from the home page or a topic page ----
+  { delete store['vocab-last-word'];
+    let h = await load('index.html');
+    const navBtn = doc => doc.querySelector('[data-last-word]');
+    assert.ok(navBtn(h.document) && navBtn(h.document).disabled, 'home: disabled until a word is marked');
+    let t = await load('topic.html?topic=0003');
+    assert.ok(navBtn(t.document).closest('nav') && navBtn(t.document).disabled, 'topic page: button in the nav, disabled');
+    const cards = () => [...t.document.querySelectorAll('.entry')];
+    const target = cards()[5], tid = target.dataset.id;
+    target.querySelector('.last-btn').click();
+    assert.strictEqual(store['vocab-last-word'], tid);
+    assert.ok(target.classList.contains('is-last') && target.querySelector('.last-btn').classList.contains('active'));
+    assert.strictEqual(target.querySelector('.last-btn').textContent, '★ Last word');
+    assert.strictEqual(cards().filter(d => d.classList.contains('is-last')).length, 1);
+    assert.ok(!navBtn(t.document).disabled);
+    // only one word: marking another moves the label
+    cards()[2].querySelector('.last-btn').click();
+    assert.strictEqual(store['vocab-last-word'], cards()[2].dataset.id);
+    assert.deepStrictEqual(cards().filter(d => d.classList.contains('is-last')), [cards()[2]]);
+    cards()[5].querySelector('.last-btn').click();
+    // clicking it again unmarks
+    cards()[5].querySelector('.last-btn').click();
+    assert.ok(!('vocab-last-word' in store) && navBtn(t.document).disabled && !t.document.querySelector('.entry.is-last'));
+    cards()[5].querySelector('.last-btn').click();
+    // on the same topic: the nav button scrolls to the card (a search hiding it is cleared), no page change
+    t.document.getElementById('search').value = 'zzzz-no-match';
+    t.document.getElementById('search').dispatchEvent(new t.Event('input'));
+    assert.strictEqual(cards().length, 0);
+    navBtn(t.document).click();
+    const back = cards().find(d => d.dataset.id === tid);
+    assert.ok(back && back.classList.contains('flash') && t.location.search === '?topic=0003', 'scrolled to the card');
+    // survives a reload; the home page button links to topic.html?topic=NNNN#last
+    t = await load('topic.html?topic=0003');
+    assert.strictEqual(t.document.querySelector('.entry.is-last').dataset.id, tid);
+    h = await load('index.html');
+    assert.ok(!navBtn(h.document).disabled && navBtn(h.document).title.includes(tid.split('|')[1]));
+    assert.strictEqual(h.VocabGotoLast, undefined);
+    // opening topic.html?topic=NNNN#last highlights the card after loading
+    t = await load('topic.html?topic=0003#last');
+    assert.ok(t.document.querySelector('.entry.is-last').classList.contains('flash'));
+    // a saved word that no longer exists counts as none
+    store['vocab-last-word'] = '0003|없는단어';
+    h = await load('index.html');
+    assert.ok(navBtn(h.document).disabled);
+    delete store['vocab-last-word']; }
 
   // ---- Per-topic data files (topics/NNNN.js, loader.js) ----
   { const h = await load('index.html'), D = h.VOCAB_DATA;

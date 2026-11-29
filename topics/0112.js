@@ -77,5 +77,6 @@
   "예전": {"syn": [{"w": "옛날", "uz": "qadim"}, {"w": "과거", "uz": "o'tmish"}], "ant": [{"w": "요즘", "uz": "hozirgi kunlar"}]},
   "예절": {"syn": [{"w": "예의", "uz": "odob"}]},
   "예정": {"syn": [{"w": "계획", "uz": "reja"}]},
-  "예측": {"syn": [{"w": "예상", "uz": "taxmin"}]}
+  "예측": {"syn": [{"w": "예상", "uz": "taxmin"}]},
+  "옛": {"syn": [{"w": "옛날", "uz": "qadim zamon"}, {"w": "예전", "uz": "ilgari"}, {"w": "오래되다", "uz": "eski bo'lmoq"}], "ant": [{"w": "새", "uz": "yangi"}]}
 };

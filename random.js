@@ -67,16 +67,16 @@
   .rw-word{ font-family:'Space Grotesk',sans-serif; font-size:26px; font-weight:600; }
   .rw-pos{ font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--accent);
     border:1px solid var(--accent-dim); border-radius:4px; padding:2px 8px; }
-  .rw-row{ margin-bottom:12px; }
-  .rw-label{ font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--muted);
-    text-transform:uppercase; letter-spacing:.04em; margin-bottom:2px; }
+  .rw-row{ margin-bottom:8px; }
+  .rw-exs-row{ margin-top:14px; margin-bottom:12px; }
   .rw-en{ font-size:15px; }
   .rw-uz{ font-size:15px; color:var(--accent); }
   .rw-ex{ font-family:'Noto Sans KR','Inter',sans-serif; font-size:16.5px; line-height:1.7; color:var(--text); font-style:normal; }
-  .rw-ex-uz{ font-size:14px; color:var(--accent); margin-top:4px; }
-  .rw-ex-item + .rw-ex-item{ margin-top:10px; }
+  .rw-ex-uz{ font-size:14px; color:var(--text); margin-top:4px; }
+  .rw-ex-item + .rw-ex-item{ margin-top:0; }
+  .rw-ex-item.new-grp{ margin-top:14px; }
   .rw-ex-item > .rw-ex{ display:inline; }
-  .rw-ex-lv{ font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--text); margin-right:6px; }
+  .rw-ex-lv{ font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--muted); margin-right:6px; }
   .rw-ex-lv::before{ content:"["; } .rw-ex-lv::after{ content:"]"; }
   .rw-ex-item > .rw-ex-uz::before{ content:"[UZ]"; font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--accent); margin-right:6px; }
   .rw-ex::before{ content:"\\201C"; } .rw-ex::after{ content:"\\201D"; }
@@ -116,9 +116,9 @@
         <span class="rw-relbox" id="rw-syn-row"><span class="rw-rel-label">Synonyms</span><span class="rw-rel" id="rw-syn"></span></span>
         <span class="rw-relbox" id="rw-ant-row"><span class="rw-rel-label">Opposites</span><span class="rw-rel" id="rw-ant"></span></span>
       </div>
-      <div class="rw-row"><div class="rw-label">English meaning</div><div id="rw-en"></div></div>
-      <div class="rw-row"><div class="rw-label">Uzbek translation</div><div class="rw-uz" id="rw-uz"></div></div>
-      <div class="rw-row"><div class="rw-label" id="rw-ex-label">Example</div><div id="rw-exs"></div></div>
+      <div class="rw-row"><div class="rw-en" id="rw-en"></div></div>
+      <div class="rw-row"><div class="rw-uz" id="rw-uz" lang="uz"></div></div>
+      <div class="rw-row rw-exs-row"><div id="rw-exs"></div></div>
       <div class="rw-actions">
         <button class="rw-btn" type="button" id="rw-next">↻ Another random word</button>
       </div>
@@ -176,11 +176,11 @@
       });
       $(id + '-row').style.display = list.length ? '' : 'none';
     });
-    $('rw-ex-label').textContent = f.groups.length ? `Examples · ${f.groups.join(' + ')}` : 'Example';
     const exs = $('rw-exs');
     exs.textContent = '';
-    f.exs.forEach(e => {
-      const row = document.createElement('div'); row.className = 'rw-ex-item';
+    f.exs.forEach((e, i) => {
+      const row = document.createElement('div');
+      row.className = 'rw-ex-item' + (i && e.lv[0] !== f.exs[i - 1].lv[0] ? ' new-grp' : '');   // gap only before a new group
       if(e.lv){ const lv = document.createElement('span'); lv.className = 'rw-ex-lv'; lv.textContent = e.lv; row.appendChild(lv); }
       const ko = document.createElement('div'); ko.className = 'rw-ex'; ko.textContent = e.ko; row.appendChild(ko);
       if(e.uz){ const uz = document.createElement('div'); uz.className = 'rw-ex-uz'; uz.lang = 'uz'; uz.textContent = e.uz; row.appendChild(uz); }

@@ -32,17 +32,18 @@
   .wp-pos{ font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--accent); border:1px solid var(--accent-dim); border-radius:4px; padding:2px 8px; }
   .wp-origin{ font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--muted); }
   .wp-origin b{ font-family:'Noto Sans KR','Inter',sans-serif; font-weight:600; color:var(--text); font-size:13.5px; }
-  .wp-label{ font-family:'JetBrains Mono',monospace; font-size:11.5px; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; margin:10px 0 3px; }
+  .wp-def{ margin-top:8px; } .wp-exs{ margin-top:12px; }
   .wp-def{ font-size:15px; }
   .wp-tr{ font-size:15px; color:var(--accent); }
-  .wp-ex-item + .wp-ex-item{ margin-top:10px; }
+  .wp-ex-item + .wp-ex-item{ margin-top:0; }
+  .wp-ex-item.new-grp{ margin-top:14px; }
   .wp-ex{ display:inline; font-family:'Noto Sans KR','Inter',sans-serif; font-size:16px; line-height:1.7; color:var(--text); }
   .wp-ex::before{ content:"\\201C"; } .wp-ex::after{ content:"\\201D"; }
   .wp-ex-lv, .wp-ex-uz::before{ font-family:'JetBrains Mono',monospace; font-size:12px; margin-right:6px; }
-  .wp-ex-lv{ color:var(--text); }
+  .wp-ex-lv{ color:var(--muted); }
   .wp-ex-uz::before{ color:var(--accent); }
   .wp-ex-lv::before{ content:"["; } .wp-ex-lv::after{ content:"]"; }
-  .wp-ex-uz{ font-size:13.5px; color:var(--accent); margin-top:4px; }
+  .wp-ex-uz{ font-size:13.5px; color:var(--text); margin-top:4px; }
   .wp-ex-uz::before{ content:"[UZ]"; }
   .wp-link{ display:inline-block; margin-top:14px; font-family:'JetBrains Mono',monospace; font-size:12.5px; color:var(--accent); }
   .wp-link:hover{ text-decoration:underline; }
@@ -68,17 +69,18 @@
 
   let opener = null, token = 0, pending = Promise.resolve();
   const kindName = kind => kind === 'syn' ? 'Synonym' : 'Opposite';
-  const exList = list => list.filter(e => e.ko).map(e =>
-    `<div class="wp-ex-item"><span class="wp-ex-lv">${e.lv}</span><span class="wp-ex">${esc(e.ko)}</span>${e.uz ? `<div class="wp-ex-uz" lang="uz">${esc(e.uz)}</div>` : ''}</div>`).join('');
+  // A1/A2 (B1/B2, C1/C2) sit together; a gap only before a new group A / B / C
+  const exList = list => list.filter(e => e.ko).map((e, i, all) =>
+    `<div class="wp-ex-item${i && e.lv[0] !== all[i - 1].lv[0] ? ' new-grp' : ''}"><span class="wp-ex-lv">${e.lv}</span><span class="wp-ex">${esc(e.ko)}</span>${e.uz ? `<div class="wp-ex-uz" lang="uz">${esc(e.uz)}</div>` : ''}</div>`).join('');
   // Example sentences of a stored item: six levels (A1–C2); an older three-sentence item is labelled A, B, C.
   const levelsOf = n => n === 3 ? ['A', 'B', 'C'] : LEVELS;
   function section({ w, p, def, tr, head, kind, exs, link }){
     return `<div class="wp-sec">
       <div class="wp-top"><span class="wp-word">${esc(w)}</span>${p ? `<span class="wp-pos">${esc(p)}</span>` : ''}
         <span class="wp-origin">${kindName(kind)} of <b>${esc(head)}</b></span></div>
-      <div class="wp-label">English meaning</div><div class="wp-def">${esc(def || '—')}</div>
-      <div class="wp-label">Uzbek translation</div><div class="wp-tr" lang="uz">${esc(tr || '—')}</div>
-      <div class="wp-label">Examples</div><div class="wp-exs">${exs || '—'}</div>
+      <div class="wp-def">${esc(def || '—')}</div>
+      <div class="wp-tr" lang="uz">${esc(tr || '—')}</div>
+      <div class="wp-exs">${exs || '—'}</div>
       ${link ? `<a class="wp-link" href="${link.href}">${esc(link.text)}</a>` : ''}
     </div>`;
   }

@@ -66,6 +66,7 @@
 };
 (window.VOCAB_RELATIONS = window.VOCAB_RELATIONS || {})["0008"] = {
   "근처": {"syn": [{"w": "부근", "uz": "atrof", "p": "noun", "def": "vicinity, neighborhood", "ex": ["학교 부근에 서점이 있어요.", "우리 집 부근에 새 카페가 생겼어요.", "사고는 역 부근에서 일어났습니다.", "이 부근에는 대학교가 많아서 저렴한 식당과 카페가 많고 늘 학생들로 붐빕니다.", "공항 부근에는 소음 문제로 인해 주민들의 불편이 계속 제기되고 있습니다.", "원자력 발전소 부근에 거주하는 주민들의 건강 영향에 관한 장기 역학 조사는 객관적 자료에 근거한 정책 결정을 위해 반드시 선행되어야 할 과제이다."], "exUz": ["Maktab atrofida kitob do'koni bor.", "Uyimiz atrofida yangi qahvaxona ochildi.", "Hodisa bekat atrofida yuz berdi.", "Bu atrofda universitetlar ko'p bo'lgani uchun arzon oshxona va qahvaxonalar ko'p, doim talabalar bilan gavjum.", "Aeroport atrofida shovqin muammosi tufayli aholining noroziligi davom etmoqda.", "Atom elektr stansiyasi atrofida yashovchi aholining sog'lig'iga ta'siri bo'yicha uzoq muddatli epidemiologik tadqiqot ob'ektiv ma'lumotlarga asoslangan siyosiy qaror qabul qilish uchun albatta oldindan bajarilishi kerak bo'lgan vazifadir."]}, {"w": "주변", "uz": "atrof"}]},
+  "글쎄요": {"syn": [{"w": "글쎄", "uz": "bilmadim-da"}, {"w": "아마", "uz": "balki"}]},
   "금방": {"syn": [{"w": "곧", "uz": "tez orada"}, {"w": "방금", "uz": "hozirgina"}]},
   "금연": {"ant": [{"w": "흡연", "uz": "chekish"}]},
   "금주": {"ant": [{"w": "음주", "uz": "ichish"}]},
