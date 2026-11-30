@@ -15,6 +15,9 @@
       var saved = localStorage.getItem('vocab-theme');
       var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
       document.documentElement.setAttribute('data-theme', theme);
+      // ⇄ Synonyms and 文 Translate (toggles.js): both shown unless turned off.
+      if(localStorage.getItem('vocab-related') === 'off') document.documentElement.setAttribute('data-related', 'off');
+      if(localStorage.getItem('vocab-translate') === 'off') document.documentElement.setAttribute('data-translate', 'off');
     }catch(e){
       document.documentElement.setAttribute('data-theme', 'dark');
     }
@@ -32,6 +35,7 @@
     --accent-dim: #7A6435;
     --shadow: rgba(0,0,0,0.35);
     --ok: #6CC08B;
+    --star: #FFC53D;
   }
   [data-theme="light"]{
     --bg: #F7F5F0;
@@ -43,6 +47,7 @@
     --accent-dim: #E7D2AC;
     --shadow: rgba(32,29,24,0.08);
     --ok: #2F7D4F;
+    --star: #D99A00;
   }
   *{ box-sizing:border-box; margin:0; padding:0; }
   body{
@@ -82,13 +87,13 @@
     transition: background .15s ease;
   }
   .random-btn:hover{ background: var(--accent-dim); }
-  .topik-btn{
+  .topik-btn, .tool-btn{
     padding: 9px 16px; border-radius: 8px;
     border: 1px solid var(--line); background: var(--bg-alt); color: var(--muted);
     font-family:'JetBrains Mono',monospace; font-size: 13.5px; cursor: pointer;
     transition: border-color .15s ease, color .15s ease;
   }
-  .topik-btn:hover{ color: var(--text); border-color: var(--text); }
+  .topik-btn:hover, .tool-btn:hover{ color: var(--text); border-color: var(--text); }
   .topik-btn.active{ color: var(--bg); background: var(--accent); border-color: var(--accent); }
 
   .search-box{
@@ -132,6 +137,20 @@
   .topic-count{ font-family:'JetBrains Mono',monospace; font-size: 12.5px; color: var(--muted); white-space: nowrap; }
   .topic-card p{ color: var(--muted); font-size: 14.5px; margin-bottom: 12px; }
   .topic-open{ font-size: 13.5px; color: var(--accent); font-family:'JetBrains Mono',monospace; }
+  /* Completed topics: star next to the topic number; a completed card fades (the star stays clear) */
+  .topic-star{
+    align-self: center; border: none; background: none; cursor: pointer; padding: 0 2px;
+    font-size: 18px; line-height: 1; color: var(--muted); transition: color .15s ease, transform .15s ease;
+  }
+  .topic-star:hover{ color: var(--star); transform: scale(1.15); }
+  .topic-star:focus-visible{ outline: 2px solid var(--star); outline-offset: 2px; border-radius: 4px; }
+  .topic-card.done .topic-star{ color: var(--star); }
+  .topic-card.done .topic-number, .topic-card.done h2, .topic-card.done .topic-count,
+  .topic-card.done p, .topic-card.done .topic-open{ opacity: .4; transition: opacity .15s ease; }
+  .topic-card.done:hover .topic-number, .topic-card.done:hover h2, .topic-card.done:hover .topic-count,
+  .topic-card.done:hover p, .topic-card.done:hover .topic-open{ opacity: .7; }
+  .hit mark{ background: var(--accent-dim); color: inherit; border-radius: 2px; }
+  @media (prefers-reduced-motion: reduce){ .topic-star{ transition: none; } .topic-star:hover{ transform: none; } }
 
   .notes{ margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--line); }
   .notes h3{ font-size: 16px; margin-bottom: 14px; }
@@ -163,14 +182,17 @@
     <div class="hero-actions">
       <button class="random-btn" type="button" data-random-word>↻ Random word</button>
       <button class="random-btn" type="button" data-last-word>⚑ Last word</button>
+      <button class="random-btn" type="button" id="today-open" title="Words picked for today's review">★ Today</button>
       <div role="group" aria-label="TOPIK level" style="display:contents">
         <button class="topik-btn" type="button" data-topik="I" aria-pressed="false">TOPIK I</button>
         <button class="topik-btn" type="button" data-topik="II" aria-pressed="false">TOPIK II</button>
       </div>
+      <button class="tool-btn" type="button" data-toggle="related" aria-pressed="true" title="Show or hide synonyms and opposites">⇄ Synonyms</button>
+      <button class="tool-btn" type="button" data-toggle="translate" aria-pressed="true" title="Show or hide the Uzbek translation of the example sentences">文 Translate</button>
     </div>
     <div class="search-box">
       <span class="search-icon mono">/</span>
-      <input id="search" type="search" placeholder="Search words, translations or definitions..." autocomplete="off" aria-label="Search words, translations or definitions">
+      <input id="search" type="search" placeholder="Search words, translations or definitions..." autocomplete="off" aria-label="Search words, translations or definitions" title="Press / to search, Enter to open the first result, Esc to clear">
     </div>
   </div>
 </header>
@@ -187,7 +209,7 @@
     <ul>
       <li><strong>Made for studying.</strong> Search any topic's word list instantly — no page reload.</li>
       <li><strong>Grouped by topic.</strong> Topics are numbered in the order they're added, starting with 0001.</li>
-      <li><strong>Study tools.</strong> Example sentences can be switched between CEFR levels A1–C2, and each word can be marked Memorized, Weak or Need to Learn.</li>
+      <li><strong>Study tools.</strong> Example sentences can be switched between CEFR level groups A, B and C (alone or combined), and each word can be marked Memorized, Weak or Need to Learn, added to the ★ Today review list or saved as your Last word. Completed topics can be starred.</li>
       <li><strong>Works offline.</strong> Every page is self-contained and prints cleanly to PDF (Ctrl/Cmd + P).</li>
     </ul>
   </div>
@@ -203,6 +225,8 @@
 <script src="random.js"></script>
 <script src="scroll.js"></script>
 <script src="lastword.js"></script>
+<script src="today.js"></script>
+<script src="toggles.js"></script>
 <script>
   const list = document.getElementById('topic-list');
   const resultsEl = document.getElementById('search-results');
@@ -227,6 +251,29 @@
     t.words.forEach(item => index.push({ key: k, title: t.title, topik: topikOf(t), item }));
   });
 
+  // Completed topics: the ☆ next to a topic number, saved in 'vocab-done' as topic keys (["0001", …]).
+  function loadDone(){
+    try{ const v = JSON.parse(localStorage.getItem('vocab-done') || '[]'); return Array.isArray(v) ? v : []; }catch(e){ return []; }
+  }
+  function saveDone(ids){ try{ localStorage.setItem('vocab-done', JSON.stringify(ids)); }catch(e){} }
+  function setStar(card, done){
+    const b = card.querySelector('.topic-star');
+    card.classList.toggle('done', done);
+    b.textContent = done ? '★' : '☆';
+    b.setAttribute('aria-pressed', String(done));
+    b.title = done ? 'Completed — click to undo' : 'Mark this topic as completed';
+  }
+  list.addEventListener('click', e => {
+    const b = e.target.closest('.topic-star');
+    if(!b) return;
+    e.preventDefault(); e.stopPropagation();          // the star does not open the topic
+    const card = b.closest('.topic-card'), key = card.dataset.key, done = !card.classList.contains('done');
+    const ids = loadDone().filter(x => x !== key);
+    if(done) ids.push(key);
+    saveDone(ids); setStar(card, done);
+  });
+  const doneSet = new Set(loadDone());
+
   keys.forEach(key => {
     const t = window.VOCAB_DATA[key];
     const a = document.createElement('a');
@@ -237,6 +284,7 @@
     a.innerHTML = `
       <div class="topic-top">
         <div class="topic-name">
+          <button class="topic-star" type="button" aria-label="Completed: ${esc(key)} ${esc(t.title)}"></button>
           <span class="topic-number mono">${esc(key)}</span>
           <h2>${esc(t.title)}</h2>
         </div>
@@ -245,10 +293,16 @@
       <p>${esc(t.desc)}</p>
       <span class="topic-open">Open reference →</span>
     `;
+    setStar(a, doneSet.has(key));
     list.appendChild(a);
   });
 
   const MAX_HITS = 100;
+  // The matched part of a result, highlighted.
+  function mark(text, q){
+    const s = String(text || ''), i = s.toLowerCase().indexOf(q);
+    return i < 0 ? esc(s) : esc(s.slice(0, i)) + '<mark>' + esc(s.slice(i, i + q.length)) + '</mark>' + esc(s.slice(i + q.length));
+  }
   function render(){
     topikBtns.forEach(b => {
       const on = b.dataset.topik === topik;
@@ -281,10 +335,13 @@
       let rank = -1;
       if(w === q) rank = 0;
       else if(w.startsWith(q)) rank = 1;
-      else if(w.includes(q) || it.def.toLowerCase().includes(q) || (it.tr || '').toLowerCase().includes(q)) rank = 2;
+      else if(w.includes(q)) rank = 2;
+      else if((it.tr || '').toLowerCase().includes(q)) rank = 3;
+      else if(it.def.toLowerCase().includes(q)) rank = 4;
       if(rank >= 0) hits.push({ e, rank });
     });
-    hits.sort((a, b) => a.rank - b.rank);
+    // Same rank: the selected TOPIK level first.
+    hits.sort((a, b) => a.rank - b.rank || (a.e.topik !== topik) - (b.e.topik !== topik));
 
     list.style.display = 'none';
     infoEl.textContent = `${hits.length} ${hits.length === 1 ? 'match' : 'matches'} in TOPIK I + II` +
@@ -293,12 +350,12 @@
       ? hits.slice(0, MAX_HITS).map(({ e }) => `
         <a class="hit" href="topic.html?topic=${encodeURIComponent(e.key)}&q=${encodeURIComponent(e.item.w)}">
           <div class="hit-top">
-            <span class="hit-word">${esc(e.item.w)}</span>
+            <span class="hit-word">${mark(e.item.w, q)}</span>
             <span class="hit-pos">${esc(e.item.p)}</span>
             <span class="hit-topic">${esc(e.key)} · ${esc(e.title)}</span>
           </div>
-          <div class="hit-def">${esc(e.item.def)}</div>
-          ${e.item.tr ? `<div class="hit-tr">${esc(e.item.tr)}</div>` : ''}
+          <div class="hit-def">${mark(e.item.def, q)}</div>
+          ${e.item.tr ? `<div class="hit-tr">${mark(e.item.tr, q)}</div>` : ''}
         </a>`).join('')
       : `<div class="no-results">No words match your search.</div>`;
   }
@@ -309,6 +366,18 @@
     render();
   }));
   searchEl.addEventListener('input', render);
+  // Enter opens the first result, Esc clears the search.
+  searchEl.addEventListener('keydown', ev => {
+    if(ev.key === 'Escape'){ searchEl.value = ''; render(); }
+    if(ev.key === 'Enter'){ const first = resultsEl.querySelector('.hit'); if(first) window.location.href = first.href; }
+  });
+  // "/" jumps to the search box (unless typing somewhere else)
+  document.addEventListener('keydown', ev => {
+    const a = document.activeElement;
+    if(ev.key === '/' && a !== searchEl && !(a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)) && !(a && a.isContentEditable)){
+      ev.preventDefault(); searchEl.focus();
+    }
+  });
   render();
 
   // Theme toggle

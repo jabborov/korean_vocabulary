@@ -14,6 +14,9 @@
       var saved = localStorage.getItem('vocab-theme');
       var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
       document.documentElement.setAttribute('data-theme', theme);
+      // ⇄ Synonyms and 文 Translate (toggles.js): both shown unless turned off.
+      if(localStorage.getItem('vocab-related') === 'off') document.documentElement.setAttribute('data-related', 'off');
+      if(localStorage.getItem('vocab-translate') === 'off') document.documentElement.setAttribute('data-translate', 'off');
     }catch(e){
       document.documentElement.setAttribute('data-theme', 'dark');
     }
@@ -86,6 +89,7 @@
     transition: border-color .15s ease, color .15s ease; flex-shrink:0;
   }
   .random-btn:hover{ border-color: var(--accent); color: var(--accent); }
+  .random-btn.icon-btn{ width: 34px; padding: 0; font-size: 14px; }
   .theme-toggle svg{ width: 16px; height: 16px; }
   .theme-toggle .icon-sun{ display:none; }
   [data-theme="light"] .theme-toggle .icon-sun{ display:block; }
@@ -177,7 +181,10 @@
   .entry.is-weak{ border-left: 3px solid var(--weak); }
   .entry.is-learn{ border-left: 3px solid var(--accent); }
   /* "Last word" bookmark: one word, marked with the button on its card (lastword.js) */
-  .last-btn{ font-size: 12px; padding: 3px 9px; margin-left: auto; }
+  .last-btn{ font-size: 12px; padding: 3px 9px; }
+  /* "☆ Today": adds the word to today's review list on the home page (today.js) */
+  .today-btn{ font-size: 12px; padding: 3px 9px; margin-left: auto; }   /* ☆ Today and Last word sit together on the right */
+  .today-btn.active{ color: var(--accent); border-color: var(--accent); }
   .last-btn.active{ color: var(--accent); border-color: var(--accent); }
   .entry.is-last{ box-shadow: 0 0 0 1px var(--accent); }
   .entry.flash{ animation: last-flash 1.6s ease; }
@@ -199,7 +206,7 @@
     .level-bar .pill{ flex:1; height:32px; }
   }
   @media print{
-    nav, .search-box, .theme-toggle, .level-bar, .status-group, .last-btn{ display:none; }
+    nav, .search-box, .theme-toggle, .level-bar, .status-group, .last-btn, .today-btn{ display:none; }
   }
 </style>
 </head>
@@ -213,6 +220,8 @@
       <div class="level-bar" id="level-bar" role="group" aria-label="Example sentence CEFR level" title="Example sentence level"></div>
       <button class="random-btn" type="button" data-random-word title="Show a random word from all topics">↻ Random</button>
       <button class="random-btn" type="button" data-last-word>⚑ Last word</button>
+      <button class="random-btn icon-btn" type="button" data-toggle="related" aria-pressed="true" aria-label="Synonyms" title="Show or hide synonyms and opposites">⇄</button>
+      <button class="random-btn icon-btn" type="button" data-toggle="translate" aria-pressed="true" aria-label="Translate" title="Show or hide the Uzbek translation of the example sentences">文</button>
       <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light and dark mode" type="button">
         <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
         <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -251,6 +260,8 @@
 <script src="random.js"></script>
 <script src="scroll.js"></script>
 <script src="lastword.js"></script>
+<script src="today.js"></script>
+<script src="toggles.js"></script>
 <script>
   const params = new URLSearchParams(window.location.search);
   const keys = Object.keys(window.VOCAB_DATA);
@@ -385,6 +396,12 @@
       VocabWordPopup.open(rw.dataset.head, rw.dataset.kind, (rel[rw.dataset.kind] || [])[+rw.dataset.i], rel);
       return;
     }
+    const tb = e.target.closest('.today-btn');
+    if(tb){
+      VocabToday.toggle(tb.closest('.entry').dataset.id);
+      applyToday();
+      return;
+    }
     const lb = e.target.closest('.last-btn');
     if(lb){
       const id = lb.closest('.entry').dataset.id;
@@ -433,6 +450,7 @@
             <div class="status-group" role="group" aria-label="Learning status">
               ${STATUSES.map(s => `<button type="button" class="pill status-btn" data-status="${s.key}">${s.label}</button>`).join('')}
             </div>
+            <button type="button" class="pill today-btn" aria-pressed="false" title="Add to today's review list (★ Today on the home page)">☆ Today</button>
             <button type="button" class="pill last-btn" aria-pressed="false" title="Mark as the word you stopped at">Last word</button>
           </div>
         `;
@@ -441,8 +459,22 @@
       });
     }
     applyLast();
+    applyToday();
     countEl.textContent = `${filtered.length} of ${data.words.length} words` + (groups.length ? ` · ${groups.join(' + ')} examples` : '');
   }
+
+  // "☆ Today" / "★ Today" on each card (the list may also change in another tab or on the home page).
+  function applyToday(){
+    const list = VocabToday.getList();
+    entriesEl.querySelectorAll('.entry').forEach(div => {
+      const on = list.includes(div.dataset.id), b = div.querySelector('.today-btn');
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      b.textContent = on ? '★ Today' : '☆ Today';
+    });
+  }
+  window.addEventListener('storage', e => { if(e.key === 'vocab-today') applyToday(); });
+  window.addEventListener('pageshow', applyToday);
 
   // Highlight the "Last word" card and set its button's label.
   function applyLast(){

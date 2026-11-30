@@ -465,6 +465,122 @@ async function load(url){
     assert.ok(navBtn(h.document).disabled);
     delete store['vocab-last-word']; }
 
+  // ---- Features adapted from english_vocabulary: Today list, completed topics, ⇄ / 文 toggles, search keys ----
+  // ☆ Today on a word card -> ★ Today list on the home page (today.js)
+  { delete store['vocab-today']; store['vocab-levels'] = '["A"]';
+    let t = await load('topic.html?topic=0001');
+    const card = t.document.querySelectorAll('.entry')[0], id = card.dataset.id, tb = card.querySelector('.today-btn');
+    assert.strictEqual(tb.textContent, '☆ Today');
+    tb.click();
+    assert.deepStrictEqual(JSON.parse(store['vocab-today']), [id]);
+    assert.ok(tb.classList.contains('active') && tb.textContent === '★ Today');
+    t.document.querySelectorAll('.entry')[1].querySelector('.today-btn').click();
+    t.document.querySelectorAll('.entry')[1].querySelector('.today-btn').click();   // click again removes
+    assert.deepStrictEqual(JSON.parse(store['vocab-today']), [id]);
+    t = await load('topic.html?topic=0001');                                         // remembered
+    assert.strictEqual(t.document.querySelector('.entry .today-btn').textContent, '★ Today');
+    let h = await load('index.html');
+    const open = h.document.getElementById('today-open');
+    assert.strictEqual(open.querySelector('.today-count').textContent, '(1)');
+    open.click();
+    await h.VocabToday.pending;
+    const td = h.document.querySelector('.td-backdrop'), item = td.querySelector('.td-item');
+    assert.ok(td.classList.contains('open') && td.querySelectorAll('.td-item').length === 1);
+    const w0 = h.VOCAB_DATA['0001'].words[0];
+    assert.strictEqual(item.querySelector('.td-word').textContent, w0.w);
+    assert.strictEqual(item.querySelector('.td-uz').textContent, w0.tr);
+    // level groups shared with the topic pages: A -> A1, A2 with Uzbek
+    assert.deepStrictEqual([...item.querySelectorAll('.td-ex-lv')].map(x => x.textContent), ['A1', 'A2']);
+    assert.deepStrictEqual([...item.querySelectorAll('.td-ex')].map(x => x.textContent), h.VOCAB_EXAMPLES['0001'][w0.w].slice(0, 2));
+    assert.strictEqual(item.querySelectorAll('.td-ex-uz').length, 2);
+    td.querySelector('.td-lv[data-level="C"]').click();
+    assert.deepStrictEqual(JSON.parse(store['vocab-levels']), ['A', 'C']);
+    assert.deepStrictEqual([...td.querySelectorAll('.td-item .td-ex-lv')].map(x => x.textContent), ['A1', 'A2', 'C1', 'C2']);
+    // synonyms open the word popup on top; Escape closes only the popup
+    const rel = td.querySelector('.td-rel-word');
+    assert.ok(rel, 'synonyms shown for ' + w0.w);
+    rel.click();
+    await h.VocabWordPopup.pending;
+    assert.ok(h.document.getElementById('wp').classList.contains('open'));
+    h.document.dispatchEvent(new h.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+    assert.ok(!h.document.getElementById('wp').classList.contains('open') && td.classList.contains('open'));
+    // learning status is shared with the topic pages
+    td.querySelector('.td-st[data-status="weak"]').click();
+    assert.strictEqual(JSON.parse(store['vocab-status'])[id], 'weak');
+    // Copy URL shows a link that opens the same list
+    td.querySelector('#td-copy').click();
+    assert.ok(!td.querySelector('#td-share').hidden);
+    const url = td.querySelector('#td-url').value;
+    assert.ok(url.endsWith('index.html?today=' + encodeURIComponent(id)), url);
+    // Remove / Clear
+    td.querySelector('.td-remove').click();
+    assert.deepStrictEqual(JSON.parse(store['vocab-today']), []);
+    assert.ok(td.querySelector('.td-empty') && td.querySelector('#td-clear').disabled);
+    assert.strictEqual(open.querySelector('.today-count').textContent, '');
+    // a shared link fills an empty list and opens it; the ?today= part is removed from the address
+    h = await load('index.html?today=' + encodeURIComponent(id) + '~' + encodeURIComponent('0002|' + h.VOCAB_DATA['0002'].words[0].w) + '~bad');
+    assert.deepStrictEqual(JSON.parse(store['vocab-today']), [id, '0002|' + h.VOCAB_DATA['0002'].words[0].w]);
+    assert.ok(h.document.querySelector('.td-backdrop').classList.contains('open'));
+    assert.ok(!/today=/.test(h.location.href));
+    h.confirm = () => true;
+    h.document.getElementById('td-clear').click();
+    assert.deepStrictEqual(JSON.parse(store['vocab-today']), []);
+    delete store['vocab-status']; store['vocab-levels'] = '[]'; }
+
+  // ☆ Completed topics on the home page
+  { delete store['vocab-done'];
+    let h = await load('index.html');
+    const cardOf = doc => doc.querySelector('.topic-card[data-key="0003"]');
+    const star = cardOf(h.document).querySelector('.topic-star');
+    assert.strictEqual(star.textContent, '☆');
+    star.click();
+    assert.ok(cardOf(h.document).classList.contains('done') && star.textContent === '★');
+    assert.deepStrictEqual(JSON.parse(store['vocab-done']), ['0003']);
+    h = await load('index.html');
+    assert.ok(cardOf(h.document).classList.contains('done'), 'remembered');
+    cardOf(h.document).querySelector('.topic-star').click();
+    assert.deepStrictEqual(JSON.parse(store['vocab-done']), []);
+    store['vocab-done'] = '{bad';
+    h = await load('index.html');
+    assert.strictEqual(h.document.querySelectorAll('.topic-card.done').length, 0);
+    delete store['vocab-done']; }
+
+  // ⇄ Synonyms and 文 Translate: on by default, remembered, applied before the first paint
+  { delete store['vocab-related']; delete store['vocab-translate'];
+    let t = await load('topic.html?topic=0001');
+    const root = t.document.documentElement, btn = n => t.document.querySelector(`nav [data-toggle="${n}"]`);
+    assert.ok(!root.hasAttribute('data-related') && !root.hasAttribute('data-translate'));
+    assert.strictEqual(btn('related').getAttribute('aria-pressed'), 'true');
+    btn('related').click();
+    assert.strictEqual(root.getAttribute('data-related'), 'off');
+    assert.strictEqual(store['vocab-related'], 'off');
+    assert.strictEqual(btn('related').getAttribute('aria-pressed'), 'false');
+    assert.strictEqual(t.getComputedStyle(t.document.querySelector('.entry-rel')).display, 'none');
+    btn('translate').click();
+    assert.strictEqual(store['vocab-translate'], 'off');
+    let h = await load('index.html');
+    assert.strictEqual(h.document.documentElement.getAttribute('data-related'), 'off');
+    assert.strictEqual(h.document.documentElement.getAttribute('data-translate'), 'off');
+    assert.strictEqual(h.document.querySelector('[data-toggle="translate"]').getAttribute('aria-pressed'), 'false');
+    h.document.querySelector('[data-toggle="related"]').click();
+    h.document.querySelector('[data-toggle="translate"]').click();
+    assert.ok(store['vocab-related'] === 'on' && store['vocab-translate'] === 'on');
+    t = await load('topic.html?topic=0001');
+    assert.ok(!t.document.documentElement.hasAttribute('data-related') && !t.document.documentElement.hasAttribute('data-translate'));
+    delete store['vocab-related']; delete store['vocab-translate']; }
+
+  // Home search: "/" focuses, the match is highlighted, the selected level comes first, Esc clears
+  { const h = await load('index.html'), s = h.document.getElementById('search');
+    h.document.body.dispatchEvent(new h.KeyboardEvent('keydown', { key: '/', bubbles: true }));
+    assert.strictEqual(h.document.activeElement, s);
+    s.value = '가게'; s.dispatchEvent(new h.Event('input'));
+    const first = h.document.querySelector('#search-results .hit');
+    assert.strictEqual(first.querySelector('.hit-word mark').textContent, '가게');
+    assert.strictEqual(first.querySelector('.hit-word').textContent, '가게', 'exact match first');
+    s.dispatchEvent(new h.KeyboardEvent('keydown', { key: 'Escape' }));
+    assert.strictEqual(s.value, '');
+    assert.strictEqual(h.document.querySelectorAll('#search-results .hit').length, 0); }
+
   // ---- Per-topic data files (topics/NNNN.js, loader.js) ----
   { const h = await load('index.html'), D = h.VOCAB_DATA;
     // one file per topic, each with six example levels and Uzbek translations for every word
