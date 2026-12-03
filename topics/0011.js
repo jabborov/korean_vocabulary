@@ -84,3 +84,6 @@
   "놀다": {"ant": [{"w": "일하다", "uz": "ishlamoq"}]},
   "높다": {"ant": [{"w": "낮다", "uz": "past"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0011"] = {
+
+};

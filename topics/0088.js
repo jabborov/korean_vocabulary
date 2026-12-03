@@ -79,3 +79,6 @@
   "배터리": {"syn": [{"w": "전지", "uz": "batareya", "p": "noun", "def": "battery, cell", "ex": ["리모컨 전지를 바꿨어요.", "장난감에 전지를 넣었어요.", "시계 전지가 다 돼서 멈췄어요.", "추운 날씨에는 전지가 빨리 닳기 때문에 겨울에 캠핑을 갈 때는 여분을 꼭 챙겨야 해요.", "다 쓴 전지는 환경 오염을 일으킬 수 있으므로 반드시 전용 수거함에 버려야 합니다.", "차세대 전지 기술의 핵심은 에너지 밀도를 높이면서도 화재 위험을 줄이는 데 있으며, 이를 위해 고체 전해질 연구가 활발히 진행되고 있다."], "exUz": ["Pult batareyasini almashtirdim.", "O'yinchoqqa batareya soldim.", "Soat batareyasi tugab, to'xtab qoldi.", "Sovuq havoda batareya tez tugagani uchun qishda kempingga borganda zaxira batareyani albatta olish kerak.", "Ishlatilgan batareyalar atrof-muhitni ifloslantirishi mumkin, shuning uchun ularni albatta maxsus yig'ish qutisiga tashlash kerak.", "Kelajak avlod batareya texnologiyasining asosiy maqsadi energiya zichligini oshirish bilan birga yong'in xavfini kamaytirishdir, va buning uchun qattiq elektrolit bo'yicha tadqiqotlar faol olib borilmoqda."]}]},
   "뱉다": {"ant": [{"w": "삼키다", "uz": "yutmoq"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0088"] = {
+
+};

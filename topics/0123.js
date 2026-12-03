@@ -82,3 +82,6 @@
   "저축": {"syn": [{"w": "저금", "uz": "jamg'arma"}], "ant": [{"w": "소비", "uz": "iste'mol"}]},
   "적극적": {"ant": [{"w": "소극적", "uz": "sust"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0123"] = {
+
+};

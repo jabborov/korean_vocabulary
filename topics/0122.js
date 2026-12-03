@@ -82,3 +82,6 @@
   "장남": {"syn": [{"w": "맏아들", "uz": "to'ng'ich o'g'il"}], "ant": [{"w": "장녀", "uz": "to'ng'ich qiz"}]},
   "장녀": {"syn": [{"w": "맏딸", "uz": "to'ng'ich qiz"}], "ant": [{"w": "장남", "uz": "to'ng'ich o'g'il"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0122"] = {
+
+};

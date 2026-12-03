@@ -86,3 +86,6 @@
   "오래간만입니다": {"syn": [{"w": "오랜만입니다", "uz": "ko'rishmaganimizga ancha bo'ldi", "p": "expression", "def": "long time no see", "ex": ["정말 오랜만입니다.", "선생님, 오랜만입니다. 잘 지내셨어요?", "이렇게 다 같이 모인 것은 정말 오랜만입니다.", "고향에 돌아온 것은 십 년 만이라 정말 오랜만입니다.", "오랜만입니다, 그동안 연락을 자주 드리지 못해서 죄송한 마음뿐입니다.", "여러분, 정말 오랜만입니다. 그동안 각자의 자리에서 최선을 다해 오신 여러분을 이렇게 다시 뵙게 되어 감회가 새롭습니다."], "exUz": ["Ko'rishmaganimizga juda ko'p bo'ldi.", "Ustoz, ko'rishmaganimizga ancha bo'ldi. Yaxshi yurdingizmi?", "Hammamiz shunday birga to'planganimizga juda ko'p bo'ldi.", "Ona yurtga o'n yildan keyin qaytdim, shuning uchun juda uzoq vaqt bo'ldi.", "Ko'rishmaganimizga ancha bo'ldi, shu vaqt ichida tez-tez bog'lana olmaganim uchun uzr so'rayman.", "Hurmatli hozirlar, ko'rishmaganimizga juda ko'p bo'ldi. Shu vaqt davomida o'z o'rningizda bor kuchingizni bergan sizlarni yana ko'rib turganimdan qalbim to'lqinlanmoqda."]}]},
   "오랜만": {"syn": [{"w": "오래간만", "uz": "uzoq vaqtdan keyin"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0036"] = {
+
+};

@@ -91,3 +91,6 @@
   "입시": {"syn": [{"w": "입학시험", "uz": "kirish imtihoni"}]},
   "입장": {"ant": [{"w": "퇴장", "uz": "chiqish", "p": "noun", "def": "exit, leaving", "ex": ["선수들이 퇴장했어요.", "회의가 끝나고 사람들이 퇴장했어요.", "공연이 끝나고 관객들이 퇴장하기 시작했어요.", "공연 중에 휴대폰이 계속 울려서 그 관객은 직원의 안내를 받아 퇴장해야 했어요.", "심판은 반칙을 반복한 선수에게 레드카드를 주며 퇴장을 명령했습니다.", "국회 표결 과정에서 일부 의원들이 항의의 뜻으로 집단 퇴장한 것은 의회 민주주의의 운영 방식을 둘러싼 논란을 불러일으켰다."], "exUz": ["Sportchilar chiqib ketishdi.", "Yig'ilish tugagach, odamlar zaldan chiqishdi.", "Spektakl tugagach, tomoshabinlar chiqa boshladi.", "Spektakl paytida telefoni tinmay jiringlagani uchun o'sha tomoshabin xodim ko'rsatmasi bilan zaldan chiqishiga to'g'ri keldi.", "Hakam qoidani qayta-qayta buzgan o'yinchiga qizil kartochka ko'rsatib, maydondan chiqishni buyurdi.", "Parlamentdagi ovoz berish jarayonida ba'zi deputatlarning norozilik belgisi sifatida ommaviy ravishda zaldan chiqib ketishi parlament demokratiyasining ishlash usuli atrofida bahs-munozaraga sabab bo'ldi."]}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0120"] = {
+
+};

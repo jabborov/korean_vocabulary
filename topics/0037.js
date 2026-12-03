@@ -83,3 +83,6 @@
   "외국인": {"ant": [{"w": "내국인", "uz": "mahalliy fuqaro", "p": "noun", "def": "national, citizen (not foreigner)", "ex": ["이 식당 손님은 대부분 내국인이에요.", "이 공원에는 내국인이 많이 와요.", "이 행사는 내국인과 외국인 모두 참여할 수 있어요.", "외국인 관광객이 줄었지만 내국인 관광객이 늘어서 상인들은 크게 걱정하지 않아요.", "최근 외국인 관광객뿐만 아니라 내국인 관광객도 크게 늘어 지역 경제가 활기를 되찾고 있습니다.", "정부는 내국인과 외국인 근로자 사이의 임금 격차를 해소하기 위해 동일 노동에 대한 동일 임금 원칙을 엄격히 적용하겠다고 밝혔다."], "exUz": ["Bu oshxonaning mijozlari asosan mahalliy fuqarolar.", "Bu bog'ga mahalliy fuqarolar ko'p keladi.", "Bu tadbirda mahalliy fuqarolar ham, chet elliklar ham qatnashishi mumkin.", "Chet ellik sayyohlar kamaygan bo'lsa ham, mahalliy sayyohlar ko'paygani uchun savdogarlar unchalik xavotir olmayapti.", "Yaqinda nafaqat chet ellik sayyohlar, balki mahalliy sayyohlar soni ham ancha oshib, mintaqa iqtisodiyoti jonlanmoqda.", "Hukumat mahalliy fuqarolar va chet ellik ishchilar o'rtasidagi ish haqi farqini bartaraf etish maqsadida teng mehnat uchun teng haq to'lash tamoyilini qat'iy qo'llashini ma'lum qildi."]}]},
   "외롭다": {"syn": [{"w": "쓸쓸하다", "uz": "g'arib"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0037"] = {
+
+};

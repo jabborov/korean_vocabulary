@@ -87,3 +87,6 @@
   "이쪽": {"ant": [{"w": "저쪽", "uz": "u tomon"}]},
   "이해": {"ant": [{"w": "오해", "uz": "noto'g'ri tushunish"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0040"] = {
+
+};

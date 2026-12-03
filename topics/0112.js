@@ -80,3 +80,6 @@
   "예측": {"syn": [{"w": "예상", "uz": "taxmin"}]},
   "옛": {"syn": [{"w": "옛날", "uz": "qadim zamon"}, {"w": "예전", "uz": "ilgari"}, {"w": "오래되다", "uz": "eski bo'lmoq"}], "ant": [{"w": "새", "uz": "yangi"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0112"] = {
+
+};

@@ -89,3 +89,6 @@
   "종류": {"syn": [{"w": "유형", "uz": "tur", "p": "noun", "def": "type, category", "ex": ["이 문제는 어떤 유형이에요?", "저는 이런 유형의 영화를 좋아해요.", "시험에 나오는 문제 유형을 미리 알아 두세요.", "성격 유형 검사를 해 보니까 저는 혼자 있는 걸 좋아하는 사람이래요.", "고객의 소비 유형을 분석하면 각 고객에게 맞는 상품을 추천할 수 있어 매출을 높이는 데 도움이 됩니다.", "범죄의 유형이 온라인 공간으로 급속히 확장됨에 따라 기존의 수사 기법과 법률 체계로는 대응하기 어려운 사례가 늘고 있다."], "exUz": ["Bu savol qaysi turga kiradi?", "Men shu turdagi filmlarni yaxshi ko'raman.", "Imtihonda keladigan savol turlarini oldindan bilib oling.", "Xarakter turi testini topshirib ko'rsam, men yolg'iz qolishni yaxshi ko'radigan odam ekanman.", "Mijozlarning iste'mol turini tahlil qilsangiz, har bir mijozga mos mahsulotni tavsiya qila olasiz va bu savdoni oshirishga yordam beradi.", "Jinoyat turlari onlayn makonga tez kengayib borayotgani sababli mavjud tergov usullari va huquqiy tizim bilan javob berish qiyin bo'lgan holatlar ko'paymoqda."]}, {"w": "가지", "uz": "xil"}]},
   "종업원": {"syn": [{"w": "직원", "uz": "xodim"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0045"] = {
+
+};

@@ -82,3 +82,6 @@
   "콘서트": {"syn": [{"w": "음악회", "uz": "konsert"}]},
   "콘센트": {"ant": [{"w": "플러그", "uz": "vilka"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0135"] = {
+
+};

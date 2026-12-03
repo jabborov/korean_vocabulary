@@ -86,3 +86,6 @@
   "다시": {"syn": [{"w": "또", "uz": "yana"}, {"w": "재차", "uz": "qayta", "p": "adverb", "def": "again, a second time", "ex": ["재차 물어봤어요.", "선생님이 숙제를 재차 설명해 주셨어요.", "그는 같은 질문을 재차 확인했습니다.", "그는 서류에 실수가 없는지 재차 확인했지만 제출한 뒤에 오타를 발견하고 크게 실망했습니다.", "회사는 고객들에게 불편을 끼친 점에 대해 재차 사과하며 재발 방지를 약속했습니다.", "위원회는 해당 사안에 대한 정부의 해명이 불충분하다고 판단하여 관련 자료의 제출을 재차 요구하였으며, 기한 내에 응하지 않을 경우 청문회를 개최하겠다고 밝혔다."], "exUz": ["Qayta so'rab ko'rdim.", "O'qituvchi uy vazifasini qayta tushuntirib berdilar.", "U o'sha savolni qayta tekshirdi.", "U hujjatda xato yo'qligini qayta tekshirdi, lekin topshirgandan keyin xatoni topib, qattiq hafsalasi pir bo'ldi.", "Kompaniya mijozlarga noqulaylik tug'dirgani uchun qayta kechirim so'rab, bu holat takrorlanmasligiga va'da berdi.", "Komissiya ushbu masala bo'yicha hukumatning izohini yetarli emas deb topib, tegishli materiallarni taqdim etishni qayta talab qildi va belgilangan muddatda javob berilmasa, eshituv o'tkazishini ma'lum qildi."]}]},
   "다음": {"ant": [{"w": "이전", "uz": "oldingi"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0012"] = {
+
+};

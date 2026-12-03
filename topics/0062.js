@@ -85,3 +85,6 @@
   "곱슬머리": {"ant": [{"w": "생머리", "uz": "to'g'ri soch"}]},
   "곳곳": {"syn": [{"w": "여기저기", "uz": "har yer"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0062"] = {
+
+};

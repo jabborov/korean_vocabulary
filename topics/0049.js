@@ -85,3 +85,6 @@
   "축하합니다": {"syn": [{"w": "축하드립니다", "uz": "tabriklayman (juda hurmat bilan)", "p": "expression", "def": "congratulations (very polite)", "ex": ["생일 축하드립니다!", "결혼을 축하드립니다.", "승진하신 것을 진심으로 축하드립니다.", "새해를 맞아 가족 모두의 건강과 행복을 축하드립니다.", "어려운 시험에 합격하신 것을 진심으로 축하드리며 앞으로의 성공을 기원합니다.", "귀사의 창립 오십 주년을 맞이하여 그동안의 노고에 깊은 경의를 표하며 앞날의 번영을 진심으로 축하드립니다."], "exUz": ["Tug'ilgan kuningiz bilan tabriklayman!", "To'yingiz bilan tabriklayman.", "Lavozimingiz oshgani bilan chin dildan tabriklayman.", "Yangi yil munosabati bilan butun oilangizni sog'liq va baxt tilab tabriklayman.", "Qiyin imtihondan o'tganingiz bilan chin dildan tabriklayman va kelajakda muvaffaqiyat tilayman.", "Kompaniyangizning ellik yilligi munosabati bilan shu yillardagi mehnatingizga chuqur hurmat bildiraman va kelajakdagi ravnaqingiz bilan chin dildan tabriklayman."]}]},
   "출구": {"ant": [{"w": "입구", "uz": "kirish"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0049"] = {
+
+};

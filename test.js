@@ -581,6 +581,45 @@ async function load(url){
     assert.strictEqual(s.value, '');
     assert.strictEqual(h.document.querySelectorAll('#search-results .hit').length, 0); }
 
+  // ---- Words not in the TOPIK lists, underlined in the example sentences (topic 0001: unlisted.js) ----
+  { store['vocab-levels'] = '["A","B","C"]';
+    let t = await load('topic.html?topic=0001');
+    const U = t.VOCAB_UNLISTED['0001'], D = t.VOCAB_DATA, X = t.VOCAB_EXAMPLES['0001'];
+    const vocab = new Set(Object.values(D).flatMap(x => x.words.map(y => y.w)));
+    // every base has details and is really missing from the lists
+    for (const [b, u] of Object.entries(U.words))
+      assert.ok(!vocab.has(b) && u.p && /^[ABC][12]$/.test(u.lv) && u.def && u.uz && u.ex.length === 6 && u.exUz.length === 6 && u.ex.every(Boolean) && u.exUz.every(Boolean), 'details for ' + b);
+    // every marked word is underlined, and the sentences read the same as before
+    const marked = Object.values(U.marks).flat(2);
+    assert.ok(marked.length > 0 && marked.every(([sf, b]) => U.words[b]));
+    assert.strictEqual(t.document.querySelectorAll('.entry .unl-word').length, marked.length);
+    const e0 = t.document.querySelector('.entry'), w0 = D['0001'].words[0].w;
+    assert.deepStrictEqual([...e0.querySelectorAll('.entry-ex')].map(x => x.textContent), X[w0]);
+    // clicking one opens "Not in the Word List" with its details
+    const u0 = t.document.querySelector('.entry .unl-word'), base = u0.dataset.base, info = U.words[base];
+    u0.click();
+    const wp = t.document.getElementById('wp'), q = sel => wp.querySelector(sel), qa = sel => [...wp.querySelectorAll(sel)].map(x => x.textContent);
+    assert.ok(wp.classList.contains('open'));
+    assert.strictEqual(q('#wp-title').textContent, 'Not in the Word List');
+    assert.strictEqual(q('.wp-word').textContent, base);
+    assert.strictEqual(q('.wp-pos').textContent, info.p);
+    assert.strictEqual(q('.wp-lv').textContent, 'CEFR ' + info.lv);
+    assert.strictEqual(q('.wp-def').textContent, info.def);
+    assert.strictEqual(q('.wp-tr').textContent, info.uz);
+    assert.deepStrictEqual(qa('.wp-ex-lv'), ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+    assert.deepStrictEqual(qa('.wp-ex'), info.ex);
+    assert.deepStrictEqual(qa('.wp-ex-uz'), info.exUz);
+    if ((info.syn || []).length) assert.ok(qa('.wp-rel-label').includes('Synonyms'));
+    t.document.dispatchEvent(new t.KeyboardEvent('keydown', { key: 'Escape' }));
+    assert.ok(!wp.classList.contains('open'));
+    // with no level group the original sentence (= B1) is underlined too
+    store['vocab-levels'] = '[]';
+    t = await load('topic.html?topic=0001');
+    D['0001'].words.forEach((it, i) => assert.strictEqual(t.document.querySelectorAll('.entry')[i].querySelectorAll('.unl-word').length, U.marks[it.w][2].length, it.w));
+    // other topics: nothing underlined yet
+    t = await load('topic.html?topic=0002');
+    assert.strictEqual(t.document.querySelectorAll('.unl-word').length, 0); }
+
   // ---- Per-topic data files (topics/NNNN.js, loader.js) ----
   { const h = await load('index.html'), D = h.VOCAB_DATA;
     // one file per topic, each with six example levels and Uzbek translations for every word

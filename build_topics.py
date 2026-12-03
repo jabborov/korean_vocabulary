@@ -4,6 +4,7 @@ Source files (edit these, then run `python3 build_topics.py`):
   examples.js     Korean example sentences, topic -> word -> [A1, A2, B1, B2, C1, C2]
   examples_uz.js  Uzbek translations of those sentences, same shape
   relations.js    synonyms / opposites, topic -> word -> {syn: [...], ant: [...]}
+  unlisted.js     words of the example sentences that are not in the TOPIK lists, topic -> {marks, words}
 
 Each topics/NNNN.js holds only that topic's part of all three, so a topic page
 (and the random-word card) loads ~40 KB instead of ~5 MB. The pages load them with loader.js.
@@ -16,7 +17,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, 'topics')
 SOURCES = [('VOCAB_EXAMPLES', 'examples.js'),
            ('VOCAB_EXAMPLES_UZ', 'examples_uz.js'),
-           ('VOCAB_RELATIONS', 'relations.js')]
+           ('VOCAB_RELATIONS', 'relations.js'),
+           ('VOCAB_UNLISTED', 'unlisted.js')]
 
 
 def load(name, var):

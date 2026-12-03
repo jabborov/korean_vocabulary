@@ -84,3 +84,6 @@
   "또는": {"syn": [{"w": "혹은", "uz": "yoki"}, {"w": "아니면", "uz": "yoki bo'lmasa", "p": "adverb", "def": "or else, otherwise", "ex": ["커피 마실래요? 아니면 차 마실래요?", "점심에 비빔밥 먹을래요, 아니면 냉면 먹을래요?", "내일 만날까요, 아니면 모레 만날까요?", "이번 방학에 학원에 다니면서 공부를 할지, 아니면 아르바이트를 하면서 돈을 모을지 아직 결정하지 못했습니다.", "직접 방문하셔도 되고, 아니면 홈페이지를 통해 온라인으로 신청하셔도 됩니다.", "정부는 재정 적자를 감수하고 경기 부양을 우선할 것인지, 아니면 긴축을 통해 재정 건전성을 회복할 것인지라는 딜레마에 직면해 있다."], "exUz": ["Qahva ichasizmi? Yoki bo'lmasa choy ichasizmi?", "Tushlikda pibimbap yeysizmi, yoki bo'lmasa naengmyon yeysizmi?", "Ertaga uchrashaylikmi, yoki bo'lmasa indinga uchrashaylikmi?", "Bu ta'tilda o'quv markaziga qatnab o'qiymanmi, yoki bo'lmasa yarim kunlik ishlab pul yig'amanmi, hali qaror qilmadim.", "Shaxsan tashrif buyursangiz ham bo'ladi, yoki bo'lmasa veb-sayt orqali onlayn ariza topshirsangiz ham bo'ladi.", "Hukumat byudjet taqchilligiga rozi bo'lib, iqtisodiyotni rag'batlantirishni ustun qo'yadimi, yoki bo'lmasa tejamkorlik orqali moliyaviy barqarorlikni tiklaydimi degan dilemmaga duch kelgan."]}]},
   "똑같다": {"syn": [{"w": "같다", "uz": "bir xil"}, {"w": "동일하다", "uz": "bir xil"}], "ant": [{"w": "다르다", "uz": "boshqacha"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0016"] = {
+
+};

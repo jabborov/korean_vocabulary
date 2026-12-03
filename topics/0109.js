@@ -85,3 +85,6 @@
   "얹다": {"syn": [{"w": "올리다", "uz": "ustiga qo'ymoq"}, {"w": "올려놓다", "uz": "ustiga qo'ymoq"}], "ant": [{"w": "내리다", "uz": "tushirmoq"}]},
   "얻다": {"syn": [{"w": "받다", "uz": "olmoq"}, {"w": "구하다", "uz": "topmoq"}], "ant": [{"w": "잃다", "uz": "yo'qotmoq"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0109"] = {
+
+};

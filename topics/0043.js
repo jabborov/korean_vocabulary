@@ -91,3 +91,6 @@
   "저": {"ant": [{"w": "이", "uz": "bu"}]},
   "저거": {"syn": [{"w": "저것", "uz": "u narsa"}], "ant": [{"w": "이거", "uz": "bu narsa"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0043"] = {
+
+};

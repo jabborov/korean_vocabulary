@@ -88,3 +88,6 @@
   "양복": {"syn": [{"w": "정장", "uz": "kostyum"}]},
   "양식": {"syn": [{"w": "서식", "uz": "blanka", "p": "noun", "def": "form, format (document)", "ex": ["이 서식에 쓰세요.", "서식에 이름과 주소를 쓰세요.", "신청서 서식은 홈페이지에서 내려받을 수 있어요.", "서식이 맞지 않으면 서류를 다시 작성해야 하니까 꼭 확인하세요.", "제출 서류는 반드시 정해진 서식에 맞추어 작성해야 하며, 그렇지 않을 경우 접수되지 않습니다.", "행정 서식의 지나친 복잡성은 정보 취약 계층의 공공 서비스 접근을 가로막는 장벽이 되므로 간소화가 시급하다."], "exUz": ["Bu blankaga yozing.", "Blankaga ismingiz va manzilingizni yozing.", "Ariza blankasini veb-saytdan yuklab olishingiz mumkin.", "Blanka to'g'ri kelmasa, hujjatni qayta to'ldirish kerak bo'ladi, shuning uchun albatta tekshiring.", "Topshiriladigan hujjatlar albatta belgilangan blankaga muvofiq to'ldirilishi kerak, aks holda qabul qilinmaydi.", "Ma'muriy blankalarning haddan tashqari murakkabligi axborotdan foydalanishda zaif qatlamlarning davlat xizmatlaridan foydalanishiga to'siq bo'lgani uchun ularni soddalashtirish dolzarb."]}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0033"] = {
+
+};

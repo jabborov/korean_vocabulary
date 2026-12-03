@@ -88,3 +88,6 @@
   "집안": {"syn": [{"w": "가정", "uz": "oila"}]},
   "집안일": {"syn": [{"w": "가사", "uz": "uy ishlari"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0130"] = {
+
+};

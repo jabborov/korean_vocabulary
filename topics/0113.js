@@ -82,3 +82,6 @@
   "옷차림": {"syn": [{"w": "복장", "uz": "kiyinish", "p": "noun", "def": "attire, outfit", "ex": ["복장이 단정해요.", "오늘은 편한 복장으로 오세요.", "면접 때는 깔끔한 복장을 입는 게 좋아요.", "그 회사는 복장이 자유로워서 직원들이 청바지를 입고 출근해도 괜찮아요.", "이 행사에서는 정해진 복장 규정을 지키지 않으면 입장이 제한될 수 있으니 유의하시기 바랍니다.", "직장 내 복장 규정의 완화는 구성원의 자율성을 존중하는 조직 문화로의 전환을 상징하지만, 업종의 특성에 따라 신중한 적용이 요구된다."], "exUz": ["Kiyinishi saranjom.", "Bugun qulay kiyimda keling.", "Suhbat paytida ozoda kiyinish yaxshi.", "U kompaniyada kiyinish erkin bo'lgani uchun xodimlar jinsi shim kiyib ishga kelsa ham bo'laveradi.", "Bu tadbirda belgilangan kiyinish qoidasiga rioya qilinmasa, kirish cheklanishi mumkin, shuni inobatga oling.", "Ish joyidagi kiyinish qoidalarining yumshatilishi xodimlar mustaqilligini hurmat qiluvchi tashkiliy madaniyatga o'tishni anglatadi, biroq soha xususiyatiga qarab ehtiyotkorlik bilan qo'llanilishi talab etiladi."]}]},
   "와인": {"syn": [{"w": "포도주", "uz": "vino"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0113"] = {
+
+};

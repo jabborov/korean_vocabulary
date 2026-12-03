@@ -86,3 +86,6 @@
   "천재": {"ant": [{"w": "바보", "uz": "ahmoq"}]},
   "첫날": {"ant": [{"w": "마지막 날", "uz": "oxirgi kun", "p": "noun", "def": "last day", "ex": ["오늘이 마지막 날이에요.", "이번 달 마지막 날에 월급을 받아요.", "여행 마지막 날에 선물을 샀어요.", "휴가 마지막 날이라서 아쉬웠지만 가족과 함께 맛있는 저녁을 먹으며 즐겁게 보냈어요.", "학기 마지막 날 학생들은 선생님께 감사의 편지를 전하며 아쉬운 작별 인사를 나눴습니다.", "회계 연도의 마지막 날에 실적을 부풀리기 위해 매출을 앞당겨 계상하는 관행은 재무 정보의 신뢰성을 훼손하는 대표적 사례이다."], "exUz": ["Bugun oxirgi kun.", "Shu oyning oxirgi kunida maosh olaman.", "Sayohatning oxirgi kunida sovg'a sotib oldim.", "Ta'tilning oxirgi kuni bo'lgani uchun afsuslandim, lekin oilam bilan mazali kechki ovqat yeb, quvnoq o'tkazdim.", "O'quv choragining oxirgi kunida o'quvchilar o'qituvchiga minnatdorlik xatini topshirib, achinish bilan xayrlashdi.", "Moliya yilining oxirgi kunida natijalarni oshirib ko'rsatish uchun savdoni oldindan hisobga olish amaliyoti moliyaviy ma'lumotlar ishonchliligini buzadigan tipik misoldir."]}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0132"] = {
+
+};

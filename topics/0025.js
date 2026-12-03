@@ -88,3 +88,6 @@
   "사진기": {"syn": [{"w": "카메라", "uz": "kamera"}]},
   "사탕": {"syn": [{"w": "캔디", "uz": "konfet", "p": "noun", "def": "candy", "ex": ["캔디를 먹어요.", "딸기 맛 캔디가 제일 맛있어요.", "아이들이 캔디를 너무 많이 먹으면 이가 상해요.", "캔디를 먹은 후에는 이가 썩지 않도록 꼭 양치질을 해야 해요.", "그 가게는 알록달록한 수제 캔디로 유명해서 아이들뿐만 아니라 어른들에게도 인기가 많습니다.", "설탕 함유량이 높은 캔디의 과다 섭취가 아동 비만과 충치의 주요 원인으로 지목되면서 학교 주변 판매 규제가 논의되고 있다."], "exUz": ["Konfet yeyman.", "Qulupnay ta'mli konfet eng mazali.", "Bolalar juda ko'p konfet yesa, tishlari buziladi.", "Konfet yegandan keyin tish chirimasligi uchun albatta tish yuvish kerak.", "O'sha do'kon rang-barang qo'lda yasalgan konfetlari bilan mashhur bo'lib, nafaqat bolalar, balki kattalar orasida ham mashhur.", "Shakar miqdori yuqori bo'lgan konfetlarni haddan ortiq iste'mol qilish bolalardagi semizlik va tish chirishining asosiy sababi sifatida ko'rsatilgach, maktab atrofida sotishni cheklash muhokama qilinmoqda."]}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0025"] = {
+
+};

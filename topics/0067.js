@@ -85,3 +85,6 @@
   "기술자": {"syn": [{"w": "기사", "uz": "texnik"}]},
   "기억": {"ant": [{"w": "망각", "uz": "unutish", "p": "noun", "def": "oblivion, forgetting", "ex": ["망각은 자연스러워요.", "망각은 슬픔을 잊게 해 줘요.", "시간이 지나면 기억은 망각 속으로 사라져요.", "인간에게 망각이 없다면 아픈 기억 때문에 하루하루를 살아가기 힘들 거예요.", "역사적 비극을 망각하지 않고 기억하는 것은 같은 잘못을 되풀이하지 않기 위한 첫걸음입니다.", "망각은 단순한 기억의 결함이 아니라 불필요한 정보를 정리하여 새로운 학습을 가능하게 하는 뇌의 적응적 기능이라는 견해가 최근 힘을 얻고 있다."], "exUz": ["Unutish tabiiy hol.", "Unutish qayg'uni esdan chiqarishga yordam beradi.", "Vaqt o'tishi bilan xotiralar unutilib ketadi.", "Agar insonda unutish xususiyati bo'lmaganida, og'riqli xotiralar tufayli kunma-kun yashash qiyin bo'lardi.", "Tarixiy fojialarni unutmasdan yodda saqlash xuddi shu xatolarni takrorlamaslik uchun birinchi qadamdir.", "Unutish shunchaki xotira nuqsoni emas, balki keraksiz ma'lumotlarni tartibga solib, yangi bilimlarni o'zlashtirishga imkon beruvchi miyaning moslashuvchan funksiyasi degan qarash so'nggi paytlarda kuch olmoqda."]}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0067"] = {
+
+};

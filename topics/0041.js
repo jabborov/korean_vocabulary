@@ -81,3 +81,6 @@
   "일어나다": {"syn": [{"w": "발생하다", "uz": "yuz bermoq", "p": "verb", "def": "to occur, to happen", "ex": ["사고가 발생했어요.", "학교 앞에서 교통사고가 발생해서 길이 막혔어요.", "어젯밤 시내에서 큰 화재가 발생했습니다.", "여름철에는 음식이 쉽게 상하기 때문에 식중독이 자주 발생하니 조심해야 합니다.", "예상치 못한 문제가 발생할 경우를 대비하여 미리 비상 계획을 세워 두는 것이 바람직합니다.", "대규모 정보 유출 사고가 발생한 이후에야 보안 투자의 필요성을 인식하는 사후 대응적 관행은 기업의 신뢰도에 회복하기 어려운 손상을 입힐 수 있다."], "exUz": ["Baxtsiz hodisa yuz berdi.", "Maktab oldida yo'l-transport hodisasi yuz bergani uchun yo'l tirband bo'ldi.", "Kecha kechqurun shahar markazida katta yong'in yuz berdi.", "Yozda ovqat tez buzilgani uchun ovqatdan zaharlanish tez-tez yuz beradi, shuning uchun ehtiyot bo'lish kerak.", "Kutilmagan muammo yuz bergan holatga tayyorgarlik sifatida oldindan favqulodda reja tuzib qo'yish maqsadga muvofiq.", "Keng ko'lamli ma'lumotlar sizib chiqishi hodisasi yuz bergandan keyingina xavfsizlikka investitsiya zarurligini anglaydigan kechikkan javob odati kompaniya obro'siga tiklash qiyin bo'lgan zarar yetkazishi mumkin."]}, {"w": "일어서다", "uz": "o'rnidan turmoq"}, {"w": "깨다", "uz": "uyg'onmoq"}], "ant": [{"w": "눕다", "uz": "yotmoq"}, {"w": "앉다", "uz": "o'tirmoq"}]},
   "일어서다": {"syn": [{"w": "일어나다", "uz": "turmoq"}], "ant": [{"w": "앉다", "uz": "o'tirmoq"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0041"] = {
+
+};

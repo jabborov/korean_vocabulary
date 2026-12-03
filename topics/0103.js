@@ -78,3 +78,6 @@
   "식구": {"syn": [{"w": "가족", "uz": "oila"}]},
   "식료품": {"syn": [{"w": "식품", "uz": "oziq-ovqat"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0103"] = {
+
+};

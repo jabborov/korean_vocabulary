@@ -86,3 +86,6 @@
   "생일": {"syn": [{"w": "생신", "uz": "tug'ilgan kun"}]},
   "생활": {"syn": [{"w": "삶", "uz": "hayot"}, {"w": "살림", "uz": "turmush"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0026"] = {
+
+};

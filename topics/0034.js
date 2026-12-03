@@ -90,3 +90,6 @@
   "엄마": {"syn": [{"w": "어머니", "uz": "ona"}], "ant": [{"w": "아빠", "uz": "dada"}]},
   "없다": {"ant": [{"w": "있다", "uz": "bor"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0034"] = {
+
+};

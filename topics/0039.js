@@ -82,3 +82,6 @@
   "의미": {"syn": [{"w": "뜻", "uz": "ma'no"}, {"w": "의의", "uz": "ahamiyat"}]},
   "의사": {"ant": [{"w": "환자", "uz": "bemor"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0039"] = {
+
+};

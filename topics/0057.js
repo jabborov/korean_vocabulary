@@ -83,3 +83,6 @@
   "가정": {"syn": [{"w": "가족", "uz": "oila"}]},
   "각각": {"syn": [{"w": "따로", "uz": "alohida"}], "ant": [{"w": "함께", "uz": "birga"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0057"] = {
+
+};

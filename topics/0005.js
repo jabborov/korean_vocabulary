@@ -80,3 +80,6 @@
   "괜찮다": {"syn": [{"w": "좋다", "uz": "yaxshi"}]},
   "괜찮습니다": {"syn": [{"w": "괜찮아요", "uz": "hech gap emas", "p": "expression", "def": "it's okay, I'm fine", "ex": ["괜찮아요.", "저는 정말 괜찮아요.", "늦어도 괜찮아요, 천천히 오세요.", "실수해도 괜찮아요, 다음에 더 잘하면 돼요.", "처음에는 누구나 서툴기 마련이니까 너무 걱정하지 않아도 괜찮아요.", "결과가 기대에 미치지 못했더라도 그 과정에서 많은 것을 배웠다면 충분히 괜찮아요, 스스로를 너무 탓하지 마세요."], "exUz": ["Hech gap emas.", "Men haqiqatan yaxshiman.", "Kechiksangiz ham mayli, shoshilmay keling.", "Xato qilsangiz ham mayli, keyingi safar yaxshiroq qilsangiz bo'ldi.", "Boshida hamma ham uquvsiz bo'ladi, shuning uchun juda xavotir olmasangiz ham bo'ladi.", "Natija kutilganidek bo'lmagan bo'lsa ham, jarayonda ko'p narsa o'rgangan bo'lsangiz, bu yetarli, o'zingizni ortiqcha ayblamang."]}, {"w": "상관없다", "uz": "farqi yo'q"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0005"] = {
+
+};

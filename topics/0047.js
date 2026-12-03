@@ -87,3 +87,6 @@
   "지하철역": {"syn": [{"w": "전철역", "uz": "metro bekati", "p": "noun", "def": "subway station", "ex": ["전철역이 가까워요.", "전철역에서 만나요.", "전철역에서 집까지 걸어서 오 분 걸려요.", "비가 오는 날에는 전철역까지 가는 길이 미끄러우니까 조심해서 걸으세요.", "새로 생긴 전철역 덕분에 이 지역 주민들은 시내까지 훨씬 빠르고 편리하게 이동할 수 있게 되었습니다.", "전철역을 중심으로 고밀도 주거 단지를 조성하는 대중교통 지향형 개발은 자동차 의존도를 낮추고 도시의 탄소 배출을 줄이는 효과가 있다."], "exUz": ["Metro bekati yaqin.", "Metro bekatida uchrashamiz.", "Metro bekatidan uyimgacha piyoda besh daqiqa.", "Yomg'irli kunlarda metro bekatigacha bo'lgan yo'l sirpanchiq bo'ladi, shuning uchun ehtiyot bo'lib yuring.", "Yangi ochilgan metro bekati tufayli bu hudud aholisi shahar markaziga ancha tez va qulay borib keladigan bo'ldi.", "Metro bekati atrofida zich turar-joy majmualarini barpo etadigan jamoat transportiga yo'naltirilgan rivojlanish avtomobilga qaramlikni kamaytirib, shaharning karbonat chiqindilarini qisqartirish samarasiga ega."]}]},
   "직업": {"syn": [{"w": "일자리", "uz": "ish o'rni"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0047"] = {
+
+};

@@ -78,3 +78,6 @@
   "타월": {"syn": [{"w": "수건", "uz": "sochiq"}]},
   "태어나다": {"syn": [{"w": "출생하다", "uz": "tug'ilmoq", "p": "verb", "def": "to be born", "ex": ["저는 서울에서 출생했어요.", "제 동생은 여름에 출생했어요.", "그는 1990년에 부산에서 출생했어요.", "그 가수는 시골에서 출생했지만 어릴 때 서울로 이사해서 서울에서 자랐어요.", "이 서류에는 출생한 날짜와 장소, 부모의 이름 등을 정확하게 기재해야 합니다.", "어느 국가에서 출생하였는가에 따라 개인이 누릴 수 있는 교육과 의료의 기회가 크게 달라진다는 사실은 국제적 불평등의 단면을 여실히 드러낸다."], "exUz": ["Men Seulda tug'ilganman.", "Ukam yozda tug'ilgan.", "U 1990-yilda Pusanda tug'ilgan.", "O'sha xonanda qishloqda tug'ilgan bo'lsa ham, yoshligida Seulga ko'chib kelib, Seulda katta bo'lgan.", "Bu hujjatga tug'ilgan sana va joy, ota-onaning ismi kabi ma'lumotlarni aniq yozish kerak.", "Shaxs qaysi davlatda tug'ilganiga qarab foydalana oladigan ta'lim va tibbiyot imkoniyatlari keskin farq qilishi xalqaro tengsizlikning bir qirrasini yaqqol ko'rsatadi."]}], "ant": [{"w": "죽다", "uz": "o'lmoq"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0051"] = {
+
+};

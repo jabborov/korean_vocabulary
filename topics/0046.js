@@ -84,3 +84,6 @@
   "준비하다": {"syn": [{"w": "마련하다", "uz": "tayyorlamoq"}, {"w": "차리다", "uz": "tayyorlamoq"}, {"w": "갖추다", "uz": "jihozlamoq"}]},
   "줄다": {"syn": [{"w": "줄어들다", "uz": "kamaymoq"}, {"w": "감소하다", "uz": "kamaymoq", "p": "verb", "def": "to decrease, decline", "ex": ["학생 수가 감소했어요.", "올해 비가 오는 날이 감소했어요.", "요즘 아이를 낳는 사람이 감소하고 있어요.", "운동을 시작하고 나서 체중이 감소했을 뿐만 아니라 잠도 더 잘 자게 됐어요.", "출생률이 계속 감소하면서 일부 지방에서는 학생이 없어 문을 닫는 학교가 늘어나고 있습니다.", "생산 가능 인구가 지속적으로 감소함에 따라 노동력 부족을 해소하기 위한 방안으로 자동화 기술의 도입과 이민 정책의 확대가 동시에 논의되고 있다."], "exUz": ["O'quvchilar soni kamaydi.", "Bu yil yomg'irli kunlar kamaydi.", "Hozirgi kunda farzand ko'radigan odamlar kamaymoqda.", "Sport bilan shug'ullana boshlaganimdan keyin vaznim kamaydi, bundan tashqari, yaxshiroq uxlaydigan ham bo'ldim.", "Tug'ilish darajasi to'xtovsiz kamayishi bilan ba'zi viloyatlarda o'quvchi yo'qligi sababli yopilayotgan maktablar ko'paymoqda.", "Mehnatga layoqatli aholi doimiy ravishda kamayib borayotgani sababli ishchi kuchi tanqisligini bartaraf etish chorasi sifatida avtomatlashtirish texnologiyalarini joriy etish va immigratsiya siyosatini kengaytirish bir vaqtda muhokama qilinmoqda."]}], "ant": [{"w": "늘다", "uz": "ko'paymoq"}, {"w": "늘어나다", "uz": "ko'paymoq"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0046"] = {
+
+};

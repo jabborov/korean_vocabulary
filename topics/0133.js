@@ -86,3 +86,6 @@
   "최초": {"syn": [{"w": "처음", "uz": "birinchi"}], "ant": [{"w": "최후", "uz": "eng oxirgi"}]},
   "최후": {"syn": [{"w": "마지막", "uz": "oxirgi"}], "ant": [{"w": "최초", "uz": "eng birinchi"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0133"] = {
+
+};

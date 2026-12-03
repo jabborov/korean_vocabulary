@@ -176,7 +176,7 @@
       `<button type="button" class="td-rel-word${window.VocabWordPopup && window.VocabWordPopup.isExtra(r.w) ? ' td-rel-extra' : ''}" data-kind="${kind}" data-i="${i}">${esc(r.w)}${r.uz ? `<span class="td-rel-uz">${esc(r.uz)}</span>` : ''}</button>`).join('') : '';
     const related = relRow('Synonyms', 'syn') + relRow('Opposites', 'ant');
     const exs = examplesOf(e).map((x, i, all) =>
-      `<div class="td-ex-item${i && x.lv[0] !== all[i - 1].lv[0] ? ' new-grp' : ''}">${x.lv ? `<span class="td-ex-lv">${x.lv}</span>` : ''}<span class="td-ex">${esc(x.ko)}</span>` +
+      `<div class="td-ex-item${i && x.lv[0] !== all[i - 1].lv[0] ? ' new-grp' : ''}">${x.lv ? `<span class="td-ex-lv">${x.lv}</span>` : ''}<span class="td-ex">${window.VocabWordPopup ? window.VocabWordPopup.markSentence(e.topicKey, it.w, x.lv ? LEVELS.indexOf(x.lv) : 2, x.ko) : esc(x.ko)}</span>` +
       (x.uz ? `<div class="td-ex-uz" lang="uz">${esc(x.uz)}</div>` : '') + '</div>').join('');
     return `<div class="td-item" data-id="${esc(id)}">
       <div class="td-top">

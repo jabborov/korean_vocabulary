@@ -88,3 +88,6 @@
   "사업": {"syn": [{"w": "비즈니스", "uz": "biznes", "p": "noun", "def": "business", "ex": ["아버지는 비즈니스를 해요.", "저는 나중에 제 비즈니스를 하고 싶어요.", "비즈니스 때문에 자주 해외에 가요.", "외국 회사와 비즈니스를 하려면 그 나라의 문화도 잘 알아야 해요.", "온라인 비즈니스가 성장하면서 소규모 창업자들에게도 새로운 기회가 열리고 있습니다.", "디지털 전환이 가속화되면서 기존의 비즈니스 모델은 근본적인 재편을 요구받고 있으며, 데이터 활용 역량이 기업 경쟁력의 핵심으로 부상하였다."], "exUz": ["Otam biznes bilan shug'ullanadi.", "Kelajakda o'z biznesimni qilmoqchiman.", "Biznes sababli tez-tez chet elga boraman.", "Chet el kompaniyasi bilan biznes qilish uchun o'sha mamlakat madaniyatini ham yaxshi bilish kerak.", "Onlayn biznes rivojlanishi bilan kichik tadbirkorlar uchun ham yangi imkoniyatlar ochilmoqda.", "Raqamli transformatsiya tezlashgani sari mavjud biznes modellari tubdan qayta qurilishi talab qilinmoqda va ma'lumotlardan foydalanish salohiyati korxona raqobatbardoshligining asosiy omiliga aylandi."]}]},
   "사용료": {"syn": [{"w": "이용료", "uz": "foydalanish haqi"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0094"] = {
+
+};

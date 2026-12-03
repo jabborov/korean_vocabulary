@@ -85,3 +85,6 @@
   "그것": {"syn": [{"w": "그거", "uz": "o'sha narsa"}], "ant": [{"w": "이것", "uz": "bu narsa"}]},
   "그곳": {"syn": [{"w": "거기", "uz": "u yer"}], "ant": [{"w": "이곳", "uz": "bu joy"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0006"] = {
+
+};

@@ -6,6 +6,12 @@
 // - A word not in the vocabulary (shown green) opens one popup with ALL of head's green synonyms and opposites
 //   together, the clicked one first. Their details are stored in the items:
 //   {w, uz, p, def, ex: [A1, A2, B1, B2, C1, C2], exUz: [same levels in Uzbek]}.
+// Words in the Korean example sentences that are not in the TOPIK I / II lists (window.VOCAB_UNLISTED, from the
+// topic files) get a dotted underline: VocabWordPopup.markSentence(topicKey, headword, level, sentence) returns the
+// sentence's HTML; clicking an underlined word opens a "Not in the Word List" popup with its part of speech,
+// CEFR level, English and Uzbek meanings, synonyms/opposites and A1–C2 examples with Uzbek.
+//   VOCAB_UNLISTED[topic] = { marks: {headword: [[[surface, base], …] for A1 … C2]},
+//                             words: {base: {p, lv, def, uz, syn: [{w, uz}], ant: [{w, uz}], ex: [6], exUz: [6]}} }
 (function(){
   const DATA = window.VOCAB_DATA || {};
   const LEVELS = ['A1','A2','B1','B2','C1','C2'];
@@ -45,6 +51,16 @@
   .wp-ex-lv::before{ content:"["; } .wp-ex-lv::after{ content:"]"; }
   .wp-ex-uz{ font-size:13.5px; color:var(--text); margin-top:4px; }
   .wp-ex-uz::before{ content:"[UZ]"; }
+  .wp-lv{ font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--muted); border:1px solid var(--line); border-radius:4px; padding:2px 8px; }
+  .wp-rels{ display:flex; flex-wrap:wrap; gap:4px 16px; margin-top:8px; font-size:14px; }
+  .wp-rel{ display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; }
+  .wp-rel-label{ font-family:'JetBrains Mono',monospace; font-size:11px; text-transform:uppercase; letter-spacing:.04em; color:var(--accent); }
+  .wp-rel-w{ font-family:'Noto Sans KR','Inter',sans-serif; }
+  .wp-rel-uz{ color:var(--muted); font-size:12.5px; margin-left:3px; }
+  /* a word of an example sentence that is not in the TOPIK lists (click: details) */
+  .unl-word{ font:inherit; color:inherit; background:none; border:none; padding:0; margin:0; cursor:pointer;
+    text-decoration:underline dotted; text-decoration-color:var(--ok, #3E9B63); text-decoration-thickness:1.5px; text-underline-offset:4px; }
+  .unl-word:hover, .unl-word:focus-visible{ color:var(--ok, #3E9B63); }
   .wp-link{ display:inline-block; margin-top:14px; font-family:'JetBrains Mono',monospace; font-size:12.5px; color:var(--accent); }
   .wp-link:hover{ text-decoration:underline; }
   @media print{ .wp-backdrop{ display:none !important; } }`;
@@ -123,6 +139,56 @@
     $('close').focus();
     return pending;
   }
+  // ----- Words not in the TOPIK lists, inside the example sentences -----
+  const unlisted = k => ((window.VOCAB_UNLISTED || {})[k]) || {};
+  // HTML of a Korean sentence with its unlisted words underlined. level: 0–5 (A1–C2); the original
+  // sentence of a word is its B1 sentence, so it uses level 2.
+  function markSentence(k, head, level, text){
+    const U = unlisted(k), marks = (((U.marks || {})[head]) || [])[level] || [], words = U.words || {};
+    text = String(text == null ? '' : text);
+    const spans = [];
+    marks.forEach(([surface, base]) => {
+      if(!surface || !words[base]) return;
+      for(let p = text.indexOf(surface); p >= 0; p = text.indexOf(surface, p + 1)){
+        if(!spans.some(x => p < x.e && p + surface.length > x.s)){ spans.push({ s: p, e: p + surface.length, base }); break; }
+      }
+    });
+    spans.sort((a, b) => a.s - b.s);
+    let html = '', at = 0;
+    spans.forEach(x => {
+      html += esc(text.slice(at, x.s)) +
+        `<button type="button" class="unl-word" data-topic="${esc(k)}" data-base="${esc(x.base)}" title="Not in the word list: ${esc(x.base)}">${esc(text.slice(x.s, x.e))}</button>`;
+      at = x.e;
+    });
+    return html + esc(text.slice(at));
+  }
+  function openUnlisted(k, base){
+    const u = (unlisted(k).words || {})[base];
+    if(!u) return pending;
+    ++token;
+    wp.classList.add('wp-extra');
+    $('title').textContent = 'Not in the Word List';
+    const rels = ['syn', 'ant'].map(kd => (u[kd] || []).length ? `<div class="wp-rel"><span class="wp-rel-label">${kd === 'syn' ? 'Synonyms' : 'Opposites'}</span>` +
+      u[kd].map(r => `<span class="wp-rel-w">${esc(r.w)}${r.uz ? `<span class="wp-rel-uz">${esc(r.uz)}</span>` : ''}</span>`).join('') + '</div>' : '').join('');
+    const exs = exList(LEVELS.map((lv, j) => ({ lv, ko: (u.ex || [])[j], uz: (u.exUz || [])[j] })));
+    $('body').innerHTML = `<div class="wp-sec">
+      <div class="wp-top"><span class="wp-word">${esc(base)}</span>${u.p ? `<span class="wp-pos">${esc(u.p)}</span>` : ''}${u.lv ? `<span class="wp-lv" title="CEFR level">CEFR ${esc(u.lv)}</span>` : ''}</div>
+      <div class="wp-def">${esc(u.def || '—')}</div>
+      <div class="wp-tr" lang="uz">${esc(u.uz || '—')}</div>
+      ${rels ? `<div class="wp-rels">${rels}</div>` : ''}
+      <div class="wp-exs">${exs || '—'}</div>
+    </div>`;
+    if(!wp.classList.contains('open')){ opener = document.activeElement; wp.classList.add('open'); wp.setAttribute('aria-hidden', 'false'); }
+    wp.querySelector('.wp-card').scrollTop = 0;
+    $('close').focus();
+    pending = Promise.resolve();
+    return pending;
+  }
+  document.addEventListener('click', e => {
+    const b = e.target.closest && e.target.closest('.unl-word');
+    if(b){ e.preventDefault(); openUnlisted(b.dataset.topic, b.dataset.base); }
+  });
+
   function close(){
     wp.classList.remove('open'); wp.setAttribute('aria-hidden', 'true');
     if(opener && opener.focus) opener.focus();
@@ -134,5 +200,5 @@
     if(e.key === 'Escape' && wp.classList.contains('open')){ e.stopPropagation(); close(); }
   }, true);
 
-  window.VocabWordPopup = { open, close, isExtra, get pending(){ return pending; } };
+  window.VocabWordPopup = { open, close, isExtra, markSentence, openUnlisted, get pending(){ return pending; } };
 })();

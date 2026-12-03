@@ -93,3 +93,6 @@
   "뜻밖에": {"syn": [{"w": "의외로", "uz": "kutilmaganda"}, {"w": "갑자기", "uz": "birdan"}]},
   "램프": {"syn": [{"w": "등", "uz": "chiroq"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0079"] = {
+
+};

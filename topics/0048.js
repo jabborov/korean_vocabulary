@@ -92,3 +92,6 @@
   "책": {"syn": [{"w": "서적", "uz": "kitob", "p": "noun", "def": "books, publications", "ex": ["이 서점에는 서적이 많아요.", "이 서적은 아주 오래됐어요.", "그는 역사에 관한 서적을 즐겨 읽어요.", "요즘은 종이 서적보다 휴대폰으로 읽을 수 있는 전자책을 더 많이 사요.", "이 도서관은 희귀한 고대 서적을 다수 보관하고 있어 국내외 연구자들이 자주 방문합니다.", "금서로 지정되었던 서적들이 후대에 고전으로 재평가되는 사례는 사상의 자유를 억압하려는 시도가 결국 실패할 수밖에 없음을 보여 준다."], "exUz": ["Bu kitob do'konida kitoblar ko'p.", "Bu kitob juda qadimiy.", "U tarixga oid kitoblarni o'qishni yaxshi ko'radi.", "Hozir qog'oz kitoblardan ko'ra telefonda o'qish mumkin bo'lgan elektron kitoblarni ko'proq sotib olaman.", "Bu kutubxonada ko'plab noyob qadimiy kitoblar saqlangani uchun mamlakat ichidan va chet eldan tadqiqotchilar tez-tez tashrif buyuradi.", "Taqiqlangan deb belgilangan kitoblarning keyingi avlodlar tomonidan mumtoz asar sifatida qayta baholanishi fikr erkinligini bostirishga urinishlar oxir-oqibat muvaffaqiyatsizlikka uchrashi muqarrarligini ko'rsatadi."]}, {"w": "도서", "uz": "kitob"}]},
   "책방": {"syn": [{"w": "서점", "uz": "kitob do'koni"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0048"] = {
+
+};

@@ -83,3 +83,6 @@
   "상인": {"syn": [{"w": "장사꾼", "uz": "savdogar", "p": "noun", "def": "merchant, trader", "ex": ["그 사람은 장사꾼이에요.", "시장에 장사꾼이 많아요.", "시장에서 장사꾼들이 큰 소리로 손님을 불러요.", "그 장사꾼은 말솜씨가 좋아서 처음 보는 손님도 금방 물건을 사게 만들어요.", "옛날 장사꾼들은 물건을 등에 지고 이 마을 저 마을을 돌아다니며 팔았습니다.", "조선 후기 장사꾼들의 활발한 상업 활동은 신분 질서의 동요를 가져왔으며, 이는 근대 사회로의 이행을 예고하는 징후로 해석된다."], "exUz": ["U odam savdogar.", "Bozorda savdogarlar ko'p.", "Bozorda savdogarlar baland ovozda xaridorlarni chaqiradi.", "U savdogarning gapga ustaligi tufayli birinchi marta ko'rgan xaridor ham tezda mol sotib oladi.", "Qadimda savdogarlar mollarini yelkalariga ortib, qishloqma-qishloq kezib sotishgan.", "Choson sulolasining so'nggi davridagi savdogarlarning faol tijorat faoliyati tabaqaviy tartibning larzaga kelishiga sabab bo'ldi, bu esa zamonaviy jamiyatga o'tishdan darak beruvchi alomat sifatida talqin qilinadi."]}]},
   "상점": {"syn": [{"w": "가게", "uz": "do'kon"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0096"] = {
+
+};

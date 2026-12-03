@@ -88,3 +88,6 @@
   "불편": {"ant": [{"w": "편리", "uz": "qulaylik"}]},
   "불평": {"syn": [{"w": "불만", "uz": "norozilik"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0092"] = {
+
+};

@@ -86,3 +86,6 @@
   "따로따로": {"syn": [{"w": "각각", "uz": "har biri"}, {"w": "따로", "uz": "alohida"}], "ant": [{"w": "함께", "uz": "birga"}, {"w": "같이", "uz": "birga"}]},
   "따지다": {"syn": [{"w": "캐묻다", "uz": "surishtirmoq", "p": "verb", "def": "to interrogate, to pry", "ex": ["자꾸 캐묻지 마세요.", "친구가 제 비밀을 캐물었어요.", "엄마가 어디 갔었는지 꼬치꼬치 캐물었어요.", "처음 만난 사람이 나이와 월급을 자꾸 캐물어서 좀 불편했어요.", "기자들은 사건의 진상을 밝히기 위해 관계자들에게 끈질기게 캐물었습니다.", "수사관은 용의자의 진술에서 모순을 찾아내기 위해 사건 당일의 행적을 시간대별로 집요하게 캐물었다."], "exUz": ["Qayta-qayta surishtirmang.", "Do'stim sirimni surishtirdi.", "Oyim qayerga borganimni mayda-chuydasigacha surishtirdi.", "Birinchi marta uchrashgan odam yoshim va maoshimni qayta-qayta surishtirgani uchun biroz noqulay bo'ldi.", "Jurnalistlar voqea haqiqatini ochish uchun mas'ullardan qat'iyat bilan surishtirishdi.", "Tergovchi gumonlanuvchining ko'rsatmalaridagi ziddiyatlarni topish uchun voqea kunidagi harakatlarini soatma-soat sinchiklab surishtirdi."]}, {"w": "계산하다", "uz": "hisoblamoq"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0078"] = {
+
+};

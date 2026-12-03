@@ -87,3 +87,6 @@
   "치료제": {"syn": [{"w": "치료약", "uz": "davo dori", "p": "noun", "def": "remedy, cure", "ex": ["감기 치료약을 먹었어요.", "이 치료약은 하루에 두 번 먹어요.", "이 병은 아직 치료약이 없어요.", "새로 나온 치료약 덕분에 할아버지의 병이 많이 좋아져서 가족 모두 기뻐했어요.", "과학자들은 희귀병 환자들을 위한 치료약을 개발하기 위해 수년째 연구를 계속하고 있습니다.", "희귀 질환 치료약은 개발 비용에 비해 시장 규모가 작아 제약사의 투자 유인이 부족하므로, 공공 부문의 적극적 지원이 필요하다."], "exUz": ["Shamollash uchun davo dori ichdim.", "Bu davo dorisini kuniga ikki marta ichaman.", "Bu kasallikning hali davo dorisi yo'q.", "Yangi chiqqan davo dori tufayli bobomning kasalligi ancha yaxshilanib, butun oila xursand bo'ldi.", "Olimlar noyob kasalliklarga chalingan bemorlar uchun davo dori yaratish maqsadida yillar davomida tadqiqot olib bormoqda.", "Noyob kasalliklar davo dorilari ishlab chiqish xarajatiga nisbatan bozor hajmi kichik bo'lgani uchun farmatsevtika kompaniyalarining sarmoya kiritishga qiziqishi yetarli emas, shu sababli davlat sektorining faol qo'llab-quvvatlashi zarur."]}]},
   "치수": {"syn": [{"w": "사이즈", "uz": "o'lcham"}, {"w": "크기", "uz": "kattalik"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0134"] = {
+
+};

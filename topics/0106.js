@@ -88,3 +88,6 @@
   "아무것": {"syn": [{"w": "무엇", "uz": "nima"}, {"w": "아무", "uz": "hech bir, har qanday"}], "ant": [{"w": "전부", "uz": "hammasi"}]},
   "아무래도": {"syn": [{"w": "아무튼", "uz": "baribir"}, {"w": "어쨌든", "uz": "har holda"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0106"] = {
+
+};

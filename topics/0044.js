@@ -86,3 +86,6 @@
   "점심식사": {"syn": [{"w": "점심", "uz": "tushlik"}, {"w": "중식", "uz": "tushlik"}]},
   "점원": {"syn": [{"w": "판매원", "uz": "sotuvchi", "p": "noun", "def": "salesperson", "ex": ["판매원이 친절해요.", "그 판매원은 웃으면서 인사해요.", "판매원이 새로 나온 휴대폰을 소개해 주었어요.", "판매원이 이 옷이 잘 어울린다고 계속 말해서 결국 사고 말았어요.", "그 판매원은 고객의 요구를 정확히 파악하여 알맞은 제품을 추천한 덕분에 이달의 우수 사원으로 뽑혔습니다.", "무인 계산대와 온라인 쇼핑의 확산으로 판매원이라는 직업이 점차 사라지고 있으나, 고객과의 정서적 교감을 중시하는 분야에서는 오히려 그 가치가 재조명되고 있다."], "exUz": ["Sotuvchi xushmuomala.", "U sotuvchi jilmayib salomlashadi.", "Sotuvchi yangi chiqqan telefonni tanishtirib berdi.", "Sotuvchi bu kiyim sizga juda yarashyapti deb qayta-qayta aytgani uchun oxiri sotib olib qo'ydim.", "U sotuvchi mijozlarning ehtiyojini aniq bilib, mos mahsulotni tavsiya qilgani uchun oyning eng yaxshi xodimi etib saylandi.", "Kassirsiz kassalar va onlayn savdoning tarqalishi tufayli sotuvchi kasbi asta-sekin yo'qolib bormoqda, biroq mijoz bilan hissiy muloqotni muhim deb biladigan sohalarda uning qadri aksincha qayta e'tirof etilmoqda."]}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0044"] = {
+
+};

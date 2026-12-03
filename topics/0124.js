@@ -83,3 +83,6 @@
   "전시회": {"syn": [{"w": "전람회", "uz": "ko'rgazma", "p": "noun", "def": "exhibition", "ex": ["전람회에 갔어요.", "친구와 사진 전람회를 구경했어요.", "학교에서 학생 작품 전람회가 열렸어요.", "이번 전람회는 무료라서 사람이 많을 테니까 아침 일찍 가는 게 좋겠어요.", "이번 전람회에서는 국내외 유명 화가들의 작품 백여 점이 전시되어 많은 관람객이 찾았습니다.", "이번 전람회는 식민지 시기 미술 작품을 통해 당대 예술가들이 겪었던 정체성의 갈등과 저항의 양상을 입체적으로 조명하였다."], "exUz": ["Ko'rgazmaga bordim.", "Do'stim bilan foto ko'rgazmani tomosha qildim.", "Maktabda o'quvchilar ijodi ko'rgazmasi o'tkazildi.", "Bu ko'rgazma bepul bo'lgani uchun odam ko'p bo'ladi, shuning uchun ertalab erta borgan ma'qul.", "Bu ko'rgazmada mamlakat ichi va xorijdagi mashhur rassomlarning yuzga yaqin asari namoyish etilib, ko'plab tomoshabinlar tashrif buyurdi.", "Ushbu ko'rgazma mustamlaka davri san'at asarlari orqali o'sha davr san'atkorlari boshidan kechirgan o'zlik ziddiyati va qarshilik ko'rinishlarini har tomonlama yoritib berdi."]}]},
   "전쟁": {"ant": [{"w": "평화", "uz": "tinchlik"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0124"] = {
+
+};

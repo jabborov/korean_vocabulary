@@ -87,3 +87,6 @@
   "근로자": {"syn": [{"w": "노동자", "uz": "ishchi"}], "ant": [{"w": "고용주", "uz": "ish beruvchi", "p": "noun", "def": "employer", "ex": ["고용주와 이야기했어요.", "고용주가 월급을 올려 줬어요.", "고용주는 근로자에게 임금을 제때 줘야 해요.", "고용주와 근로자가 서로 믿어야 회사가 오래 성장할 수 있어요.", "새로운 법에 따라 고용주는 근로자의 안전을 보장하기 위한 조치를 의무적으로 마련해야 합니다.", "플랫폼 노동의 확산으로 고용주와 근로자의 경계가 모호해지면서, 기존 노동법 체계가 새로운 고용 형태를 포괄하지 못하는 문제가 대두되었다."], "exUz": ["Ish beruvchi bilan gaplashdim.", "Ish beruvchi maoshimni oshirib berdi.", "Ish beruvchi ishchiga maoshni o'z vaqtida berishi kerak.", "Ish beruvchi va ishchi bir-biriga ishonsagina kompaniya uzoq vaqt o'sa oladi.", "Yangi qonunga ko'ra, ish beruvchi ishchilar xavfsizligini ta'minlash choralarini majburiy ravishda ko'rishi kerak.", "Platforma mehnatining tarqalishi bilan ish beruvchi va ishchi o'rtasidagi chegara xiralashib, mavjud mehnat qonunchiligi tizimi yangi bandlik shakllarini qamrab ololmaslik muammosi yuzaga keldi."]}]},
   "근무": {"syn": [{"w": "업무", "uz": "ish"}, {"w": "일", "uz": "ish"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0066"] = {
+
+};

@@ -89,3 +89,6 @@
   "내려오다": {"ant": [{"w": "올라오다", "uz": "chiqib kelmoq"}]},
   "내리다": {"ant": [{"w": "오르다", "uz": "ko'tarilmoq"}, {"w": "타다", "uz": "minmoq"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0010"] = {
+
+};

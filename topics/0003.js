@@ -92,3 +92,6 @@
   "경기": {"syn": [{"w": "시합", "uz": "musobaqa"}]},
   "경기장": {"syn": [{"w": "스타디움", "uz": "stadion", "p": "noun", "def": "stadium", "ex": ["스타디움에 사람이 많아요.", "어제 친구와 스타디움에서 야구를 봤어요.", "주말에 스타디움에서 축구 경기를 봤습니다.", "콘서트가 열리는 날에는 스타디움 주변 도로가 매우 혼잡하므로 대중교통을 이용하는 것이 훨씬 편합니다.", "새로 지어진 스타디움은 최대 육만 명의 관중을 수용할 수 있으며 최신 시설을 갖추고 있습니다.", "국제 대회를 위해 건설된 대형 스타디움이 대회 종료 후 활용 방안을 찾지 못해 막대한 유지비만 소모하는 사례는 개최 도시의 재정에 심각한 부담으로 작용한다."], "exUz": ["Stadionda odam ko'p.", "Kecha do'stim bilan stadionda beysbol tomosha qildim.", "Dam olish kuni stadionda futbol o'yinini tomosha qildim.", "Konsert bo'ladigan kunlari stadion atrofidagi yo'llar juda tirband bo'ladi, shuning uchun jamoat transportidan foydalanish ancha qulay.", "Yangi qurilgan stadion oltmish minggacha tomoshabinni sig'dira oladi va zamonaviy jihozlar bilan ta'minlangan.", "Xalqaro musobaqa uchun qurilgan yirik stadionlar musobaqa tugagach foydalanish yo'lini topa olmay, faqat ulkan xizmat ko'rsatish xarajatlarini yutayotgan holatlar mezbon shahar moliyasiga jiddiy yuk bo'lmoqda."]}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0003"] = {
+
+};

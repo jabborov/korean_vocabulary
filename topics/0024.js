@@ -85,3 +85,6 @@
   "빨래": {"syn": [{"w": "세탁", "uz": "kir yuvish", "p": "noun", "def": "laundry, washing", "ex": ["세탁이 끝났어요.", "오늘은 세탁을 해야 해요.", "이 세탁소는 세탁 가격이 싸요.", "세탁 전에 주머니에 물건이 있는지 꼭 확인하세요.", "호텔에서는 투숙객을 위해 하루 안에 세탁을 마쳐 주는 서비스를 제공하고 있습니다.", "1인 가구가 늘어나면서 세탁을 대신해 주는 구독형 서비스가 새로운 생활 산업으로 빠르게 성장하고 있다."], "exUz": ["Kir yuvish tugadi.", "Bugun kir yuvishim kerak.", "Bu kir yuvish xizmatida narxlar arzon.", "Kir yuvishdan oldin cho'ntakda narsa bor-yo'qligini albatta tekshiring.", "Mehmonxona mehmonlar uchun bir kun ichida kir yuvishni tugatib beradigan xizmat ko'rsatadi.", "Yolg'iz yashovchilar ko'payishi bilan kir yuvishni o'z zimmasiga oladigan obunaga asoslangan xizmatlar yangi maishiy sanoat sifatida tez rivojlanmoqda."]}]},
   "빨리": {"syn": [{"w": "어서", "uz": "tezroq"}, {"w": "얼른", "uz": "tezda"}, {"w": "급히", "uz": "shoshilib"}], "ant": [{"w": "천천히", "uz": "sekin"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0024"] = {
+
+};

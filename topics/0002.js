@@ -87,3 +87,6 @@
   "거리": {"syn": [{"w": "길거리", "uz": "ko'cha"}]},
   "거실": {"syn": [{"w": "응접실", "uz": "mehmonxona", "p": "noun", "def": "reception room, parlor", "ex": ["손님이 응접실에 계세요.", "응접실에서 손님과 차를 마셨어요.", "비서는 손님을 응접실로 안내했습니다.", "사장님이 회의 중이셔서 손님들은 응접실에서 삼십 분 정도 기다리셔야 했습니다.", "오래된 저택의 응접실에는 고급 가구와 그림들이 품위 있게 배치되어 있었습니다.", "근대 상류층 가옥에서 응접실은 단순한 손님맞이 공간을 넘어 가문의 사회적 지위와 문화적 취향을 과시하는 상징적 무대로 기능하였다."], "exUz": ["Mehmon mehmonxonada o'tiribdilar.", "Mehmonxonada mehmon bilan choy ichdik.", "Kotiba mehmonni mehmonxonaga boshlab bordi.", "Direktor yig'ilishda bo'lgani uchun mehmonlar mehmonxonada o'ttiz daqiqacha kutishlariga to'g'ri keldi.", "Eski qasrning mehmonxonasida qimmatbaho mebellar va rasmlar did bilan joylashtirilgan edi.", "Zamonaviy davr yuqori tabaqa uylarida mehmonxona oddiy mehmon kutish joyidan tashqari, oilaning ijtimoiy mavqei va madaniy didini namoyish etuvchi ramziy sahna vazifasini bajargan."]}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0002"] = {
+
+};

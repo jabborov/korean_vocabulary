@@ -83,3 +83,6 @@
   "쇼핑": {"syn": [{"w": "장보기", "uz": "xarid qilish", "p": "noun", "def": "grocery shopping", "ex": ["오늘 장보기를 했어요.", "장보기 전에 살 것을 메모해요.", "주말마다 어머니와 함께 장보기를 해요.", "퇴근 후에 장보기를 하면 시간이 없어서 주로 온라인으로 주문해요.", "물가가 크게 오르면서 많은 주부들이 장보기 비용을 줄이기 위해 할인 행사를 꼼꼼히 확인합니다.", "온라인 장보기 서비스의 확대는 소비자의 편의를 높였지만, 동시에 전통 시장의 경쟁력 약화라는 부작용도 낳고 있다."], "exUz": ["Bugun xarid qilishga bordim.", "Xarid qilishdan oldin sotib olinadigan narsalarni yozib qo'yaman.", "Har dam olish kuni onam bilan birga xarid qilaman.", "Ishdan keyin xarid qilishga vaqt bo'lmagani uchun asosan onlayn buyurtma beraman.", "Narxlar keskin oshgani sababli ko'plab uy bekalari xarid qilish xarajatlarini kamaytirish uchun chegirmalarni sinchiklab kuzatadi.", "Onlayn xarid qilish xizmatlarining kengayishi iste'molchilar qulayligini oshirdi, ammo shu bilan birga an'anaviy bozorlarning raqobatbardoshligi pasayishi kabi salbiy oqibatlarni ham keltirib chiqarmoqda."]}]},
   "수건": {"syn": [{"w": "타월", "uz": "sochiq"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0028"] = {
+
+};

@@ -15,6 +15,7 @@ Learn Korean vocabulary for the TOPIK I and TOPIK II exams, with English meaning
 - **TOPIK I / TOPIK II filter** and a **search** across both levels: Korean words, English meanings and Uzbek translations. Matches are highlighted; exact words come first, then words that start with the search, then translations and meanings, with the selected TOPIK level first. Press **/** to jump to the search box, **Enter** to open the first result and **Esc** to clear
 - **CEFR example sentences (A1–C2)** for every word, each with an **Uzbek translation**; the **A / B / C** buttons show both levels of a group (A = A1 + A2) and can be combined (A + C)
 - **Synonyms and opposites** for nouns, verbs, adjectives, adverbs and the other parts of speech: determiners, expressions, numerals, counters, pronouns, conjunctions, interjections (e.g. 남자 ↔ 여자, 열다 ↔ 닫다, 빨리 ↔ 천천히, 구 = 아홉, 감사합니다 = 고맙습니다), with Uzbek meanings; click any of them (dotted underline) for its meaning, Uzbek translation and example sentences. Words that are not in the TOPIK lists are shown in **green**; clicking one shows all green words of that entry together in one popup, each with A1–C2 examples
+- **Words not in the TOPIK lists** (so far in topic 0001, *TOPIK I · Words 1–30*): in the Korean example sentences, words that are in neither the TOPIK I nor the TOPIK II list have a green dotted underline. Clicking one opens a **Not in the Word List** popup with its part of speech, CEFR level, English and Uzbek meanings, synonyms and opposites, and A1–C2 example sentences with Uzbek translations. Works on the topic page, in the random-word card and in the ★ Today list
 - **Random word** card for quick review
 - **★ Today** review list: press **☆ Today** on a word card to add the word. The **★ Today** button on the home page (with the number of words) opens the list: each word with its meaning, Uzbek translation, clickable synonyms/opposites, example sentences of the selected **A / B / C** groups with Uzbek, and its learning status. **× Remove** takes one word out, **Clear** empties the list, and **⧉ Copy URL** gives a link (`index.html?today=…`) that opens the same list on another device
 - **☆ Completed topics:** press the star next to a topic number on the home page to mark the topic as completed; the star turns gold (★) and the card fades. Press it again to undo
@@ -35,11 +36,12 @@ Learn Korean vocabulary for the TOPIK I and TOPIK II exams, with English meaning
 | `toggles.js` | ⇄ Synonyms and 文 Translate show/hide buttons |
 | `data.js` | Words: part of speech, English meaning, Uzbek translation, example sentence |
 | `loader.js` | Loads a topic's file from `topics/` when a page needs it |
-| `topics/NNNN.js` | One file per topic: example sentences (A1–C2), Uzbek translations, synonyms and opposites — generated, don't edit |
+| `topics/NNNN.js` | One file per topic: example sentences (A1–C2), Uzbek translations, synonyms and opposites, words not in the TOPIK lists — generated, don't edit |
 | `examples.js` | Source: Korean example sentences for levels A1–C2 |
 | `examples_uz.js` | Source: Uzbek translations of the example sentences |
 | `relations.js` | Source: synonyms and opposites of the words (every part of speech), with Uzbek meanings; words not in `data.js` also carry an English meaning and A1–C2 examples with Uzbek |
-| `build_topics.py` | Splits the three source files into `topics/` |
+| `unlisted.js` | Source: words of the example sentences that are not in the TOPIK lists (topic 0001) — where they occur, and their details |
+| `build_topics.py` | Splits the four source files into `topics/` |
 | `test.js` | jsdom tests (`node test.js`) |
 
 ## Run locally
@@ -52,7 +54,7 @@ python3 -m http.server 8000
 
 ## Editing the data
 The pages load only `data.js` and the one `topics/NNNN.js` file for the topic being shown, not the large source files.
-After changing `examples.js`, `examples_uz.js` or `relations.js`, regenerate the topic files:
+After changing `examples.js`, `examples_uz.js`, `relations.js` or `unlisted.js`, regenerate the topic files:
 
 ```bash
 python3 build_topics.py

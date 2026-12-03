@@ -86,3 +86,6 @@
   "열": {"syn": [{"w": "십", "uz": "o'n"}]},
   "열다": {"ant": [{"w": "닫다", "uz": "yopmoq"}, {"w": "잠그다", "uz": "qulflamoq"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0035"] = {
+
+};

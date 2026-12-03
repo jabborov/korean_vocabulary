@@ -84,3 +84,6 @@
   "무섭다": {"syn": [{"w": "두렵다", "uz": "qo'rqinchli", "p": "adjective", "def": "afraid, fearful", "ex": ["밤에 혼자 있으면 두려워요.", "큰 개가 짖으면 조금 두려워요.", "처음 비행기를 탔을 때 조금 두려웠어요.", "새로운 회사에 들어갈 때는 기대도 됐지만 실수할까 봐 두려웠어요.", "실패가 두려워 아무것도 시도하지 않는다면 결코 성장할 수 없을 것입니다.", "인공지능이 인간의 일자리를 대체할 것이라는 두려운 전망에도 불구하고, 기술 변화에 능동적으로 적응하려는 태도가 요구된다."], "exUz": ["Kechasi yolg'iz qolsam qo'rqaman.", "Katta it hursa, biroz qo'rqinchli bo'ladi.", "Birinchi marta samolyotga chiqqanimda biroz qo'rqinchli edi.", "Yangi kompaniyaga kirganimda umid ham bor edi, lekin xato qilib qo'yishdan qo'rqinchli edi.", "Agar muvaffaqiyatsizlikdan qo'rqib hech narsaga urinmasangiz, hech qachon o'sa olmaysiz.", "Sun'iy intellekt inson ish o'rinlarini egallaydi degan qo'rqinchli bashoratlarga qaramay, texnologik o'zgarishlarga faol moslashishga intilish talab etiladi."]}]},
   "무슨": {"syn": [{"w": "어떤", "uz": "qanday"}, {"w": "어느", "uz": "qaysi"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0019"] = {
+
+};

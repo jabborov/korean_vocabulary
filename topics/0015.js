@@ -85,3 +85,6 @@
   "드시다": {"syn": [{"w": "잡수시다", "uz": "yemoq (hurmat)"}]},
   "듣기": {"ant": [{"w": "말하기", "uz": "gapirish"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0015"] = {
+
+};

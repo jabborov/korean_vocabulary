@@ -84,3 +84,6 @@
   "부탁": {"syn": [{"w": "요청", "uz": "so'rov"}]},
   "부탁하다": {"syn": [{"w": "요청하다", "uz": "so'ramoq", "p": "verb", "def": "to request, to ask for", "ex": ["도움을 요청했어요.", "식당에서 물을 더 요청했어요.", "저는 회사에 휴가를 요청했어요.", "자료가 부족해서 다른 부서에 추가 자료를 요청했어요.", "사고 현장에 있던 시민들은 즉시 119에 연락하여 구조를 요청하였습니다.", "피해 국가는 국제 사회에 긴급 인도적 지원을 요청하였고, 여러 국가가 이에 신속히 응답하여 구호 물자를 보냈다."], "exUz": ["Yordam so'radim.", "Restoranda yana suv so'radim.", "Men kompaniyadan ta'til so'radim.", "Ma'lumotlar yetarli bo'lmagani uchun boshqa bo'limdan qo'shimcha ma'lumot so'radim.", "Voqea joyidagi fuqarolar darhol 119 ga qo'ng'iroq qilib, qutqaruv yordamini so'radilar.", "Jabrlangan davlat xalqaro hamjamiyatdan shoshilinch insonparvarlik yordamini so'radi va ko'plab davlatlar bunga tezda javob berib, yordam yuklarini jo'natdi."]}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0023"] = {
+
+};

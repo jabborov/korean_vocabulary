@@ -320,7 +320,7 @@
     return out.length ? out : [{ lv: '', ko: item.ex, uz: '' }];
   }
   function examplesHtml(item){
-    return examplesFor(item).map((e, i, all) => `<div class="entry-ex-item${i && e.lv[0] !== all[i - 1].lv[0] ? ' new-grp' : ''}">${e.lv ? `<span class="entry-ex-lv">${e.lv}</span>` : ''}<div class="entry-ex">${esc(e.ko)}</div>${e.uz ? `<div class="entry-ex-uz" lang="uz">${esc(e.uz)}</div>` : ''}</div>`).join('');
+    return examplesFor(item).map((e, i, all) => `<div class="entry-ex-item${i && e.lv[0] !== all[i - 1].lv[0] ? ' new-grp' : ''}">${e.lv ? `<span class="entry-ex-lv">${e.lv}</span>` : ''}<div class="entry-ex">${koHtml(item, e)}</div>${e.uz ? `<div class="entry-ex-uz" lang="uz">${esc(e.uz)}</div>` : ''}</div>`).join('');
   }
 
   // ----- Synonyms / opposites (relations.js: topic -> word -> {syn, ant}) -----
@@ -475,6 +475,13 @@
   }
   window.addEventListener('storage', e => { if(e.key === 'vocab-today') applyToday(); });
   window.addEventListener('pageshow', applyToday);
+
+  // A Korean sentence with its words that are not in the TOPIK lists underlined (wordpopup.js);
+  // the original sentence is the word's B1 sentence (level index 2).
+  function koHtml(item, e){
+    return window.VocabWordPopup
+      ? VocabWordPopup.markSentence(topicKey, item.w, e.lv ? LEVELS.indexOf(e.lv) : 2, e.ko) : esc(e.ko);
+  }
 
   // Highlight the "Last word" card and set its button's label.
   function applyLast(){

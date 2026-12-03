@@ -80,3 +80,6 @@
   "거치다": {"syn": [{"w": "지나다", "uz": "o'tmoq"}, {"w": "경유하다", "uz": "orqali o'tmoq", "p": "verb", "def": "to pass through, via", "ex": ["서울을 경유했어요.", "이 버스는 시청을 경유해서 가요.", "이 비행기는 도쿄를 경유해서 뉴욕에 가요.", "부산에 가는 기차가 대전을 경유하기 때문에 중간에 친구를 만날 수 있었어요.", "직항편이 없어서 우리는 두 개의 도시를 경유하는 긴 여정 끝에 목적지에 도착했습니다.", "물류 비용을 절감하기 위해 여러 국가를 경유하는 기존 노선을 재검토하고 직항 해상 운송로를 개척하는 방안이 논의되고 있다."], "exUz": ["Seul orqali o'tdim.", "Bu avtobus shahar hokimiyati orqali o'tadi.", "Bu samolyot Tokio orqali o'tib Nyu-Yorkka boradi.", "Pusanga boradigan poyezd Tejon orqali o'tgani uchun yo'lda do'stim bilan uchrasha oldim.", "To'g'ridan-to'g'ri reys yo'qligi sababli, biz ikki shahar orqali o'tadigan uzoq yo'ldan so'ng manzilga yetib keldik.", "Logistika xarajatlarini kamaytirish uchun bir necha davlat orqali o'tadigan mavjud yo'nalishlarni qayta ko'rib chiqish va to'g'ridan-to'g'ri dengiz yo'llarini ochish masalasi muhokama qilinmoqda."]}]},
   "건네다": {"syn": [{"w": "주다", "uz": "bermoq"}, {"w": "전하다", "uz": "yetkazmoq"}], "ant": [{"w": "받다", "uz": "olmoq"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0059"] = {
+
+};

@@ -81,3 +81,6 @@
   "신제품": {"syn": [{"w": "신상품", "uz": "yangi mahsulot"}]},
   "신체": {"syn": [{"w": "몸", "uz": "tana"}, {"w": "육체", "uz": "jism", "p": "noun", "def": "the body, flesh", "ex": ["육체가 피곤해요.", "오래 일해서 육체가 많이 지쳤어요.", "운동은 육체뿐만 아니라 정신 건강에도 좋아요.", "육체가 건강해도 스트레스가 많으면 쉽게 병이 날 수 있대요.", "건강한 육체에 건강한 정신이 깃든다는 말처럼 몸과 마음은 서로 깊이 연결되어 있습니다.", "많은 철학자들은 육체와 정신을 분리된 실체로 보는 이원론에 의문을 제기하며 인간을 하나의 통합된 존재로 이해하고자 하였다."], "exUz": ["Jismim charchagan.", "Uzoq ishlaganim uchun jismim juda toliqdi.", "Sport nafaqat jism, balki ruhiy salomatlik uchun ham foydali.", "Jism sog'lom bo'lsa ham, stress ko'p bo'lsa osonlikcha kasal bo'lish mumkin ekan.", "Sog'lom tanda sog'lom aql bo'ladi degan gap kabi jism va ruh bir-biri bilan chuqur bog'langan.", "Ko'plab faylasuflar jism va ruhni alohida mohiyatlar deb biluvchi dualizmga shubha bildirib, insonni yaxlit mavjudot sifatida tushunishga intilganlar."]}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0104"] = {
+
+};

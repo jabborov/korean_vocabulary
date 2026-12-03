@@ -66,3 +66,6 @@
   "희생자": {"syn": [{"w": "피해자", "uz": "jabrlanuvchi"}]},
   "힘껏": {"syn": [{"w": "최대한", "uz": "imkon qadar", "p": "adverb", "def": "to the fullest, maximally", "ex": ["최대한 노력할게요.", "짐을 최대한 줄였어요.", "시간을 최대한 활용해서 공부했어요.", "휴가가 짧으니까 계획을 잘 세워서 최대한 많은 곳을 구경하려고 해요.", "우리는 고객의 불편을 최대한 줄이기 위해 서비스 절차를 전면 개선했습니다.", "한정된 예산을 최대한 효율적으로 집행하기 위해서는 사업의 우선순위를 명확히 설정하는 것이 선행되어야 한다."], "exUz": ["Imkon qadar harakat qilaman.", "Yukimni imkon qadar kamaytirdim.", "Vaqtdan imkon qadar unumli foydalanib o'qidim.", "Ta'til qisqa bo'lgani uchun rejani yaxshi tuzib, imkon qadar ko'p joyni ko'rmoqchiman.", "Mijozlarning noqulayligini imkon qadar kamaytirish uchun xizmat tartibini to'liq takomillashtirdik.", "Cheklangan byudjetdan imkon qadar samarali foydalanish uchun avvalo loyihalarning ustuvorligini aniq belgilab olish lozim."]}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0145"] = {
+
+};

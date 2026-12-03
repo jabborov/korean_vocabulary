@@ -85,3 +85,6 @@
   "변호사": {"ant": [{"w": "검사", "uz": "prokuror"}]},
   "별로": {"syn": [{"w": "그다지", "uz": "unchalik", "p": "adverb", "def": "not very, not that", "ex": ["그다지 춥지 않아요.", "이 식당 음식은 그다지 비싸지 않아요.", "그 영화는 그다지 재미있지 않았어요.", "그 책은 유명하지만 내용이 어려워서 그다지 재미있게 읽지는 못했어요.", "그는 시험 결과에 대해 그다지 걱정하지 않는 듯 평소처럼 여유로운 모습을 보였습니다.", "단기적인 수치상의 개선은 정책의 근본적인 효과를 판단하는 데 그다지 신뢰할 만한 지표가 되지 못한다."], "exUz": ["Unchalik sovuq emas.", "Bu restoranning taomlari unchalik qimmat emas.", "O'sha film unchalik qiziqarli emas edi.", "U kitob mashhur bo'lsa-da, mazmuni qiyin bo'lgani uchun uni unchalik qiziqib o'qiy olmadim.", "U imtihon natijasi haqida unchalik xavotir olmayotgandek, odatdagidek xotirjam ko'rinardi.", "Qisqa muddatli raqamlardagi yaxshilanish siyosatning asosiy samarasini baholashda unchalik ishonchli ko'rsatkich bo'la olmaydi."]}, {"w": "그리", "uz": "u qadar"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0022"] = {
+
+};

@@ -89,3 +89,6 @@
   "노총각": {"ant": [{"w": "노처녀", "uz": "keksa qiz"}]},
   "녹다": {"ant": [{"w": "얼다", "uz": "muzlamoq"}, {"w": "굳다", "uz": "qotmoq", "p": "verb", "def": "to harden, to solidify", "ex": ["시멘트가 굳었어요.", "밥이 식어서 딱딱하게 굳었어요.", "냉장고에 넣었더니 버터가 딱딱하게 굳었어요.", "페인트가 완전히 굳기 전에 벽을 만지면 자국이 남으니까 하루 정도 기다려야 해요.", "용암이 식어서 굳으면 단단한 암석이 되는데, 제주도의 현무암도 이렇게 만들어졌습니다.", "한번 굳어진 사회적 관행은 그 비합리성이 명백히 드러난 뒤에도 쉽게 바뀌지 않는데, 이는 기득권의 저항과 구성원들의 관성이 결합되기 때문이다."], "exUz": ["Sement qotdi.", "Guruch sovib, qattiq qotib qoldi.", "Muzlatgichga qo'ygan edim, sariyog' qattiq qotib qoldi.", "Bo'yoq to'liq qotmasdan devorni ushlasangiz, iz qoladi, shuning uchun bir kuncha kutish kerak.", "Lava sovib qotganda qattiq tog' jinsiga aylanadi, Chejudo bazaltlari ham shunday hosil bo'lgan.", "Bir marta qotib qolgan ijtimoiy odatlar ularning asossizligi yaqqol namoyon bo'lganidan keyin ham oson o'zgarmaydi, chunki imtiyozli guruhlarning qarshiligi va jamiyat a'zolarining inersiyasi birlashadi."]}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0071"] = {
+
+};

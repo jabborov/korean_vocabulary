@@ -83,3 +83,6 @@
   "수상": {"syn": [{"w": "총리", "uz": "bosh vazir", "p": "noun", "def": "prime minister", "ex": ["총리가 연설했어요.", "총리가 오늘 외국을 방문해요.", "새 총리가 오늘 임명되었어요.", "총리가 갑자기 사임을 발표해서 정치권이 크게 혼란스러워졌어요.", "총리는 기자 회견을 열고 물가 안정을 위한 정부의 종합 대책을 발표했습니다.", "의원내각제 국가에서 총리는 의회의 신임에 기반하여 행정부를 이끌기 때문에, 연립 정부의 균열은 곧바로 총리의 지위를 위협하게 된다."], "exUz": ["Bosh vazir nutq so'zladi.", "Bosh vazir bugun xorijga tashrif buyuradi.", "Yangi bosh vazir bugun tayinlandi.", "Bosh vazir to'satdan iste'foga chiqishini e'lon qilgani uchun siyosiy doiralarda katta sarosima yuz berdi.", "Bosh vazir matbuot anjumani o'tkazib, narxlarni barqarorlashtirish bo'yicha hukumatning kompleks choralarini e'lon qildi.", "Parlamentar boshqaruv tizimidagi davlatlarda bosh vazir parlament ishonchiga tayanib ijroiya hokimiyatni boshqargani uchun koalitsion hukumatdagi parokandalik darhol bosh vazirning mavqeiga tahdid soladi."]}]},
   "수선": {"syn": [{"w": "수리", "uz": "ta'mirlash"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0101"] = {
+
+};

@@ -91,3 +91,6 @@
   "대기업": {"ant": [{"w": "중소기업", "uz": "kichik korxona"}]},
   "대다": {"ant": [{"w": "떼다", "uz": "ajratmoq"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0074"] = {
+
+};

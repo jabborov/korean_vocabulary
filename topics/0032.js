@@ -90,3 +90,6 @@
   "아프다": {"ant": [{"w": "건강하다", "uz": "sog'lom"}]},
   "아홉": {"syn": [{"w": "구", "uz": "to'qqiz"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0032"] = {
+
+};

@@ -87,3 +87,6 @@
   "퍼센트": {"syn": [{"w": "프로", "uz": "foiz (so'zlashuvda)", "p": "noun", "def": "percent (colloquial)", "ex": ["오십 프로 할인이에요.", "배터리가 십 프로 남았어요.", "저는 그 말을 백 프로 믿어요.", "이번 시험은 구십 프로 이상 맞혀야 합격입니다.", "그 계획이 성공할 가능성은 솔직히 삼십 프로도 안 된다고 생각합니다.", "전문가들은 내년 물가 상승률이 삼 프로를 넘을 것으로 예상하며 가계 부담이 커질 것을 우려하고 있습니다."], "exUz": ["Ellik foiz chegirma.", "Batareyada o'n foiz qoldi.", "Men bu gapga yuz foiz ishonaman.", "Bu imtihondan o'tish uchun to'qson foizdan ko'prog'ini to'g'ri bajarish kerak.", "Ochig'i, bu reja muvaffaqiyatli bo'lish ehtimoli o'ttiz foizga ham yetmaydi deb o'ylayman.", "Mutaxassislar kelasi yili inflyatsiya uch foizdan oshishini kutib, oilalar yuki ortishidan xavotirda."]}]},
   "페이지": {"syn": [{"w": "쪽", "uz": "sahifa"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0052"] = {
+
+};

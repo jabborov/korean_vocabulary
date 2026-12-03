@@ -87,3 +87,6 @@
   "제작": {"syn": [{"w": "생산", "uz": "ishlab chiqarish"}]},
   "제품": {"syn": [{"w": "상품", "uz": "mahsulot"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0126"] = {
+
+};

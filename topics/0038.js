@@ -84,3 +84,6 @@
   "웃기다": {"syn": [{"w": "재미있다", "uz": "qiziqarli"}]},
   "웃다": {"ant": [{"w": "울다", "uz": "yig'lamoq"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0038"] = {
+
+};

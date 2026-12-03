@@ -63,3 +63,6 @@
   "흐리다": {"ant": [{"w": "맑다", "uz": "ochiq"}]},
   "흰색": {"syn": [{"w": "하얀색", "uz": "oq rang"}, {"w": "백색", "uz": "oq rang", "p": "noun", "def": "white (color)", "ex": ["백색 셔츠를 입었어요.", "눈이 와서 세상이 백색이에요.", "이 방은 벽이 모두 백색이에요.", "백색 옷은 깨끗해 보이지만 금방 더러워져서 자주 빨아야 해요.", "백색은 깨끗하고 순수한 느낌을 주기 때문에 병원이나 실험실 같은 공간에 주로 사용됩니다.", "백색 소음은 특정 주파수에 치우치지 않은 고른 소리로서, 주변의 불규칙한 소음을 가려 주어 집중력과 수면의 질을 높이는 데 활용된다."], "exUz": ["Oq rangli ko'ylak kiydim.", "Qor yog'ib, dunyo oq rangga burkandi.", "Bu xonaning devorlari hammasi oq rangda.", "Oq rangli kiyim toza ko'rinadi, lekin tez kirlangani uchun tez-tez yuvish kerak.", "Oq rang toza va pokiza taassurot uyg'otgani uchun asosan kasalxona yoki laboratoriya kabi joylarda ishlatiladi.", "Oq shovqin muayyan chastotaga og'maydigan bir tekis tovush bo'lib, atrofdagi tartibsiz shovqinlarni bosib, diqqat va uyqu sifatini oshirishda qo'llaniladi."]}], "ant": [{"w": "검은색", "uz": "qora rang"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0056"] = {
+
+};

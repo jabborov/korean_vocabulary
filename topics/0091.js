@@ -85,3 +85,6 @@
   "부주의": {"ant": [{"w": "주의", "uz": "ehtiyotkorlik"}]},
   "부지런히": {"syn": [{"w": "열심히", "uz": "tirishib"}, {"w": "꾸준히", "uz": "muntazam"}], "ant": [{"w": "게을리", "uz": "dangasalik bilan", "p": "adverb", "def": "lazily, negligently", "ex": ["공부를 게을리 하면 안 돼요.", "숙제를 게을리 해서 선생님께 혼났어요.", "운동을 게을리 했더니 건강이 나빠졌어요.", "공부를 게을리 하면 나중에 후회할 테니까 지금부터 꾸준히 하는 게 좋아요.", "맡은 업무를 게을리 한 직원은 결국 회사에서 경고를 받았습니다.", "안전 점검을 게을리 한 결과가 대형 사고로 이어질 수 있다는 점에서 관리자의 책임은 결코 가볍다고 할 수 없다."], "exUz": ["Darsga dangasalik bilan qarash mumkin emas.", "Uy vazifasini dangasalik bilan qilganim uchun o'qituvchidan tanbeh eshitdim.", "Sportga dangasalik bilan qaraganim uchun sog'ligim yomonlashdi.", "Darsga dangasalik qilsangiz, keyin afsuslanasiz, shuning uchun hozirdan muntazam shug'ullangan ma'qul.", "Topshirilgan ishga dangasalik bilan yondashgan xodim oxir-oqibat kompaniyadan ogohlantirish oldi.", "Xavfsizlik tekshiruvini dangasalik bilan e'tiborsiz qoldirish katta falokatga olib kelishi mumkinligi sababli rahbarning mas'uliyati hech qachon yengil emas."]}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0091"] = {
+
+};

@@ -79,3 +79,6 @@
   "스물": {"syn": [{"w": "이십", "uz": "yigirma (20)"}]},
   "스포츠": {"syn": [{"w": "운동", "uz": "sport"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0029"] = {
+
+};

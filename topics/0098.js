@@ -84,3 +84,6 @@
   "성공": {"ant": [{"w": "실패", "uz": "muvaffaqiyatsizlik"}]},
   "성명": {"syn": [{"w": "이름", "uz": "ism-sharif"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0098"] = {
+
+};

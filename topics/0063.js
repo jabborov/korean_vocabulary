@@ -85,3 +85,6 @@
   "관계자": {"syn": [{"w": "담당자", "uz": "mas'ul shaxs"}]},
   "관광": {"syn": [{"w": "여행", "uz": "sayohat"}, {"w": "구경", "uz": "tomosha", "p": "noun", "def": "sightseeing, watching", "ex": ["시내 구경을 했어요.", "어제 친구와 불꽃놀이 구경을 했어요.", "주말에 친구와 시장 구경을 갔어요.", "서울에 처음 온 친구에게 시내 구경을 시켜 주느라 하루 종일 걸었어요.", "외국인 관광객들은 고궁 구경을 마친 후 전통 음식을 맛보며 한국 문화를 체험했습니다.", "단순한 구경에 그치는 관광에서 벗어나 지역 주민의 삶과 문화를 깊이 체험하는 방식의 여행이 새로운 흐름으로 자리 잡고 있다."], "exUz": ["Shahar markazini tomosha qildim.", "Kecha do'stim bilan mushakbozlikni tomosha qildim.", "Dam olish kuni do'stim bilan bozorni tomosha qilishga bordim.", "Seulga birinchi marta kelgan do'stimga shaharni ko'rsatish uchun kun bo'yi yurdik.", "Chet ellik sayyohlar qadimiy saroyni tomosha qilib bo'lgach, milliy taomlarni tatib ko'rib, Koreya madaniyatini his qilishdi.", "Oddiy tomosha bilan cheklanadigan turizmdan voz kechib, mahalliy aholi hayoti va madaniyatini chuqur his qiladigan sayohat usuli yangi tendensiya sifatida o'rnashmoqda."]}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0063"] = {
+
+};

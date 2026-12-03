@@ -77,3 +77,6 @@
   "소극적": {"ant": [{"w": "적극적", "uz": "faol"}]},
   "소년": {"ant": [{"w": "소녀", "uz": "qizcha", "p": "noun", "def": "young girl", "ex": ["소녀가 웃어요.", "소녀가 꽃을 들고 있어요.", "그 소녀는 피아노를 잘 쳐요.", "그 소녀는 매일 아침 공원에서 강아지와 함께 산책을 해요.", "작은 마을에 사는 한 소녀가 꿈을 이루기 위해 도시로 떠나는 이야기가 많은 사람들을 감동시켰습니다.", "전쟁의 참상을 한 소녀의 시선으로 그려 낸 그 일기는 수많은 언어로 번역되어 인류 보편의 양심을 일깨우는 기록으로 자리매김하였다."], "exUz": ["Qizcha kulyapti.", "Qizcha qo'lida gul ushlab turibdi.", "U qizcha pianinoni yaxshi chaladi.", "O'sha qizcha har kuni ertalab bog'da kuchukchasi bilan sayr qiladi.", "Kichik qishloqda yashovchi bir qizchaning orzusini amalga oshirish uchun shaharga ketishi haqidagi hikoya ko'pchilikni ta'sirlantirdi.", "Urush dahshatlarini bir qizchaning nigohi orqali tasvirlagan o'sha kundalik ko'plab tillarga tarjima qilinib, insoniyatning umumiy vijdonini uyg'otuvchi hujjat sifatida o'z o'rnini topdi."]}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0099"] = {
+
+};

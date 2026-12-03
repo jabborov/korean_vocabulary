@@ -80,3 +80,6 @@
   "스님": {"syn": [{"w": "승려", "uz": "rohib", "p": "noun", "def": "Buddhist monk", "ex": ["절에 승려가 있어요.", "승려가 조용히 걸어가요.", "승려들이 아침마다 기도를 해요.", "산에 있는 절에 갔더니 승려 한 분이 따뜻한 차를 대접해 주셨어요.", "그 승려는 평생 산속 절에서 수행하며 가난한 사람들을 돕는 데 힘썼습니다.", "고려 시대의 승려들은 종교 지도자일 뿐 아니라 학문과 예술을 이끄는 지식인 계층으로서 당대 문화 발전에 지대한 영향을 끼쳤다."], "exUz": ["Ibodatxonada rohib bor.", "Rohib jimgina yurib ketyapti.", "Rohiblar har kuni ertalab ibodat qiladi.", "Tog'dagi ibodatxonaga borsam, bir rohib bizni issiq choy bilan mehmon qildi.", "U rohib butun umr tog'dagi ibodatxonada riyozat chekib, kambag'allarga yordam berishga harakat qildi.", "Koryo davridagi rohiblar diniy rahbar bo'libgina qolmay, ilm va san'atga yo'l ko'rsatuvchi ziyolilar qatlami sifatida o'z davri madaniyati taraqqiyotiga ulkan ta'sir ko'rsatgan."]}]},
   "스스로": {"syn": [{"w": "혼자", "uz": "yolg'iz"}, {"w": "직접", "uz": "o'zi"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0102"] = {
+
+};

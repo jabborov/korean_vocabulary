@@ -86,3 +86,6 @@
   "신": {"syn": [{"w": "신발", "uz": "poyabzal"}]},
   "신다": {"ant": [{"w": "벗다", "uz": "yechmoq"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0030"] = {
+
+};

@@ -92,3 +92,6 @@
   "묶다": {"syn": [{"w": "매다", "uz": "bog'lamoq"}], "ant": [{"w": "풀다", "uz": "yechmoq"}]},
   "문구": {"syn": [{"w": "문방구", "uz": "yozuv buyumlari", "p": "noun", "def": "stationery store, stationery", "ex": ["문방구에서 연필을 샀어요.", "문방구에서 공책과 지우개를 샀어요.", "학교 앞 문방구에는 장난감도 많아요.", "학교 앞 문방구 아주머니는 우리 이름을 다 기억하실 만큼 아이들과 친하셨어요.", "어린 시절 학교 앞 문방구는 학용품뿐 아니라 군것질거리까지 파는 아이들의 놀이터였습니다.", "대형 할인점과 온라인 쇼핑의 확산으로 동네 문방구가 급격히 사라지면서, 그곳에 얽힌 세대의 추억 또한 함께 퇴색해 가고 있다."], "exUz": ["Yozuv buyumlari do'konidan qalam sotib oldim.", "Yozuv buyumlari do'konidan daftar va o'chirg'ich sotib oldim.", "Maktab oldidagi yozuv buyumlari do'konida o'yinchoqlar ham ko'p.", "Maktab oldidagi yozuv buyumlari do'konining sotuvchi xolasi bizning ismlarimizni hammasini eslab qoladigan darajada bolalar bilan yaqin edilar.", "Bolaligimizda maktab oldidagi yozuv buyumlari do'koni o'quv qurollaridan tashqari shirinliklar ham sotadigan bolalar o'yingohi edi.", "Yirik chegirma do'konlari va onlayn savdoning kengayishi bilan mahalladagi yozuv buyumlari do'konlari tez yo'qolib, ular bilan bog'liq avlodning xotiralari ham birga xiralashmoqda."]}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0084"] = {
+
+};

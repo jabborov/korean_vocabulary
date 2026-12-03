@@ -82,3 +82,6 @@
   "칠십": {"syn": [{"w": "일흔", "uz": "yetmish"}]},
   "카페": {"syn": [{"w": "커피숍", "uz": "kofexona"}, {"w": "찻집", "uz": "choyxona"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0050"] = {
+
+};

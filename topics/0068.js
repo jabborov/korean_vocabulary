@@ -87,3 +87,6 @@
   "깨닫다": {"syn": [{"w": "알다", "uz": "bilmoq"}, {"w": "느끼다", "uz": "his qilmoq"}]},
   "깨뜨리다": {"syn": [{"w": "깨다", "uz": "sindirmoq"}, {"w": "부수다", "uz": "buzmoq", "p": "verb", "def": "to destroy, to demolish", "ex": ["오래된 집을 부쉈어요.", "새 도로를 만들려고 오래된 담을 부쉈어요.", "재개발을 위해 낡은 건물들을 부수고 있습니다.", "그 마을은 전통 가옥들을 부수고 현대식 건물을 지으려는 계획에 반대하여 주민들이 서명 운동을 벌였습니다.", "적군은 퇴각하면서 다리를 부수어 추격을 막으려고 했지만 결국 실패하고 말았습니다.", "역사적 건축물을 부수고 그 자리에 상업 시설을 세우는 개발 방식은 단기적 경제 이익을 가져올지는 몰라도, 도시의 정체성과 집단 기억을 돌이킬 수 없이 훼손한다."], "exUz": ["Eski uyni buzdik.", "Yangi yo'l qurish uchun eski devorni buzdik.", "Qayta qurish uchun eski binolarni buzishmoqda.", "O'sha qishloqda an'anaviy uylarni buzib, zamonaviy binolar qurish rejasiga qarshi aholi imzo to'plash kampaniyasini o'tkazdi.", "Dushman qo'shini chekinayotib ta'qibni to'xtatish uchun ko'prikni buzmoqchi bo'ldi, biroq oxir-oqibat muvaffaqiyatsizlikka uchradi.", "Tarixiy binolarni buzib, o'rniga savdo inshootlarini qurish usuli qisqa muddatli iqtisodiy foyda keltirishi mumkin, biroq shaharning o'ziga xosligi va jamoaviy xotirasiga qaytarib bo'lmas zarar yetkazadi."]}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0068"] = {
+
+};

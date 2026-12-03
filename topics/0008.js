@@ -84,3 +84,6 @@
   "길": {"syn": [{"w": "도로", "uz": "yo'l"}]},
   "길다": {"ant": [{"w": "짧다", "uz": "qisqa"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0008"] = {
+
+};

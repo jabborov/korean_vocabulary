@@ -83,3 +83,6 @@
   "성함": {"syn": [{"w": "이름", "uz": "ism"}]},
   "세계": {"syn": [{"w": "세상", "uz": "dunyo"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0027"] = {
+
+};

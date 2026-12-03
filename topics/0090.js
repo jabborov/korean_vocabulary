@@ -77,3 +77,6 @@
   "복": {"syn": [{"w": "행운", "uz": "omad"}], "ant": [{"w": "불행", "uz": "baxtsizlik"}]},
   "복습": {"ant": [{"w": "예습", "uz": "oldindan tayyorlanish"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0090"] = {
+
+};

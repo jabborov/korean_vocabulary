@@ -80,3 +80,6 @@
   "앉히다": {"ant": [{"w": "세우다", "uz": "turg'izmoq"}]},
   "알아듣다": {"syn": [{"w": "이해하다", "uz": "tushunmoq"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0107"] = {
+
+};

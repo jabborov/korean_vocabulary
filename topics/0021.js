@@ -83,3 +83,6 @@
   "밝다": {"syn": [{"w": "환하다", "uz": "yorug'", "p": "adjective", "def": "bright, light", "ex": ["방이 환해요.", "아침에 해가 떠서 밖이 환해요.", "창문을 여니까 방 안이 환해졌어요.", "새 전등으로 바꾸니까 거실이 전보다 훨씬 환해졌어요.", "도시의 밤거리는 화려한 네온사인으로 대낮처럼 환하게 빛나고 있었습니다.", "자연광이 환하게 들어오도록 설계된 업무 공간은 구성원의 집중력과 정서적 안정에 긍정적인 영향을 미친다는 연구 결과가 있다."], "exUz": ["Xona yorug'.", "Ertalab quyosh chiqqani uchun tashqari yorug'.", "Derazani ochganimda xona ichi yorug' bo'ldi.", "Yangi chiroqqa almashtirgandan keyin mehmonxona avvalgidan ancha yorug' bo'lib qoldi.", "Shaharning tungi ko'chalari yorqin neon chiroqlar bilan kunduzgidek yorug' porlab turardi.", "Tabiiy yorug'lik yaxshi tushadigan qilib loyihalangan ish joylari xodimlarning diqqatini jamlash va ruhiy barqarorligiga ijobiy ta'sir ko'rsatishi haqida tadqiqot natijalari mavjud."]}], "ant": [{"w": "어둡다", "uz": "qorong'i"}]},
   "밤": {"ant": [{"w": "낮", "uz": "kunduz"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0021"] = {
+
+};

@@ -79,3 +79,6 @@
   "하나": {"syn": [{"w": "일", "uz": "bir"}, {"w": "한", "uz": "bir"}]},
   "하늘": {"ant": [{"w": "땅", "uz": "yer"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0053"] = {
+
+};

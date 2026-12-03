@@ -89,3 +89,6 @@
   "던지다": {"ant": [{"w": "받다", "uz": "ilib olmoq"}]},
   "덜": {"ant": [{"w": "더", "uz": "ko'proq"}, {"w": "더욱", "uz": "yanada"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0075"] = {
+
+};

@@ -182,7 +182,11 @@
       const row = document.createElement('div');
       row.className = 'rw-ex-item' + (i && e.lv[0] !== f.exs[i - 1].lv[0] ? ' new-grp' : '');   // gap only before a new group
       if(e.lv){ const lv = document.createElement('span'); lv.className = 'rw-ex-lv'; lv.textContent = e.lv; row.appendChild(lv); }
-      const ko = document.createElement('div'); ko.className = 'rw-ex'; ko.textContent = e.ko; row.appendChild(ko);
+      const ko = document.createElement('div'); ko.className = 'rw-ex';
+      // words not in the TOPIK lists are underlined (wordpopup.js); the original sentence is the B1 one
+      if(window.VocabWordPopup) ko.innerHTML = window.VocabWordPopup.markSentence(entry.topicKey, it.w, e.lv ? LEVELS.indexOf(e.lv) : 2, e.ko);
+      else ko.textContent = e.ko;
+      row.appendChild(ko);
       if(e.uz){ const uz = document.createElement('div'); uz.className = 'rw-ex-uz'; uz.lang = 'uz'; uz.textContent = e.uz; row.appendChild(uz); }
       exs.appendChild(row);
     });

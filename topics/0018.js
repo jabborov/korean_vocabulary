@@ -87,3 +87,6 @@
   "메시지": {"syn": [{"w": "문자", "uz": "xabar (SMS)"}]},
   "명": {"syn": [{"w": "사람", "uz": "kishi, odam"}, {"w": "분", "uz": "kishi (hurmat)"}]}
 };
+(window.VOCAB_UNLISTED = window.VOCAB_UNLISTED || {})["0018"] = {
+
+};
