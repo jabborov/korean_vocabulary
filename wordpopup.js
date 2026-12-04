@@ -58,14 +58,14 @@
   .wp-rel-label{ font-family:'JetBrains Mono',monospace; font-size:11px; text-transform:uppercase; letter-spacing:.04em; color:var(--accent); }
   .wp-rel-w{ font-family:'Noto Sans KR','Inter',sans-serif; }
   a.wp-rel-w, button.wp-rel-w{ font:inherit; font-family:'Noto Sans KR','Inter',sans-serif; color:var(--text); background:none; border:none; padding:0; cursor:pointer;
-    text-decoration:underline dotted; text-decoration-thickness:1.5px; text-underline-offset:4px; text-decoration-color:var(--muted); }
-  a.wp-rel-w:hover{ color:var(--accent); text-decoration-color:var(--accent); }
-  button.wp-rel-w.unl-rel{ color:var(--ok, #3E9B63); text-decoration-color:var(--ok, #3E9B63); }
+    -webkit-appearance:none; appearance:none; border-radius:0; text-decoration:none; border-bottom:1.5px dotted var(--muted); padding-bottom:1px; }
+  a.wp-rel-w:hover{ color:var(--accent); border-bottom-color:var(--accent); }
+  button.wp-rel-w.unl-rel{ color:var(--ok, #3E9B63); border-bottom-color:var(--ok, #3E9B63); }
   button.wp-rel-w.unl-rel:hover{ opacity:.8; }
   .wp-rel-uz{ color:var(--muted); font-size:12.5px; margin-left:3px; }
   /* a word of an example sentence that is not in the TOPIK lists (click: details) */
   .unl-word{ font:inherit; color:inherit; background:none; border:none; padding:0; margin:0; cursor:pointer;
-    text-decoration:underline dotted; text-decoration-color:var(--ok, #3E9B63); text-decoration-thickness:1.5px; text-underline-offset:4px; }
+    -webkit-appearance:none; appearance:none; border-radius:0; text-decoration:none; border-bottom:1.5px dotted var(--ok, #3E9B63); padding-bottom:1px; line-height:inherit; }
   .unl-word:hover, .unl-word:focus-visible{ color:var(--ok, #3E9B63); }
   .wp-link{ display:inline-block; margin-top:14px; font-family:'JetBrains Mono',monospace; font-size:12.5px; color:var(--accent); }
   .wp-link:hover{ text-decoration:underline; }

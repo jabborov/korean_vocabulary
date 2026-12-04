@@ -70,9 +70,9 @@
   .td-related{ display:inline-flex; flex-wrap:wrap; gap:4px 10px; font-size:13.5px; }
   .td-rel-label{ font-family:'JetBrains Mono',monospace; font-size:11px; text-transform:uppercase; letter-spacing:.04em; color:var(--accent); }
   .td-rel-word{ font:inherit; font-family:'Noto Sans KR','Inter',sans-serif; color:var(--text); background:none; border:none; padding:0; cursor:pointer;
-    text-decoration:underline dotted; text-underline-offset:3px; text-decoration-color:var(--muted); }
+    -webkit-appearance:none; appearance:none; border-radius:0; text-decoration:none; border-bottom:1.5px dotted var(--muted); padding-bottom:1px; }
   .td-rel-word:hover{ color:var(--accent); }
-  .td-rel-word.td-rel-extra{ color:var(--ok, #3E9B63); }
+  .td-rel-word.td-rel-extra{ color:var(--ok, #3E9B63); border-bottom-color:var(--ok, #3E9B63); }
   .td-rel-word .td-rel-uz{ color:var(--muted); font-size:12.5px; margin-left:3px; }
   .td-remove{ margin-left:auto; background:none; border:1px solid var(--line); border-radius:6px; color:var(--muted);
     font-size:12px; padding:2px 8px; cursor:pointer; font-family:'JetBrains Mono',monospace; }

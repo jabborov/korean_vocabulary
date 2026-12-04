@@ -86,9 +86,9 @@
   .rw-rel{ display:inline-flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; font-size:14px; }
   /* Each synonym / opposite opens its details (wordpopup.js); dotted underline = clickable, green = not in the word list */
   .rw-rel-word{ background:none; border:none; padding:0; font-family:'Noto Sans KR','Inter',sans-serif; font-size:15px; color:var(--text);
-    cursor:pointer; text-decoration:underline dotted; text-decoration-color:var(--muted); text-underline-offset:4px; text-decoration-thickness:1.5px; }
-  .rw-rel-word:hover{ color:var(--accent); text-decoration-color:var(--accent); }
-  .rw-rel-word.rw-rel-extra{ color:var(--ok, #3E9B63); text-decoration-color:var(--ok, #3E9B63); }
+    cursor:pointer; -webkit-appearance:none; appearance:none; border-radius:0; text-decoration:none; border-bottom:1.5px dotted var(--muted); padding-bottom:1px; }
+  .rw-rel-word:hover{ color:var(--accent); border-bottom-color:var(--accent); }
+  .rw-rel-word.rw-rel-extra{ color:var(--ok, #3E9B63); border-bottom-color:var(--ok, #3E9B63); }
   .rw-rel-word.rw-rel-extra:hover{ opacity:.8; }
   .rw-missing{ font-size:14px; color:var(--muted); }
   .rw-actions{ display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;
