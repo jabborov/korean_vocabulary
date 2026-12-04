@@ -588,7 +588,7 @@ async function load(url){
     const vocab = new Set(Object.values(D).flatMap(x => x.words.map(y => y.w)));
     // every base has details and is really missing from the lists
     for (const [b, u] of Object.entries(U.words))
-      assert.ok(!vocab.has(b) && u.p && /^[ABC][12]$/.test(u.lv) && u.def && u.uz && u.ex.length === 6 && u.exUz.length === 6 && u.ex.every(Boolean) && u.exUz.every(Boolean), 'details for ' + b);
+      assert.ok(!vocab.has(b) && u.p && !('lv' in u) && u.def && u.uz && u.ex.length === 6 && u.exUz.length === 6 && u.ex.every(Boolean) && u.exUz.every(Boolean), 'details for ' + b);
     // every marked word is underlined, and the sentences read the same as before
     const marked = Object.values(U.marks).flat(2);
     assert.ok(marked.length > 0 && marked.every(([sf, b]) => U.words[b]));
@@ -603,7 +603,7 @@ async function load(url){
     assert.strictEqual(q('#wp-title').textContent, 'Not in the Word List');
     assert.strictEqual(q('.wp-word').textContent, base);
     assert.strictEqual(q('.wp-pos').textContent, info.p);
-    assert.strictEqual(q('.wp-lv').textContent, 'CEFR ' + info.lv);
+    assert.ok(!q('.wp-lv') && !/CEFR/.test(wp.textContent), 'no CEFR level');
     assert.strictEqual(q('.wp-def').textContent, info.def);
     assert.strictEqual(q('.wp-tr').textContent, info.uz);
     assert.deepStrictEqual(qa('.wp-ex-lv'), ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
@@ -612,6 +612,34 @@ async function load(url){
     if ((info.syn || []).length) assert.ok(qa('.wp-rel-label').includes('Synonyms'));
     t.document.dispatchEvent(new t.KeyboardEvent('keydown', { key: 'Escape' }));
     assert.ok(!wp.classList.contains('open'));
+    // its synonyms/opposites: a listed one links to its vocabulary entry, an unlisted one is green and opens its details
+    const wordTopic = {};
+    Object.keys(D).forEach(k => D[k].words.forEach(it => { if (!(it.w in wordTopic)) wordTopic[it.w] = k; }));
+    const rels = Object.entries(U.words).flatMap(([b, u]) => ['syn', 'ant'].flatMap(kd => (u[kd] || []).map(r => ({ b, r }))));
+    const listedRel = rels.find(x => wordTopic[x.r.w]), greenRel = rels.find(x => !wordTopic[x.r.w] && U.rel && U.rel[x.r.w]);
+    assert.ok(listedRel && greenRel, 'popups with a listed and a green synonym');
+    t.VocabWordPopup.openUnlisted('0001', listedRel.b);
+    const link = [...wp.querySelectorAll('a.wp-rel-w')].find(a => a.textContent === listedRel.r.w);
+    assert.ok(link, 'listed synonym is a link');
+    assert.strictEqual(link.getAttribute('href'), `topic.html?topic=${wordTopic[listedRel.r.w]}&q=${encodeURIComponent(listedRel.r.w)}`);
+    t.VocabWordPopup.openUnlisted('0001', greenRel.b);
+    const green = [...wp.querySelectorAll('button.wp-rel-w.unl-rel')].find(x => x.textContent === greenRel.r.w);
+    assert.ok(green, 'unlisted synonym is green');
+    green.click();
+    const gi = U.rel[greenRel.r.w];
+    assert.ok(wp.classList.contains('open'));
+    assert.strictEqual(q('#wp-title').textContent, 'Not in the Word List');
+    assert.strictEqual(q('.wp-word').textContent, greenRel.r.w);
+    assert.strictEqual(q('.wp-def').textContent, gi.def);
+    assert.deepStrictEqual(qa('.wp-ex-lv'), ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']);
+    assert.deepStrictEqual(qa('.wp-ex'), gi.ex);
+    assert.deepStrictEqual(qa('.wp-ex-uz'), gi.exUz);
+    // every unlisted synonym/opposite has details
+    for (const { r } of rels) {
+      const lf = wordTopic[r.w] || ['하다', '되다', '스럽다', '시키다', '히', '에', '적'].some(sf => r.w.endsWith(sf) && wordTopic[r.w.slice(0, -sf.length)]);
+      assert.ok(lf || U.words[r.w] || (U.rel[r.w] && U.rel[r.w].ex.length === 6 && U.rel[r.w].exUz.length === 6), 'details for ' + r.w);
+    }
+    t.document.getElementById('wp-close').click();
     // with no level group the original sentence (= B1) is underlined too
     store['vocab-levels'] = '[]';
     t = await load('topic.html?topic=0001');

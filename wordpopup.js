@@ -9,9 +9,11 @@
 // Words in the Korean example sentences that are not in the TOPIK I / II lists (window.VOCAB_UNLISTED, from the
 // topic files) get a dotted underline: VocabWordPopup.markSentence(topicKey, headword, level, sentence) returns the
 // sentence's HTML; clicking an underlined word opens a "Not in the Word List" popup with its part of speech,
-// CEFR level, English and Uzbek meanings, synonyms/opposites and A1–C2 examples with Uzbek.
-//   VOCAB_UNLISTED[topic] = { marks: {headword: [[[surface, base], …] for A1 … C2]},
-//                             words: {base: {p, lv, def, uz, syn: [{w, uz}], ant: [{w, uz}], ex: [6], exUz: [6]}} }
+// English and Uzbek meanings, synonyms/opposites and A1–C2 examples with Uzbek.
+// Its synonyms/opposites: one in the TOPIK lists links to its vocabulary entry; one that is not is green with a
+// dotted underline and opens its own details (from `words`, or from `rel`: {p, def, uz, ex, exUz}).
+//   VOCAB_UNLISTED[topic] = { marks: {headword: [[[surface, base], …] for A1 … C2]}, rel: {word: {…}},
+//                             words: {base: {p, def, uz, syn: [{w, uz}], ant: [{w, uz}], ex: [6], exUz: [6]}} }
 (function(){
   const DATA = window.VOCAB_DATA || {};
   const LEVELS = ['A1','A2','B1','B2','C1','C2'];
@@ -51,11 +53,15 @@
   .wp-ex-lv::before{ content:"["; } .wp-ex-lv::after{ content:"]"; }
   .wp-ex-uz{ font-size:13.5px; color:var(--text); margin-top:4px; }
   .wp-ex-uz::before{ content:"[UZ]"; }
-  .wp-lv{ font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--muted); border:1px solid var(--line); border-radius:4px; padding:2px 8px; }
   .wp-rels{ display:flex; flex-wrap:wrap; gap:4px 16px; margin-top:8px; font-size:14px; }
   .wp-rel{ display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; }
   .wp-rel-label{ font-family:'JetBrains Mono',monospace; font-size:11px; text-transform:uppercase; letter-spacing:.04em; color:var(--accent); }
   .wp-rel-w{ font-family:'Noto Sans KR','Inter',sans-serif; }
+  a.wp-rel-w, button.wp-rel-w{ font:inherit; font-family:'Noto Sans KR','Inter',sans-serif; color:var(--text); background:none; border:none; padding:0; cursor:pointer;
+    text-decoration:underline dotted; text-decoration-thickness:1.5px; text-underline-offset:4px; text-decoration-color:var(--muted); }
+  a.wp-rel-w:hover{ color:var(--accent); text-decoration-color:var(--accent); }
+  button.wp-rel-w.unl-rel{ color:var(--ok, #3E9B63); text-decoration-color:var(--ok, #3E9B63); }
+  button.wp-rel-w.unl-rel:hover{ opacity:.8; }
   .wp-rel-uz{ color:var(--muted); font-size:12.5px; margin-left:3px; }
   /* a word of an example sentence that is not in the TOPIK lists (click: details) */
   .unl-word{ font:inherit; color:inherit; background:none; border:none; padding:0; margin:0; cursor:pointer;
@@ -162,17 +168,33 @@
     });
     return html + esc(text.slice(at));
   }
+  // A word in the TOPIK lists, or its listed stem (표현하다 -> 표현, 나중에 -> 나중); null if not listed.
+  function listedForm(w){
+    if(wordTopic[w]) return w;
+    for(const suf of ['하다', '되다', '스럽다', '시키다', '히', '에', '적'])
+      if(w.length > suf.length && w.endsWith(suf) && wordTopic[w.slice(0, -suf.length)]) return w.slice(0, -suf.length);
+    return null;
+  }
+  // Details of a word that is not in the lists: an underlined base word, or one of their synonyms/opposites.
+  const unlistedInfo = (k, w) => (unlisted(k).words || {})[w] || (unlisted(k).rel || {})[w] || null;
+  function relWord(k, r){
+    const uzHtml = r.uz ? `<span class="wp-rel-uz">${esc(r.uz)}</span>` : '';
+    const lf = listedForm(r.w);
+    if(lf) return `<span><a class="wp-rel-w" href="topic.html?topic=${wordTopic[lf]}&q=${encodeURIComponent(lf)}" title="Open ${esc(lf)} in topic ${wordTopic[lf]}">${esc(r.w)}</a>${uzHtml}</span>`;
+    if(unlistedInfo(k, r.w)) return `<span><button type="button" class="wp-rel-w unl-rel" data-topic="${esc(k)}" data-word="${esc(r.w)}" title="Not in the word list: show details">${esc(r.w)}</button>${uzHtml}</span>`;
+    return `<span class="wp-rel-w">${esc(r.w)}${uzHtml}</span>`;
+  }
   function openUnlisted(k, base){
-    const u = (unlisted(k).words || {})[base];
+    const u = unlistedInfo(k, base);
     if(!u) return pending;
     ++token;
     wp.classList.add('wp-extra');
     $('title').textContent = 'Not in the Word List';
     const rels = ['syn', 'ant'].map(kd => (u[kd] || []).length ? `<div class="wp-rel"><span class="wp-rel-label">${kd === 'syn' ? 'Synonyms' : 'Opposites'}</span>` +
-      u[kd].map(r => `<span class="wp-rel-w">${esc(r.w)}${r.uz ? `<span class="wp-rel-uz">${esc(r.uz)}</span>` : ''}</span>`).join('') + '</div>' : '').join('');
+      u[kd].map(r => relWord(k, r)).join('') + '</div>' : '').join('');
     const exs = exList(LEVELS.map((lv, j) => ({ lv, ko: (u.ex || [])[j], uz: (u.exUz || [])[j] })));
     $('body').innerHTML = `<div class="wp-sec">
-      <div class="wp-top"><span class="wp-word">${esc(base)}</span>${u.p ? `<span class="wp-pos">${esc(u.p)}</span>` : ''}${u.lv ? `<span class="wp-lv" title="CEFR level">CEFR ${esc(u.lv)}</span>` : ''}</div>
+      <div class="wp-top"><span class="wp-word">${esc(base)}</span>${u.p ? `<span class="wp-pos">${esc(u.p)}</span>` : ''}</div>
       <div class="wp-def">${esc(u.def || '—')}</div>
       <div class="wp-tr" lang="uz">${esc(u.uz || '—')}</div>
       ${rels ? `<div class="wp-rels">${rels}</div>` : ''}
@@ -186,7 +208,10 @@
   }
   document.addEventListener('click', e => {
     const b = e.target.closest && e.target.closest('.unl-word');
-    if(b){ e.preventDefault(); openUnlisted(b.dataset.topic, b.dataset.base); }
+    if(b){ e.preventDefault(); openUnlisted(b.dataset.topic, b.dataset.base); return; }
+    // a green synonym/opposite inside the popup: its own details, in the same popup
+    const g = e.target.closest && e.target.closest('.unl-rel');
+    if(g){ e.preventDefault(); openUnlisted(g.dataset.topic, g.dataset.word); }
   });
 
   function close(){
