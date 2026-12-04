@@ -644,9 +644,9 @@ async function load(url){
     store['vocab-levels'] = '[]';
     t = await load('topic.html?topic=0001');
     D['0001'].words.forEach((it, i) => assert.strictEqual(t.document.querySelectorAll('.entry')[i].querySelectorAll('.unl-word').length, U.marks[it.w][2].length, it.w));
-    // TOPIK I · Words 31–60 (0002), 61–90 (0003), 91–120 (0004) and 121–150 (0005) as well: every mark underlined, every base and green synonym has details
+    // TOPIK I · Words 31–60 (0002), 61–90 (0003), 91–120 (0004), 121–150 (0005) and the first 100 new words of 151–180 (0006) as well: every mark underlined, every base and green synonym has details
     store['vocab-levels'] = '["A","B","C"]';
-    for (const tk of ['0002', '0003', '0004', '0005']) {
+    for (const tk of ['0002', '0003', '0004', '0005', '0006']) {
       t = await load('topic.html?topic=' + tk);
       const U2 = t.VOCAB_UNLISTED[tk], marked2 = Object.values(U2.marks).flat(2);
       assert.ok(marked2.length > 0, tk);
@@ -663,9 +663,20 @@ async function load(url){
       t.document.getElementById('wp-close').click();
     }
     store['vocab-levels'] = '[]';
-    // other topics: nothing underlined yet
-    t = await load('topic.html?topic=0006');
-    assert.strictEqual(t.document.querySelectorAll('.unl-word').length, 0); }
+    // other topics (rest of TOPIK I, all of TOPIK II): words that already have an entry are underlined too,
+    // and every underlined word opens its details
+    store['vocab-levels'] = '["A","B","C"]';
+    for (const tk of ['0007', '0100']) {
+      t = await load('topic.html?topic=' + tk);
+      const U3 = t.VOCAB_UNLISTED[tk], marked3 = Object.values(U3.marks).flat(2);
+      assert.ok(marked3.length > 0, tk);
+      assert.strictEqual(t.document.querySelectorAll('.entry .unl-word').length, marked3.length, tk);
+      for (const [, b] of marked3) assert.ok(U3.words[b] && U3.words[b].ex.length === 6, tk + ' details for ' + b);
+      t.document.querySelector('.entry .unl-word').click();
+      assert.strictEqual(t.document.getElementById('wp-title').textContent, 'Not in the Word List');
+      t.document.getElementById('wp-close').click();
+    }
+    store['vocab-levels'] = '[]'; }
 
   // ---- Per-topic data files (topics/NNNN.js, loader.js) ----
   { const h = await load('index.html'), D = h.VOCAB_DATA;
