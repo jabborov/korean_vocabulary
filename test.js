@@ -644,8 +644,27 @@ async function load(url){
     store['vocab-levels'] = '[]';
     t = await load('topic.html?topic=0001');
     D['0001'].words.forEach((it, i) => assert.strictEqual(t.document.querySelectorAll('.entry')[i].querySelectorAll('.unl-word').length, U.marks[it.w][2].length, it.w));
+    // TOPIK I · Words 31–60 (0002), 61–90 (0003), 91–120 (0004) and 121–150 (0005) as well: every mark underlined, every base and green synonym has details
+    store['vocab-levels'] = '["A","B","C"]';
+    for (const tk of ['0002', '0003', '0004', '0005']) {
+      t = await load('topic.html?topic=' + tk);
+      const U2 = t.VOCAB_UNLISTED[tk], marked2 = Object.values(U2.marks).flat(2);
+      assert.ok(marked2.length > 0, tk);
+      assert.strictEqual(t.document.querySelectorAll('.entry .unl-word').length, marked2.length, tk);
+      for (const [b, u] of Object.entries(U2.words)) {
+        assert.ok(!vocab.has(b) && u.p && u.def && u.uz && u.ex.length === 6 && u.exUz.length === 6, 'details for ' + b);
+        for (const r of [...(u.syn || []), ...(u.ant || [])]) {
+          const lf = wordTopic[r.w] || ['하다', '되다', '스럽다', '시키다', '히', '에', '적'].some(sf => r.w.endsWith(sf) && wordTopic[r.w.slice(0, -sf.length)]);
+          assert.ok(lf || U2.words[r.w] || (U2.rel[r.w] && U2.rel[r.w].ex.length === 6), 'details for ' + r.w);
+        }
+      }
+      t.document.querySelector('.entry .unl-word').click();
+      assert.strictEqual(t.document.getElementById('wp-title').textContent, 'Not in the Word List');
+      t.document.getElementById('wp-close').click();
+    }
+    store['vocab-levels'] = '[]';
     // other topics: nothing underlined yet
-    t = await load('topic.html?topic=0002');
+    t = await load('topic.html?topic=0006');
     assert.strictEqual(t.document.querySelectorAll('.unl-word').length, 0); }
 
   // ---- Per-topic data files (topics/NNNN.js, loader.js) ----
